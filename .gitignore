@@ -1,0 +1,20 @@
+# build products
+*.o
+*.so
+*.a
+*.exe
+tnsw_online
+pigr_box
+build_indices
+run_hnsw_final
+run_nsg_final
+run_hcnng_final
+
+# data / indices / runtime outputs
+*.fvecs
+*.ivecs
+*.idx
+*.bin
+data/
+indices/
+out/
