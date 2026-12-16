@@ -1,0 +1,9 @@
+# keep scripts and sources LF on every platform
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.log -text
+*.txt -text
+*.csv -text

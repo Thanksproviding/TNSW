@@ -1,0 +1,40 @@
+########## tnsw_add_only rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9642 qps=10348.8 t=0.0966296s
+ef=24 recall@10=0.9822 qps=8043.96 t=0.124317s
+ef=32 recall@10=0.9902 qps=6655.68 t=0.150248s
+ef=48 recall@10=0.9958 qps=5011.62 t=0.199536s
+ef=64 recall@10=0.9969 qps=4083.56 t=0.244884s
+ef=96 recall@10=0.9982 qps=3039.71 t=0.328979s
+ef=128 recall@10=0.9985 qps=2454.3 t=0.407448s
+ef=192 recall@10=0.9995 qps=1804.92 t=0.55404s
+########## tnsw_gate_off rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9591 qps=10528 t=0.0949849s
+ef=24 recall@10=0.9799 qps=8188.6 t=0.122121s
+ef=32 recall@10=0.989 qps=6753.83 t=0.148064s
+ef=48 recall@10=0.9957 qps=5114.72 t=0.195514s
+ef=64 recall@10=0.9971 qps=4171.68 t=0.239711s
+ef=96 recall@10=0.9991 qps=3099.68 t=0.322614s
+ef=128 recall@10=0.9996 qps=2503.27 t=0.399477s
+ef=192 recall@10=0.9998 qps=1841.27 t=0.543104s
+########## tnsw_split2 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9646 qps=10389 t=0.096256s
+ef=24 recall@10=0.9826 qps=8069.27 t=0.123927s
+ef=32 recall@10=0.9905 qps=6656.47 t=0.15023s
+ef=48 recall@10=0.9962 qps=5026.51 t=0.198945s
+ef=64 recall@10=0.9971 qps=4099.7 t=0.24392s
+ef=96 recall@10=0.9986 qps=3048.78 t=0.328s
+ef=128 recall@10=0.9989 qps=2462.08 t=0.40616s
+ef=192 recall@10=0.9997 qps=1815.95 t=0.550677s
+########## tnsw_split4 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9666 qps=10339.1 t=0.0967202s
+ef=24 recall@10=0.9817 qps=8081.72 t=0.123736s
+ef=32 recall@10=0.9897 qps=6663.88 t=0.150063s
+ef=48 recall@10=0.9958 qps=5025.31 t=0.198993s
+ef=64 recall@10=0.9969 qps=4102.78 t=0.243737s
+ef=96 recall@10=0.9987 qps=3051.5 t=0.327707s
+ef=128 recall@10=0.9991 qps=2462.83 t=0.406037s
+ef=192 recall@10=0.9997 qps=1812.26 t=0.551798s

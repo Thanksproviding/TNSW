@@ -1,5 +1,5 @@
 #include <graph/hcnng.hpp>
-#include <pigr/refine_hcnng.hpp>
+#include <tnsw/refine_hcnng.hpp>
 #include <cstdlib>
 #include <filesystem>
 #include <string>
@@ -44,7 +44,7 @@ std::string resolve_output_path(const std::string& path)
 
 int main(int /*argc*/, char** /*argv*/)
 {
-    pigr::refiner::hcnng::Config cfg;
+    tnsw::refiner::hcnng::Config cfg;
 
     cfg.base_path  = resolve_input_path("data/sift-128-euclidean.train.fvecs");
     cfg.query_path = resolve_input_path("data/sift-128-euclidean.test.fvecs");
@@ -59,7 +59,7 @@ int main(int /*argc*/, char** /*argv*/)
     cfg.param1 = 15;    // T
     cfg.param2 = 1250;  // Ls
     cfg.param3 = 7;     // s
-    cfg.iterations = read_positive_env("PIGR_ITERATIONS", cfg.iterations);
+    cfg.iterations = read_positive_env("TNSW_ITERATIONS", cfg.iterations);
 
     cfg.efq_prune_init = 500;
     cfg.efq_add_init   = 500;
@@ -79,5 +79,5 @@ int main(int /*argc*/, char** /*argv*/)
     cfg.repeat_max = 1;
     cfg.prune_sample_ratio = 0.2;
 
-    return pigr::refiner::hcnng::run(cfg);
+    return tnsw::refiner::hcnng::run(cfg);
 }

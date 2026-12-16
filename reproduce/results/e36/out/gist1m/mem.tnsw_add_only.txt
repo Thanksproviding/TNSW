@@ -1,0 +1,23 @@
+	Command being timed: "taskset -c 0-17 env TNSW_PQDIR=/mnt/greentoken-data/home/ailab/e36/out/gist1m/pq /mnt/greentoken-data/home/ailab/e36/bin/tnsw_online v4 /mnt/greentoken-data/home/ailab/e36/data/gist1m_base.fvecs /mnt/greentoken-data/home/ailab/e36/out/gist1m/tnsw_add_only 16 96 18 add_only 1000 1234"
+	User time (seconds): 57614.99
+	System time (seconds): 142.82
+	Percent of CPU this job got: 1335%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:12:06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12581608
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 62631949
+	Voluntary context switches: 8564961
+	Involuntary context switches: 155241
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1401040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

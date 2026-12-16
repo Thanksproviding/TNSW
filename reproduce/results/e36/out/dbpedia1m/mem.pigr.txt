@@ -1,0 +1,23 @@
+	Command being timed: "taskset -c 0-17 env PIGR_SNAP_DIR=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/pigr/snap /mnt/greentoken-data/home/ailab/e36/bin/pigr_box2 refine /mnt/greentoken-data/home/ailab/e36/data/dbpedia1m_base.fvecs /mnt/greentoken-data/home/ailab/e36/data/dbpedia1m_q1k.fvecs /mnt/greentoken-data/home/ailab/e36/data/dbpedia1m_gt1k.ivecs /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/hnsw/final.idx /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/pigr.idx 18 8 /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/pigr.csv"
+	User time (seconds): 138107.85
+	System time (seconds): 551.72
+	Percent of CPU this job got: 1601%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:24:16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 29722224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 357233240
+	Voluntary context switches: 14565930
+	Involuntary context switches: 827168
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1810928
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

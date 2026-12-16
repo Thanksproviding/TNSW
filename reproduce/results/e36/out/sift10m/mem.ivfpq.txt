@@ -1,0 +1,23 @@
+	Command being timed: "taskset -c 0-17 python3 /mnt/greentoken-data/home/ailab/e36/bin/ivfpq.py build /mnt/greentoken-data/home/ailab/e36/data/sift10m_base.fvecs /mnt/greentoken-data/home/ailab/e36/out/sift10m/ivf.idx 4096 32 8 18"
+	User time (seconds): 1179.33
+	System time (seconds): 21.14
+	Percent of CPU this job got: 1539%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:17.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10079568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 760731
+	Voluntary context switches: 1437651
+	Involuntary context switches: 3682
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 785672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

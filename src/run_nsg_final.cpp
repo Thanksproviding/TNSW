@@ -1,5 +1,5 @@
 #include <graph/nsg.hpp>
-#include <pigr/refine_nsg.hpp>
+#include <tnsw/refine_nsg.hpp>
 #include <cstdlib>
 #include <filesystem>
 #include <string>
@@ -44,7 +44,7 @@ std::string resolve_output_path(const std::string& path)
 
 int main(int /*argc*/, char** /*argv*/)
 {
-    pigr::refiner::nsg::Config cfg;
+    tnsw::refiner::nsg::Config cfg;
 
     cfg.base_path  = resolve_input_path("data/sift-128-euclidean.train.fvecs");
     cfg.query_path = resolve_input_path("data/sift-128-euclidean.test.fvecs");
@@ -59,7 +59,7 @@ int main(int /*argc*/, char** /*argv*/)
     cfg.param1 = 16;
     cfg.param2 = 96;
     cfg.param3 = 20;
-    cfg.param3 = read_positive_env("PIGR_ITERATIONS", cfg.param3);
+    cfg.param3 = read_positive_env("TNSW_ITERATIONS", cfg.param3);
 
     cfg.efq_prune_init = 500;
     cfg.efq_add_init   = 500;
@@ -79,5 +79,5 @@ int main(int /*argc*/, char** /*argv*/)
     cfg.repeat_max = 1;
     cfg.prune_sample_ratio = 0.2;
 
-    return pigr::refiner::nsg::run(cfg);
+    return tnsw::refiner::nsg::run(cfg);
 }

@@ -1,10 +1,10 @@
-// tnsw_online: phase-2 driver — insert one point, call the PIGR black box once.
+// tnsw_online: TNSW driver — build with trail recording, then refine.
 //
 //   tnsw_online <base.fvecs> <workdir> <M> <efC> <box_binary> <box_threads>
 //               <box_iters> [box_start]
 //
 // Loop per insertion i:
-//   1. insert base[i] into the graph (PIGR's own HNSW code, instrumented
+//   1. insert base[i] into the graph (instrumented HNSW engine
 //      copy — recording callback only, search behavior identical);
 //      every edge evaluation of the insertion search lands in the
 //      trajectory ledger as (from, to, level, adopt|discard).
@@ -15,7 +15,7 @@
 // The black box itself is never modified. TNSW_NOBOX=1 disables box calls
 // (pure sequential build control, same insertion order).
 //
-// Index format is PIGR's own (anns::graph::HNSW::save/load) — the driver
+// Index format is anns::graph::HNSW::save/load — the driver
 // and the box share it, no conversion.
 
 #include <algorithm>
@@ -23,12 +23,17 @@
 #include <cstdio>
 #include <cstdlib>
 #include <chrono>
+#include <cmath>
+#include <condition_variable>
 #include <filesystem>
 #include <iostream>
 #include <memory>
+#include <mutex>
 #include <numeric>
+#include <parallel/algorithm>
 #include <random>
 #include <string>
+#include <thread>
 #include <unordered_map>
 #include <vector>
 
@@ -39,8 +44,8 @@
 // unused methods, and a load-time Mmax tolerance that never triggers on
 // insertion-built graphs — the refiner's computation is unchanged, verified
 // by byte-identical output graphs vs the subprocess arm.
-#define PIGR_ENABLE_REFINER
-#include <pigr/refine_hnsw.hpp>
+#define TNSW_ENABLE_REFINER
+#include <tnsw/refine_hnsw.hpp>
 
 namespace fs = std::filesystem;
 using Index = anns::graph::HNSW<float, anns::metrics::euclidean>;
@@ -49,6 +54,19 @@ struct PathRec
 {
     int32_t from, to, level, adopt, discard;
 };
+
+// Aggregation key of a (from, to, level) edge: from in bits 32..63, to in bits
+// 8..31, level in bits 0..7 — lossless for up to 2^32 points and 256 layers.
+// The earlier layout (from<<42 | to<<21 | level) kept only 21 bits of `to` and
+// 22 of `from`, so on datasets larger than ~2M points records collapsed onto
+// wrong edges and the refiner dropped most of the evidence.
+inline uint64_t trail_key(int32_t from, int32_t to, int32_t level)
+{
+    return ((uint64_t)(uint32_t)from << 32) | ((uint64_t)(uint32_t)to << 8) | (uint32_t)(level & 0xFF);
+}
+inline int32_t trail_key_from(uint64_t k) { return (int32_t)(k >> 32); }
+inline int32_t trail_key_to(uint64_t k) { return (int32_t)((k >> 8) & 0xFFFFFF); }
+inline int32_t trail_key_level(uint64_t k) { return (int32_t)(k & 0xFF); }
 
 // eval mode: tnsw_online eval <base.fvecs> <idx> <query.fvecs> <gt.ivecs> <ef,ef,...>
 // loads an index with the same HNSW code, searches queries single-threaded,
@@ -200,7 +218,7 @@ static double darg_or2(const char *name, double fallback)
 
 // v3 mode: tnsw_online v3 <base.fvecs> <workdir> <M> <efC> <threads> <iters> [nsample=1000] [seed=1234]
 // De-blackboxed single-process pipeline. Same implementation content as the v2
-// subprocess chain (build+harvest -> c3_aggr.py -> pseudoq -> pigr_box refine_paths),
+// subprocess chain (build+harvest -> c3_aggr.py -> pseudoq -> refine_box refine_paths),
 // transportation inlined:
 //   1. build with trajectory recording into an in-memory arena (no 2.18GB
 //      intermediate ledger, no per-insertion fwrite/fflush);
@@ -209,8 +227,8 @@ static double darg_or2(const char *name, double fallback)
 //      key-sorted emission -> byte-identical to c3_aggr.py output;
 //   3. save the bare index;
 //   4. self-source calibration pair via the exact pseudoq code path;
-//   5. PIGR refinement in-process: same refiner header, same config, same
-//      artifact defaults as the pigr_box refine_paths subprocess.
+//   5. trail-driven refinement in-process: same refiner header, same config,
+//      same defaults as the refine_box refine_paths mode.
 // Validation bar: aggr.bin / pq / pgt / ref.idx all md5-identical to the v2
 // chain's artifacts; only the wall clock is allowed to differ.
 static int run_v3(const std::string &base_path, const std::string &workdir,
@@ -253,9 +271,17 @@ static int run_v3(const std::string &base_path, const std::string &workdir,
         auto t1 = now();
         auto ekey3 = [](const PathRec &r)
         {
-            return ((uint64_t)(uint32_t)r.from << 42) | ((uint64_t)(uint32_t)r.to << 21) | (uint32_t)r.level;
+            return trail_key(r.from, r.to, r.level);
         };
         const int nth = 48;
+        // optional trail window (fraction of the stream by cumulative volume):
+        // TNSW_TRAIL_LO/HI in [0,1] restrict which events feed aggregation,
+        // letting us refine with trails from an early/middle/late slice of the
+        // construction. Defaults span the whole stream (unchanged behavior).
+        const int64_t glo = (int64_t)((double)arena.size() * darg_or2("TNSW_TRAIL_LO", 0.0));
+        const int64_t ghi = (int64_t)((double)arena.size() * darg_or2("TNSW_TRAIL_HI", 1.0));
+        std::cout << "v3 trail window: [" << glo << "," << ghi << ") / " << arena.size()
+                  << " events" << std::flush << "\n";
         std::vector<std::unordered_map<uint64_t, std::pair<int64_t, int64_t>>> tmaps(nth);
 #pragma omp parallel for num_threads(nth) schedule(static)
         for (int t = 0; t < nth; t++)
@@ -263,6 +289,8 @@ static int run_v3(const std::string &base_path, const std::string &workdir,
             auto &m = tmaps[t];
             int64_t lo = (int64_t)arena.size() * t / nth;
             int64_t hi = (int64_t)arena.size() * (t + 1) / nth;
+            lo = std::max(lo, glo);
+            hi = std::min(hi, ghi);
             for (int64_t j = lo; j < hi; j++)
             {
                 const PathRec &r = arena[j];
@@ -297,9 +325,9 @@ static int run_v3(const std::string &base_path, const std::string &workdir,
             }
             if (sa > 0)
             {
-                PathRec r{(int32_t)(flat[i2].first >> 42),
-                          (int32_t)((flat[i2].first >> 21) & ((1ULL << 21) - 1)),
-                          (int32_t)(flat[i2].first & ((1ULL << 21) - 1)),
+                PathRec r{trail_key_from(flat[i2].first),
+                          trail_key_to(flat[i2].first),
+                          trail_key_level(flat[i2].first),
                           (int32_t)sa, (int32_t)sd};
                 if (std::fwrite(&r, sizeof(PathRec), 1, af) != 1) { std::fclose(af); return 2; }
                 kept++;
@@ -322,9 +350,9 @@ static int run_v3(const std::string &base_path, const std::string &workdir,
         t_pq = secs(t2, now());
     }
 
-    // in-process refinement — same config as pigr_box refine_paths
+    // in-process refinement — same config as refine_box refine_paths
     {
-        pigr::refiner::hnsw::Config cfg;
+        tnsw::refiner::hnsw::Config cfg;
         cfg.base_path = base_path;
         cfg.paths_path = aggr_path;
         cfg.index_path = bare_idx;
@@ -335,18 +363,18 @@ static int run_v3(const std::string &base_path, const std::string &workdir,
         cfg.log_csv = workdir + "/refine.csv";
         cfg.query_path = pq_path;
         cfg.gt_path = pgt_path;
-        // artifact defaults; env escape hatch only (verbatim from pigr_box)
+        // default values; env escape hatch only (same as refine_box)
         cfg.param1 = 16;
         cfg.param2 = 96;
-        cfg.core_k = arg_or2("PIGR_CORE_K", 20);
-        cfg.prune_ratio = (float)darg_or2("PIGR_RHO", 0.02);
-        cfg.jump_max = arg_or2("PIGR_JUMP", -1);
-        cfg.repeat_max = arg_or2("PIGR_REPEAT", 1);
-        cfg.prune_sample_ratio = darg_or2("PIGR_SAMPLE", 0.7);
-        cfg.efq_prune_init = arg_or2("PIGR_EFQ_PRUNE", 500);
-        cfg.efq_add_init = arg_or2("PIGR_EFQ_ADD", 500);
+        cfg.core_k = arg_or2("TNSW_CORE_K", 20);
+        cfg.prune_ratio = (float)darg_or2("TNSW_RHO", 0.02);
+        cfg.jump_max = arg_or2("TNSW_JUMP", -1);
+        cfg.repeat_max = arg_or2("TNSW_REPEAT", 1);
+        cfg.prune_sample_ratio = darg_or2("TNSW_SAMPLE", 0.7);
+        cfg.efq_prune_init = arg_or2("TNSW_EFQ_PRUNE", 500);
+        cfg.efq_add_init = arg_or2("TNSW_EFQ_ADD", 500);
         auto t3 = now();
-        int rc = pigr::refiner::hnsw::run(cfg);
+        int rc = tnsw::refiner::hnsw::run(cfg);
         t_ref = secs(t3, now());
         std::cout << "v3 refine: rc=" << rc << " " << t_ref << "s\n";
         if (rc != 0) return rc;
@@ -358,8 +386,593 @@ static int run_v3(const std::string &base_path, const std::string &workdir,
     return 0;
 }
 
+// v4 mode (E36 experiment driver): tnsw_online v4 <base.fvecs> <workdir> <M> <efC> <threads> <arm> [nsample=1000] [seed=1234]
+//   arm = main | add_only | gate_off | split2 | split4
+// Same pipeline as v3 (build + harvest -> per-edge aggregation -> pseudoq ->
+// in-process refiner), with three additions:
+//   * the harvested trail stream is cut into K DISJOINT batches by insertion id
+//     (batch b = events of insertions i with i mod K == b); K = 1 for main /
+//     add_only / gate_off, 2 for split2, 4 for split4. Refinement runs K
+//     (prune, add) rounds; prune round r may consume ONLY batch r (never the
+//     same trail twice), the add stage is the unchanged trail-independent one.
+//   * gate_off keeps edges whose adopt sum is zero (no support gate);
+//   * add_only starts the alternation with the add stage.
+// Every iteration prints "[e36 round]" (op time, iteration wall, cumulative
+// wall, edges changed, cumulative add/remove) and saves <workdir>/snap/iter<N>.idx.
+// Harvest converts trails in flight (format-conversion design, user order
+// 2026-12-11): helper threads fold staged raw events into per-batch per-edge
+// adopt/discard tables; no raw trail is kept in RAM beyond two small staging
+// buffers and none is written to disk. The emitted per-batch files are
+// byte-identical to those of the earlier raw-arena build for the same batches.
+// Rounds: main/add_only/gate_off consume the trail stream in construction
+// order in rounds of a fixed AMOUNT OF TRAIL (user order 2026-12-12: a do/
+// while with a fixed amount per round until the stream is used up). Trails are
+// not uniform: an insertion into an i-point graph costs O(log i) (HNSW paper
+// Sec. 4.2.2), so rounds are cut by cumulative trail length, not by point
+// count. Fixed amount per round = what one PIGR iteration self-searches on the
+// complete graph = 0.7N x (mean trail length of the last 1% of insertions).
+// Events are folded into 100 insertion-order chunk tables that are merged into
+// their round's table as soon as the round is certain (so memory stays at about
+// one table per round plus a few chunks); after the build the chunk boundaries
+// where the cumulative trail passes a multiple of the amount become the round
+// boundaries (1%-of-insertions granularity). split2/split4
+// keep the interleaved i mod K split (K rounds, 1/K of the points each).
+static int run_v4(const std::string &base_path, const std::string &workdir,
+                  int M, int efc, int threads, const std::string &arm, int nsample, unsigned seed)
+{
+    int K = 1;
+    bool gate = true, start_add = false, by_order = false;
+    // by_order arms (main/add_only/gate_off) get their batch count from the
+    // evidence schedule below (needs N); split arms keep the interleaved split.
+    if (arm == "main") by_order = true;
+    else if (arm == "add_only") { start_add = true; by_order = true; }
+    else if (arm == "gate_off") { gate = false; by_order = true; }
+    else if (arm == "split2") K = 2;
+    else if (arm == "split4") K = 4;
+    else { std::cerr << "unknown arm " << arm << "\n"; return 2; }
+
+    fs::create_directories(workdir);
+    const std::string bare_idx = workdir + "/final.idx";
+    const std::string ref_idx = workdir + "/ref.idx";
+    double t_build = 0, t_aggr = 0, t_pq = 0, t_ref = 0;
+    auto now = [] { return std::chrono::steady_clock::now(); };
+    auto secs = [](auto a, auto b)
+    { return std::chrono::duration<double>(b - a).count(); };
+
+    anns::DataSetWrapper<float> base(base_path);
+    const size_t N = base.num_;
+    // Evidence schedule (user order 2026-12-12): rounds are cut by cumulative
+    // trail amount in construction order, so the fold target is an
+    // insertion-order chunk table (CHUNKS chunks); the round boundaries are
+    // derived from the measured per-chunk event counts after the build.
+    const int CHUNKS = 100;
+    const size_t chunk_ins = by_order ? std::max<size_t>(1, (N + CHUNKS - 1) / CHUNKS) : 0;
+    const size_t P = std::max<size_t>(1, (size_t)(0.7 * (double)N + 0.5)); // PIGR points/iteration
+    int NT = by_order ? (int)std::min<size_t>(CHUNKS, N) : K; // fold tables
+    std::vector<int> rbeg, rend; // chunk range of every batch, filled after the build
+    std::cout << "v4: base " << N << "x" << base.dim_ << " M=" << M << " efc=" << efc
+              << " threads=" << threads << " arm=" << arm
+              << " gate=" << (gate ? 1 : 0) << " start_add=" << (start_add ? 1 : 0)
+              << " schedule=" << (by_order ? "fixed-trail-amount(do-while)" : "interleaved")
+              << " chunks=" << NT << " chunk_insertions=" << chunk_ins << "\n";
+
+    // Harvest with in-flight format conversion (user order 2026-12-11; replaces
+    // the raw-event RAM arena of the first E36 build). Raw trail events never
+    // accumulate and never touch disk: they are staged in two fixed-size
+    // buffers and folded by helper threads into per-batch per-edge tables
+    // (adopt/discard sums keyed by edge), i.e. the compact format the refiner
+    // consumes. Memory = index + 2 staging buffers + the tables. The build is
+    // single-threaded, so the helpers fold on the idle cores; the build thread
+    // stalls only if a buffer fills up while the previous one is still folding.
+    // Hand-off protocol: `pending` stays set for as long as the folder is
+    // reading a buffer and is cleared (under the lock) only after the fold is
+    // finished, so "pending == nullptr" means "the folder is idle". A first
+    // build cleared it on take-over and the build thread then reused a buffer
+    // still being read (lost events; caught by the aggr md5 check).
+    //
+    // Parallel fold (user order 2026-12-12). One folding thread kept up with
+    // the build on the 1M-point sets but not on SIFT10M: its tables hold 4.8e9
+    // distinct edges, every access misses cache and TLB, and the fold ran
+    // longer than the whole build while 17 of the 18 budgeted cores idled. The
+    // fold is therefore sharded by edge key over NF workers; each key lives in
+    // exactly one shard, so the emitted files (sorted by key, equal keys
+    // summed) are unchanged. A dispatcher (the former folder thread) hands a
+    // full buffer to all workers, waits, then adds up the per-chunk event
+    // counts, closes the completed chunks and has the workers merge their
+    // shard of each merged chunk into its round table. `pending` is cleared
+    // only after all of that, so the counts are complete when a chunk closes.
+    struct BufRec { int32_t from, to, level, owner, adopt, discard; };
+    using AggMap = std::unordered_map<uint64_t, std::pair<int64_t, int64_t>>;
+    const size_t HBUF = (size_t)4 << 20; // records per staging buffer (96 MB)
+    const int NF = std::max(1, threads - 2); // fold workers; build + dispatcher take the other two
+    std::vector<std::vector<AggMap>> tables((size_t)NT, std::vector<AggMap>((size_t)NF)); // by_order: chunk tables, not merged yet
+    std::vector<std::vector<AggMap>> rtables; // by_order: tables of chunks merged into one round
+    std::vector<int> tstate((size_t)NT, 0), tround((size_t)NT, 0), tmap; // 0 = standalone; tmap: table -> round
+    std::vector<std::string> batches;
+    std::vector<long long> chunk_events((size_t)NT, 0), cum((size_t)NT + 1, 0), batch_kept((size_t)NT, 0);
+    std::vector<BufRec> bufs[2];
+    bufs[0].reserve(HBUF);
+    bufs[1].reserve(HBUF);
+    int filling = 0, cur_ins = 0;
+    std::vector<BufRec> *pending = nullptr; // full buffer handed to the folder
+    bool fold_stop = false;
+    std::mutex fold_mu;
+    std::condition_variable fold_cv;
+    double t_fold = 0, t_foldw = 0, t_stall = 0; // worker CPU sum / dispatcher busy wall / build stall
+    long long events_total = 0;
+    // Memory: 100 standalone chunk tables would hold ~14x the distinct edges of
+    // one table. A closed chunk is therefore merged at once into the table of
+    // its round whenever that round is already certain: the chunk's cumulative
+    // start C is compared with the multiples of the PREDICTED amount (log-linear
+    // trail model g(i) = a + b ln i fitted on the latest 40 closed chunks), and
+    // only chunks within +-TNSW_MERGE_DELTA of a multiple stay standalone. The
+    // exact amount is known after the build; every merged chunk is checked
+    // against the exact round cut and the program aborts (exit 3) on mismatch.
+    const double merge_delta = darg_or2("TNSW_MERGE_DELTA", 0.08);
+    const bool chunk_merge = by_order && !std::getenv("TNSW_CHUNK_MERGE");
+    const bool sched_dbg = std::getenv("TNSW_SCHED_DEBUG");
+    double pred_budget = 0; // predicted fixed amount per round (0 = not predictable yet)
+    long long merged_entries = 0, standalone_entries = 0;
+    int fold_chunk = 0; // chunks < fold_chunk are closed
+    auto close_chunk = [&](int c)
+    {
+        cum[c + 1] = cum[c] + chunk_events[c];
+        if (!by_order) return;
+        const int nc = c + 1, lo = std::max(0, nc - 40);
+        pred_budget = 0;
+        if (nc - lo >= 6)
+        {
+            double sw = 0, sx = 0, sy = 0, sxx = 0, sxy = 0;
+            for (int q = lo; q < nc; q++)
+            {
+                const size_t i0 = (size_t)q * chunk_ins;
+                const double w = (double)std::min(chunk_ins, N - i0);
+                const double x = std::log(((double)q + 0.5) * (double)chunk_ins);
+                const double y = (double)chunk_events[q] / w;
+                sw += w; sx += w * x; sy += w * y; sxx += w * x * x; sxy += w * x * y;
+            }
+            const double den = sxx - sx * sx / sw;
+            const double b = den > 1e-12 ? std::max(0.0, (sxy - sx * sy / sw) / den) : 0.0;
+            const double a = (sy - b * sx) / sw;
+            pred_budget = (double)P * std::max(1.0, a + b * std::log((double)N - 0.5 * (double)chunk_ins));
+        }
+        if (!chunk_merge) return;
+        const double jf = pred_budget > 0 ? (double)cum[c] / pred_budget : 0.0;
+        const int j = (int)jf;
+        const double f = jf - (double)j;
+        const bool safe = pred_budget > 0 && (j == 0 || f >= merge_delta) && (1.0 - f) >= merge_delta;
+        if (sched_dbg)
+            std::cout << "[e36 chunk] c=" << c << " g=" << (double)chunk_events[c] / (double)chunk_ins
+                      << " cum=" << cum[c + 1] << " pred_amount=" << (long long)(pred_budget + 0.5)
+                      << " round=" << j << " frac=" << f << " safe=" << (safe ? 1 : 0) << std::flush << "\n";
+        if (!safe)
+        {
+            for (int s = 0; s < NF; s++) standalone_entries += (long long)tables[(size_t)c][(size_t)s].size();
+            return;
+        }
+        if (rtables.size() <= (size_t)j) rtables.resize((size_t)j + 1, std::vector<AggMap>((size_t)NF));
+        // The shard-to-shard copy itself is run by merge_chunk on every worker.
+        tstate[(size_t)c] = 1;
+        tround[(size_t)c] = j;
+    };
+    auto merge_chunk = [&](int c, int s)
+    { // shard s of chunk c -> shard s of its round table
+        auto &dst = rtables[(size_t)tround[(size_t)c]][(size_t)s];
+        for (const auto &kv : tables[(size_t)c][(size_t)s])
+        {
+            auto &e = dst[kv.first];
+            e.first += kv.second.first;
+            e.second += kv.second.second;
+        }
+        AggMap().swap(tables[(size_t)c][(size_t)s]);
+    };
+    // Worker pool: one task at a time, seen by every worker exactly once.
+    struct Task { const std::vector<BufRec> *buf; int c0, c1; }; // buf: fold it; else merge chunks [c0, c1)
+    std::mutex pool_mu;
+    std::condition_variable pool_cv_w, pool_cv_d;
+    Task task{nullptr, 0, 0};
+    uint64_t tseq = 0; // id of the current task
+    int tdone = 0;     // workers that have finished it
+    bool pool_stop = false;
+    std::vector<double> wcpu((size_t)NF, 0.0);
+    std::vector<std::vector<long long>> wev((size_t)NF, std::vector<long long>((size_t)NT, 0)); // per-worker chunk counts
+    auto fold_shard = [&](const std::vector<BufRec> &bfr, int s)
+    {
+        for (const BufRec &r : bfr)
+        {
+            const uint64_t key = trail_key(r.from, r.to, r.level);
+            if ((int)((uint32_t)(key >> 32) % (uint32_t)NF) != s) continue;
+            const size_t b = by_order ? std::min((size_t)(uint32_t)r.owner / chunk_ins, (size_t)NT - 1)
+                                      : (size_t)((uint32_t)r.owner % (uint32_t)NT);
+            auto &e = tables[b][(size_t)s][key];
+            e.first += r.adopt;
+            e.second += r.discard;
+            wev[(size_t)s][b]++;
+        }
+    };
+    auto run_task = [&](const Task &t, int s)
+    {
+        if (t.buf) { fold_shard(*t.buf, s); return; }
+        for (int c = t.c0; c < t.c1; c++)
+            if (tstate[(size_t)c]) merge_chunk(c, s);
+    };
+    auto post = [&](const std::vector<BufRec> *buf, int c0, int c1)
+    {
+        std::unique_lock<std::mutex> lk(pool_mu);
+        pool_cv_d.wait(lk, [&] { return tdone == 0; });
+        task = Task{buf, c0, c1};
+        ++tseq;
+        lk.unlock();
+        pool_cv_w.notify_all();
+    };
+    auto wait_task = [&]
+    {
+        std::unique_lock<std::mutex> lk(pool_mu);
+        pool_cv_d.wait(lk, [&] { return tdone == NF; });
+        tdone = 0;
+    };
+    std::vector<std::thread> pool;
+    for (int s = 0; s < NF; s++)
+        pool.emplace_back([&, s]
+        {
+            uint64_t mine = 0;
+            for (;;)
+            {
+                Task t;
+                {
+                    std::unique_lock<std::mutex> lk(pool_mu);
+                    pool_cv_w.wait(lk, [&] { return tseq != mine || pool_stop; });
+                    if (tseq == mine) break; // stop requested and nothing left
+                    mine = tseq;
+                    t = task;
+                }
+                auto f0 = now();
+                run_task(t, s);
+                wcpu[(size_t)s] += secs(f0, now());
+                std::lock_guard<std::mutex> lk(pool_mu);
+                if (++tdone == NF) pool_cv_d.notify_all();
+            }
+        });
+    auto stop_pool = [&]
+    {
+        {
+            std::lock_guard<std::mutex> lk(pool_mu);
+            pool_stop = true;
+        }
+        pool_cv_w.notify_all();
+        for (auto &w : pool) w.join();
+    };
+    // After every worker has folded a buffer: add the per-worker chunk counts
+    // up, close the chunks the buffer completed (owners arrive in order) and
+    // have the workers merge their shard of each newly merged chunk.
+    auto finish_buffer = [&](const std::vector<BufRec> &bfr)
+    {
+        for (int s = 0; s < NF; s++)
+            for (int b = 0; b < NT; b++)
+                if (wev[(size_t)s][(size_t)b]) { chunk_events[(size_t)b] += wev[(size_t)s][(size_t)b]; wev[(size_t)s][(size_t)b] = 0; }
+        const int first = fold_chunk;
+        int bmax = 0;
+        if (by_order && !bfr.empty())
+            bmax = (int)std::min((size_t)(uint32_t)bfr.back().owner / chunk_ins, (size_t)NT - 1);
+        while (fold_chunk < bmax) { close_chunk(fold_chunk); fold_chunk++; }
+        bool any = false;
+        for (int c = first; c < fold_chunk; c++) any = any || tstate[(size_t)c] != 0;
+        if (any) { post(nullptr, first, fold_chunk); wait_task(); }
+    };
+    std::thread folder([&]()
+    {
+        for (;;)
+        {
+            std::vector<BufRec> *p = nullptr;
+            {
+                std::unique_lock<std::mutex> lk(fold_mu);
+                fold_cv.wait(lk, [&] { return pending != nullptr || fold_stop; });
+                if (!pending) break; // stop requested and nothing left
+                p = pending; // stays `pending` until its fold is complete
+            }
+            auto f0 = now();
+            post(p, 0, 0);
+            wait_task();
+            finish_buffer(*p);
+            t_foldw += secs(f0, now());
+            {
+                std::lock_guard<std::mutex> lk(fold_mu);
+                pending = nullptr;
+            }
+            fold_cv.notify_all();
+        }
+    });
+    {
+        auto idx = std::make_unique<Index>(M, efc);
+        idx->prepare(base);
+        idx->trace_cb_ = [&](int from, int to, int level, bool adopted)
+        {
+            bufs[filling].push_back(BufRec{from, to, level, cur_ins, adopted ? 1 : 0, adopted ? 0 : 1});
+            events_total++;
+            if (bufs[filling].size() == HBUF)
+            {
+                std::unique_lock<std::mutex> lk(fold_mu);
+                auto s0 = now();
+                fold_cv.wait(lk, [&] { return pending == nullptr; });
+                t_stall += secs(s0, now());
+                pending = &bufs[filling];
+                filling ^= 1;
+                bufs[filling].clear(); // the folder no longer touches this one
+                lk.unlock();
+                fold_cv.notify_all();
+            }
+        };
+        idx->tracing_ = true;
+        auto t0 = now();
+        for (size_t i = 0; i < N; i++)
+        {
+            cur_ins = (int)i;
+            idx->insert_one((int)i);
+        }
+        t_build = secs(t0, now());
+        idx->tracing_ = false;
+        idx->trace_cb_ = nullptr;
+        {
+            std::unique_lock<std::mutex> lk(fold_mu);
+            if (!bufs[filling].empty())
+            {
+                fold_cv.wait(lk, [&] { return pending == nullptr; });
+                pending = &bufs[filling]; // last partial buffer, folded by the workers
+                lk.unlock();
+                fold_cv.notify_all();
+                lk.lock();
+            }
+            fold_cv.wait(lk, [&] { return pending == nullptr; });
+            fold_stop = true;
+            lk.unlock();
+            fold_cv.notify_all();
+        }
+        folder.join();
+        for (double w : wcpu) t_fold += w;
+        std::cout << "v4 build: " << t_build << "s events=" << events_total
+                  << " | harvest=format-conversion fold_workers=" << NF << " fold_cpu=" << t_fold
+                  << "s fold_wall=" << t_foldw << "s build_stalled="
+                  << t_stall << "s staging_buf_records=" << HBUF << " raw_trails_kept=0"
+                  << std::flush << "\n";
+
+        // Emit the compact per-edge format, one key-sorted file per batch.
+        // Same integer sums and the same record layout as before, so the files
+        // are byte-identical to those of the raw-arena build.
+        auto t1 = now();
+        const int first = fold_chunk;
+        for (; fold_chunk < NT; fold_chunk++) close_chunk(fold_chunk);
+        {
+            bool any = false;
+            for (int c = first; c < NT; c++) any = any || tstate[(size_t)c] != 0;
+            if (any) { post(nullptr, first, NT); wait_task(); }
+        }
+        stop_pool();
+        if (by_order)
+        {
+            for (const auto &rt : rtables)
+                for (const auto &sh : rt) merged_entries += (long long)sh.size();
+            std::cout << "[e36 tables] merged_round_tables=" << rtables.size()
+                      << " merged_entries=" << merged_entries << " standalone_chunks="
+                      << std::count(tstate.begin(), tstate.end(), 0) << " standalone_entries=" << standalone_entries
+                      << std::flush << "\n";
+        }
+
+        // Round boundaries (do/while): a fixed amount of trail per round until
+        // the stream is used up; the last round takes what is left.
+        if (by_order)
+        {
+            const double last_ins = (double)(N - (size_t)(NT - 1) * chunk_ins);
+            const double g_final = (double)chunk_events[NT - 1] / last_ins; // trail length on the complete graph
+            const double budget = (double)P * g_final;
+            std::cout << "[e36 schedule] fixed_amount_per_round=" << (long long)(budget + 0.5)
+                      << " events (= " << P << " points x " << g_final
+                      << " events per search on the complete graph) total=" << cum[NT]
+                      << " chunks=" << NT << " predicted=" << (long long)(pred_budget + 0.5)
+                      << " pred_err=" << (pred_budget > 0 ? budget / pred_budget - 1.0 : 0.0) << std::flush << "\n";
+            int s = 0;
+            do
+            {
+                const double target = (double)(rbeg.size() + 1) * budget;
+                int e = s; // e = last chunk whose cumulative end is still below the target
+                while (e + 1 < NT && (double)cum[e + 1] < target) e++;
+                const size_t i0 = (size_t)s * chunk_ins, i1 = std::min(N, (size_t)(e + 1) * chunk_ins);
+                std::cout << "[e36 schedule] round " << rbeg.size() << ": insertions=[" << i0 << "," << i1 << ")"
+                          << " events=" << (cum[e + 1] - cum[s]) << " amount=" << ((cum[e + 1] - cum[s]) / budget)
+                          << std::flush << "\n";
+                rbeg.push_back(s);
+                rend.push_back(e + 1);
+                s = e + 1;
+            } while (s < NT);
+            K = (int)rbeg.size();
+            // Every chunk merged during the build must land in its exact round.
+            std::vector<int> round_of((size_t)NT, -1);
+            for (size_t b = 0; b < rbeg.size(); b++)
+                for (int c = rbeg[b]; c < rend[b]; c++) round_of[(size_t)c] = (int)b;
+            tmap.assign(rtables.size(), -1);
+            for (size_t t = 0; t < rtables.size(); t++)
+                for (int c = 0; c < NT; c++)
+                    if (tstate[(size_t)c] && tround[(size_t)c] == (int)t)
+                    {
+                        if (tmap[t] < 0) tmap[t] = round_of[(size_t)c];
+                        if (tmap[t] != round_of[(size_t)c])
+                        {
+                            std::cerr << "[e36 schedule] MERGE-ABORT: chunk " << c << " was merged as round " << t
+                                      << " but its exact round is " << round_of[(size_t)c]
+                                      << " (predicted amount " << (long long)(pred_budget + 0.5) << ", exact "
+                                      << (long long)(budget + 0.5) << "). Rerun with a larger TNSW_MERGE_DELTA"
+                                      << " or with TNSW_CHUNK_MERGE=0.\n";
+                            return 3;
+                        }
+                    }
+        }
+        else
+        {
+            for (int b = 0; b < K; b++) { rbeg.push_back(b); rend.push_back(b + 1); }
+        }
+
+        // Emit the compact per-edge format, one key-sorted file per round:
+        // gather the round's chunk tables, sort by key, sum equal keys, gate.
+        struct Ent { uint64_t k; int32_t a, d; };
+        const int nth = std::max(1, threads);
+        for (size_t b = 0; b < rbeg.size(); b++)
+        {
+            std::vector<Ent> flat;
+            auto take = [&](AggMap &m)
+            {
+                for (const auto &kv : m)
+                    flat.push_back(Ent{kv.first, (int32_t)kv.second.first, (int32_t)kv.second.second});
+                AggMap().swap(m);
+            };
+            size_t est = 0;
+            if (by_order)
+            {
+                for (size_t t = 0; t < rtables.size(); t++) if (tmap[t] == (int)b) for (const auto &sh : rtables[t]) est += sh.size();
+                for (int c = rbeg[b]; c < rend[b]; c++) if (!tstate[(size_t)c]) for (const auto &sh : tables[(size_t)c]) est += sh.size();
+                flat.reserve(est);
+                for (size_t t = 0; t < rtables.size(); t++) if (tmap[t] == (int)b) for (auto &sh : rtables[t]) take(sh);
+                for (int c = rbeg[b]; c < rend[b]; c++) if (!tstate[(size_t)c]) for (auto &sh : tables[(size_t)c]) take(sh);
+            }
+            else
+            {
+                for (const auto &sh : tables[(size_t)rbeg[b]]) est += sh.size();
+                flat.reserve(est);
+                for (auto &sh : tables[(size_t)rbeg[b]]) take(sh);
+            }
+#if defined(__GNUC__) && !defined(__clang__)
+            __gnu_parallel::sort(flat.begin(), flat.end(), [](const Ent &a, const Ent &c) { return a.k < c.k; });
+#else
+            std::sort(flat.begin(), flat.end(), [](const Ent &a, const Ent &c) { return a.k < c.k; });
+#endif
+            long long ev = 0;
+            ev = by_order ? (cum[rend[b]] - cum[rbeg[b]]) : chunk_events[(size_t)rbeg[b]];
+            const std::string aggr_path = workdir + "/aggr_b" + std::to_string(b) + ".bin";
+            FILE *af = std::fopen(aggr_path.c_str(), "wb");
+            if (!af) { std::cerr << "cannot write " << aggr_path << "\n"; return 2; }
+            for (size_t i2 = 0; i2 < flat.size();)
+            {
+                size_t j2 = i2;
+                int64_t sa = 0, sd = 0;
+                while (j2 < flat.size() && flat[j2].k == flat[i2].k)
+                {
+                    sa += flat[j2].a;
+                    sd += flat[j2].d;
+                    j2++;
+                }
+                if (gate ? (sa > 0) : (sa + sd > 0))
+                {
+                    PathRec r{trail_key_from(flat[i2].k),
+                              trail_key_to(flat[i2].k),
+                              trail_key_level(flat[i2].k),
+                              (int32_t)sa, (int32_t)sd};
+                    if (std::fwrite(&r, sizeof(PathRec), 1, af) != 1) { std::fclose(af); return 2; }
+                    batch_kept[b]++;
+                }
+                i2 = j2;
+            }
+            std::fclose(af);
+            long long ins = 0; // insertion ids that belong to this batch
+            if (by_order)
+                ins = (long long)(std::min(N, (size_t)rend[b] * chunk_ins) - (size_t)rbeg[b] * chunk_ins);
+            else
+                for (size_t i = (size_t)b; i < N; i += (size_t)NT) ins++;
+            std::cout << "v4 batch " << b << ": chunks=[" << rbeg[b] << "," << rend[b] << ")"
+                      << " insertions=" << ins
+                      << " events=" << ev << " distinct=" << flat.size()
+                      << " kept=" << batch_kept[b] << " file=" << aggr_path << std::flush << "\n";
+            batches.push_back(aggr_path);
+        }
+        t_aggr = secs(t1, now());
+        std::cout << "v4 aggregate: " << t_aggr << "s rounds=" << batches.size()
+                  << " (chunk tables merged, sorted and gated per round)\n";
+
+        idx->save(bare_idx);
+    }
+    // nothing raw to free: trails were converted in flight and only the compact
+    // per-edge files remain, on disk
+
+    // self-source calibration pair: same code path and seed as v3. TNSW_PQDIR
+    // lets several arms of one dataset share one pair (it depends only on the
+    // bare index and the seed).
+    std::string pq_path = workdir + "/pq.fvecs", pgt_path = workdir + "/pgt.ivecs";
+    {
+        auto t2 = now();
+        const char *pqd = std::getenv("TNSW_PQDIR");
+        if (pqd && *pqd)
+        {
+            fs::create_directories(pqd);
+            pq_path = std::string(pqd) + "/pq.fvecs";
+            pgt_path = std::string(pqd) + "/pgt.ivecs";
+        }
+        const bool have = fs::exists(pq_path) && fs::exists(pgt_path);
+        if (!have)
+        {
+            if (nsample <= 0 || (size_t)nsample > N) nsample = (int)N;
+            if (run_pseudoq(base_path, bare_idx, nsample, seed, pq_path, pgt_path) != 0) return 2;
+        }
+        else
+            std::cout << "v4 pseudoq: reuse " << pq_path << "\n";
+        t_pq = secs(t2, now());
+    }
+
+    {
+        std::string seq;
+        for (size_t b = 0; b < batches.size(); b++)
+        {
+            if (b) seq += ";";
+            seq += batches[b];
+        }
+        tnsw::refiner::hnsw::Config cfg;
+        cfg.base_path = base_path;
+        cfg.paths_path = batches[0];
+        cfg.paths_seq = seq;
+        cfg.snapshot_dir = workdir + "/snap";
+        cfg.start_with_add = start_add;
+        cfg.index_path = bare_idx;
+        cfg.index_out_path = ref_idx;
+        cfg.threads = threads;
+        cfg.batch_threads = threads;
+        cfg.param3 = 2 * K;
+        cfg.log_csv = workdir + "/refine.csv";
+        cfg.query_path = pq_path;
+        cfg.gt_path = pgt_path;
+        cfg.param1 = 16;
+        cfg.param2 = 96;
+        cfg.core_k = arg_or2("TNSW_CORE_K", 20);
+        cfg.prune_ratio = (float)darg_or2("TNSW_RHO", 0.02);
+        cfg.jump_max = arg_or2("TNSW_JUMP", -1);
+        cfg.repeat_max = arg_or2("TNSW_REPEAT", 1);
+        cfg.prune_sample_ratio = darg_or2("TNSW_SAMPLE", 0.7);
+        cfg.efq_prune_init = arg_or2("TNSW_EFQ_PRUNE", 500);
+        cfg.efq_add_init = arg_or2("TNSW_EFQ_ADD", 500);
+        auto t3 = now();
+        int rc = tnsw::refiner::hnsw::run(cfg);
+        t_ref = secs(t3, now());
+        std::cout << "v4 refine: rc=" << rc << " " << t_ref << "s\n";
+        if (rc != 0) return rc;
+    }
+
+    double tot = t_build + t_aggr + t_pq + t_ref;
+    long long ev = 0;
+    for (int b = 0; b < K; b++) ev += by_order ? (cum[rend[b]] - cum[rbeg[b]]) : chunk_events[(size_t)rbeg[b]];
+    std::cout << "v4 done: arm=" << arm << " build=" << t_build << "s aggr=" << t_aggr << "s pseudoq=" << t_pq
+              << "s refine=" << t_ref << "s total=" << tot << "s events=" << ev << "\n";
+    return 0;
+}
+
 int main(int argc, char **argv)
 {
+    if (argc > 1 && std::string(argv[1]) == "v4")
+    {
+        if (argc < 8)
+        {
+            std::cerr << "usage: tnsw_online v4 <base.fvecs> <workdir> <M> <efC> <threads> <arm> [nsample=1000] [seed=1234]\n";
+            return 2;
+        }
+        int nsample = argc > 8 ? std::atoi(argv[8]) : 1000;
+        unsigned seed = argc > 9 ? (unsigned)std::atoi(argv[9]) : 1234;
+        return run_v4(argv[2], argv[3], std::atoi(argv[4]), std::atoi(argv[5]),
+                      std::atoi(argv[6]), argv[7], nsample, seed);
+    }
     if (argc > 1 && std::string(argv[1]) == "eval")
     {
         if (argc < 7)
@@ -440,7 +1053,7 @@ int main(int argc, char **argv)
     std::unordered_map<uint64_t, int> edge_adopt;
     auto ekey = [](const PathRec &r)
     {
-        return ((uint64_t)(uint32_t)r.from << 42) | ((uint64_t)(uint32_t)r.to << 22) | (uint32_t)r.level;
+        return trail_key(r.from, r.to, r.level);
     };
     double t_insert = 0, t_box = 0;
     long long total_events = 0, total_records = 0;

@@ -4,7 +4,7 @@
 *.a
 *.exe
 tnsw_online
-pigr_box
+refine_box
 build_indices
 run_hnsw_final
 run_nsg_final
@@ -17,4 +17,10 @@ run_hcnng_final
 *.bin
 data/
 indices/
-out/
+/out/
+__pycache__/
+paper/figures/
+paper/results_redo4.md
+nsg_online
+pigr_box2
+!reproduce/results/**/*.csv

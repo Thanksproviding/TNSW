@@ -1,0 +1,3896 @@
+##### E36 mnist BEGIN 2026-12-11T15:47:49Z host=ailab nproc=18 pigr_iters=8 nlist=256
+md5 base/q/gt:
+3f23115871e052e89b1853f6ad87cf3b  /mnt/greentoken-data/home/ailab/e36/data/mnist_q1k.fvecs
+f488207c56f7418e39dcd27cee5a739b  /mnt/greentoken-data/home/ailab/e36/data/mnist_gt1k.ivecs
+188400000 /mnt/greentoken-data/home/ailab/e36/data/mnist_base.fvecs
+=== [mnist] hnsw START 2026-12-11T15:47:49Z rss_sampler=2s
+tnsw_online: base=/mnt/greentoken-data/home/ailab/e36/data/mnist_base.fvecs M=16 efc=96 box=OFF iters=2 box_start=1
+base: 60000 x 784
+ins 100/60000 t_ins=0.00271601s t_box=0s events=0
+ins 200/60000 t_ins=0.00828408s t_box=0s events=0
+ins 300/60000 t_ins=0.0151953s t_box=0s events=0
+ins 400/60000 t_ins=0.0230886s t_box=0s events=0
+ins 500/60000 t_ins=0.0318845s t_box=0s events=0
+ins 600/60000 t_ins=0.0414496s t_box=0s events=0
+ins 700/60000 t_ins=0.0514345s t_box=0s events=0
+ins 800/60000 t_ins=0.0620259s t_box=0s events=0
+ins 900/60000 t_ins=0.0727682s t_box=0s events=0
+ins 1000/60000 t_ins=0.0840517s t_box=0s events=0
+ins 1100/60000 t_ins=0.0956676s t_box=0s events=0
+ins 1200/60000 t_ins=0.107499s t_box=0s events=0
+ins 1300/60000 t_ins=0.119787s t_box=0s events=0
+ins 1400/60000 t_ins=0.131929s t_box=0s events=0
+ins 1500/60000 t_ins=0.144257s t_box=0s events=0
+ins 1600/60000 t_ins=0.157217s t_box=0s events=0
+ins 1700/60000 t_ins=0.170147s t_box=0s events=0
+ins 1800/60000 t_ins=0.182979s t_box=0s events=0
+ins 1900/60000 t_ins=0.195775s t_box=0s events=0
+ins 2000/60000 t_ins=0.208773s t_box=0s events=0
+ins 2100/60000 t_ins=0.222326s t_box=0s events=0
+ins 2200/60000 t_ins=0.235297s t_box=0s events=0
+ins 2300/60000 t_ins=0.249516s t_box=0s events=0
+ins 2400/60000 t_ins=0.263234s t_box=0s events=0
+ins 2500/60000 t_ins=0.276771s t_box=0s events=0
+ins 2600/60000 t_ins=0.290566s t_box=0s events=0
+ins 2700/60000 t_ins=0.304619s t_box=0s events=0
+ins 2800/60000 t_ins=0.318503s t_box=0s events=0
+ins 2900/60000 t_ins=0.332049s t_box=0s events=0
+ins 3000/60000 t_ins=0.347359s t_box=0s events=0
+ins 3100/60000 t_ins=0.362546s t_box=0s events=0
+ins 3200/60000 t_ins=0.378094s t_box=0s events=0
+ins 3300/60000 t_ins=0.393038s t_box=0s events=0
+ins 3400/60000 t_ins=0.408538s t_box=0s events=0
+ins 3500/60000 t_ins=0.424001s t_box=0s events=0
+ins 3600/60000 t_ins=0.439017s t_box=0s events=0
+ins 3700/60000 t_ins=0.454341s t_box=0s events=0
+ins 3800/60000 t_ins=0.469859s t_box=0s events=0
+ins 3900/60000 t_ins=0.485423s t_box=0s events=0
+ins 4000/60000 t_ins=0.501097s t_box=0s events=0
+ins 4100/60000 t_ins=0.516609s t_box=0s events=0
+ins 4200/60000 t_ins=0.532336s t_box=0s events=0
+ins 4300/60000 t_ins=0.547737s t_box=0s events=0
+ins 4400/60000 t_ins=0.564241s t_box=0s events=0
+ins 4500/60000 t_ins=0.580157s t_box=0s events=0
+ins 4600/60000 t_ins=0.596007s t_box=0s events=0
+ins 4700/60000 t_ins=0.611749s t_box=0s events=0
+ins 4800/60000 t_ins=0.6276s t_box=0s events=0
+ins 4900/60000 t_ins=0.643585s t_box=0s events=0
+ins 5000/60000 t_ins=0.658926s t_box=0s events=0
+ins 5100/60000 t_ins=0.675086s t_box=0s events=0
+ins 5200/60000 t_ins=0.691392s t_box=0s events=0
+ins 5300/60000 t_ins=0.706796s t_box=0s events=0
+ins 5400/60000 t_ins=0.723272s t_box=0s events=0
+ins 5500/60000 t_ins=0.740146s t_box=0s events=0
+ins 5600/60000 t_ins=0.756791s t_box=0s events=0
+ins 5700/60000 t_ins=0.773788s t_box=0s events=0
+ins 5800/60000 t_ins=0.79159s t_box=0s events=0
+ins 5900/60000 t_ins=0.809064s t_box=0s events=0
+ins 6000/60000 t_ins=0.8256s t_box=0s events=0
+ins 6100/60000 t_ins=0.842802s t_box=0s events=0
+ins 6200/60000 t_ins=0.85887s t_box=0s events=0
+ins 6300/60000 t_ins=0.876389s t_box=0s events=0
+ins 6400/60000 t_ins=0.894277s t_box=0s events=0
+ins 6500/60000 t_ins=0.912163s t_box=0s events=0
+ins 6600/60000 t_ins=0.929294s t_box=0s events=0
+ins 6700/60000 t_ins=0.947188s t_box=0s events=0
+ins 6800/60000 t_ins=0.965762s t_box=0s events=0
+ins 6900/60000 t_ins=0.984093s t_box=0s events=0
+ins 7000/60000 t_ins=1.00218s t_box=0s events=0
+ins 7100/60000 t_ins=1.02001s t_box=0s events=0
+ins 7200/60000 t_ins=1.03763s t_box=0s events=0
+ins 7300/60000 t_ins=1.05639s t_box=0s events=0
+ins 7400/60000 t_ins=1.07523s t_box=0s events=0
+ins 7500/60000 t_ins=1.09348s t_box=0s events=0
+ins 7600/60000 t_ins=1.11142s t_box=0s events=0
+ins 7700/60000 t_ins=1.1296s t_box=0s events=0
+ins 7800/60000 t_ins=1.14781s t_box=0s events=0
+ins 7900/60000 t_ins=1.16583s t_box=0s events=0
+ins 8000/60000 t_ins=1.18441s t_box=0s events=0
+ins 8100/60000 t_ins=1.20272s t_box=0s events=0
+ins 8200/60000 t_ins=1.22156s t_box=0s events=0
+ins 8300/60000 t_ins=1.24052s t_box=0s events=0
+ins 8400/60000 t_ins=1.25863s t_box=0s events=0
+ins 8500/60000 t_ins=1.27747s t_box=0s events=0
+ins 8600/60000 t_ins=1.29577s t_box=0s events=0
+ins 8700/60000 t_ins=1.3152s t_box=0s events=0
+ins 8800/60000 t_ins=1.33466s t_box=0s events=0
+ins 8900/60000 t_ins=1.3531s t_box=0s events=0
+ins 9000/60000 t_ins=1.37243s t_box=0s events=0
+ins 9100/60000 t_ins=1.39171s t_box=0s events=0
+ins 9200/60000 t_ins=1.41096s t_box=0s events=0
+ins 9300/60000 t_ins=1.43107s t_box=0s events=0
+ins 9400/60000 t_ins=1.45088s t_box=0s events=0
+ins 9500/60000 t_ins=1.4699s t_box=0s events=0
+ins 9600/60000 t_ins=1.48998s t_box=0s events=0
+ins 9700/60000 t_ins=1.5095s t_box=0s events=0
+ins 9800/60000 t_ins=1.52982s t_box=0s events=0
+ins 9900/60000 t_ins=1.55013s t_box=0s events=0
+ins 10000/60000 t_ins=1.5703s t_box=0s events=0
+ins 10100/60000 t_ins=1.5908s t_box=0s events=0
+ins 10200/60000 t_ins=1.61047s t_box=0s events=0
+ins 10300/60000 t_ins=1.63076s t_box=0s events=0
+ins 10400/60000 t_ins=1.6507s t_box=0s events=0
+ins 10500/60000 t_ins=1.67077s t_box=0s events=0
+ins 10600/60000 t_ins=1.6914s t_box=0s events=0
+ins 10700/60000 t_ins=1.71238s t_box=0s events=0
+ins 10800/60000 t_ins=1.73364s t_box=0s events=0
+ins 10900/60000 t_ins=1.75428s t_box=0s events=0
+ins 11000/60000 t_ins=1.77484s t_box=0s events=0
+ins 11100/60000 t_ins=1.79629s t_box=0s events=0
+ins 11200/60000 t_ins=1.81748s t_box=0s events=0
+ins 11300/60000 t_ins=1.83762s t_box=0s events=0
+ins 11400/60000 t_ins=1.85929s t_box=0s events=0
+ins 11500/60000 t_ins=1.88278s t_box=0s events=0
+ins 11600/60000 t_ins=1.90345s t_box=0s events=0
+ins 11700/60000 t_ins=1.92445s t_box=0s events=0
+ins 11800/60000 t_ins=1.94728s t_box=0s events=0
+ins 11900/60000 t_ins=1.96988s t_box=0s events=0
+ins 12000/60000 t_ins=1.99233s t_box=0s events=0
+ins 12100/60000 t_ins=2.01434s t_box=0s events=0
+ins 12200/60000 t_ins=2.03632s t_box=0s events=0
+ins 12300/60000 t_ins=2.0584s t_box=0s events=0
+ins 12400/60000 t_ins=2.08s t_box=0s events=0
+ins 12500/60000 t_ins=2.10255s t_box=0s events=0
+ins 12600/60000 t_ins=2.12474s t_box=0s events=0
+ins 12700/60000 t_ins=2.14718s t_box=0s events=0
+ins 12800/60000 t_ins=2.16965s t_box=0s events=0
+ins 12900/60000 t_ins=2.19177s t_box=0s events=0
+ins 13000/60000 t_ins=2.21487s t_box=0s events=0
+ins 13100/60000 t_ins=2.23734s t_box=0s events=0
+ins 13200/60000 t_ins=2.25911s t_box=0s events=0
+ins 13300/60000 t_ins=2.28167s t_box=0s events=0
+ins 13400/60000 t_ins=2.30454s t_box=0s events=0
+ins 13500/60000 t_ins=2.32854s t_box=0s events=0
+ins 13600/60000 t_ins=2.35142s t_box=0s events=0
+ins 13700/60000 t_ins=2.37524s t_box=0s events=0
+ins 13800/60000 t_ins=2.39971s t_box=0s events=0
+ins 13900/60000 t_ins=2.42243s t_box=0s events=0
+ins 14000/60000 t_ins=2.44653s t_box=0s events=0
+ins 14100/60000 t_ins=2.46963s t_box=0s events=0
+ins 14200/60000 t_ins=2.49278s t_box=0s events=0
+ins 14300/60000 t_ins=2.51644s t_box=0s events=0
+ins 14400/60000 t_ins=2.54002s t_box=0s events=0
+ins 14500/60000 t_ins=2.56536s t_box=0s events=0
+ins 14600/60000 t_ins=2.59047s t_box=0s events=0
+ins 14700/60000 t_ins=2.61422s t_box=0s events=0
+ins 14800/60000 t_ins=2.63776s t_box=0s events=0
+ins 14900/60000 t_ins=2.66182s t_box=0s events=0
+ins 15000/60000 t_ins=2.68554s t_box=0s events=0
+ins 15100/60000 t_ins=2.70989s t_box=0s events=0
+ins 15200/60000 t_ins=2.73503s t_box=0s events=0
+ins 15300/60000 t_ins=2.75979s t_box=0s events=0
+ins 15400/60000 t_ins=2.78409s t_box=0s events=0
+ins 15500/60000 t_ins=2.80992s t_box=0s events=0
+ins 15600/60000 t_ins=2.83535s t_box=0s events=0
+ins 15700/60000 t_ins=2.86083s t_box=0s events=0
+ins 15800/60000 t_ins=2.88687s t_box=0s events=0
+ins 15900/60000 t_ins=2.91527s t_box=0s events=0
+ins 16000/60000 t_ins=2.94019s t_box=0s events=0
+ins 16100/60000 t_ins=2.96687s t_box=0s events=0
+ins 16200/60000 t_ins=2.99281s t_box=0s events=0
+ins 16300/60000 t_ins=3.01819s t_box=0s events=0
+ins 16400/60000 t_ins=3.04387s t_box=0s events=0
+ins 16500/60000 t_ins=3.06962s t_box=0s events=0
+ins 16600/60000 t_ins=3.09556s t_box=0s events=0
+ins 16700/60000 t_ins=3.12156s t_box=0s events=0
+ins 16800/60000 t_ins=3.14722s t_box=0s events=0
+ins 16900/60000 t_ins=3.17371s t_box=0s events=0
+ins 17000/60000 t_ins=3.19898s t_box=0s events=0
+ins 17100/60000 t_ins=3.22475s t_box=0s events=0
+ins 17200/60000 t_ins=3.25076s t_box=0s events=0
+ins 17300/60000 t_ins=3.27701s t_box=0s events=0
+ins 17400/60000 t_ins=3.30237s t_box=0s events=0
+ins 17500/60000 t_ins=3.32861s t_box=0s events=0
+ins 17600/60000 t_ins=3.35631s t_box=0s events=0
+ins 17700/60000 t_ins=3.38497s t_box=0s events=0
+ins 17800/60000 t_ins=3.41139s t_box=0s events=0
+ins 17900/60000 t_ins=3.43695s t_box=0s events=0
+ins 18000/60000 t_ins=3.46415s t_box=0s events=0
+ins 18100/60000 t_ins=3.49076s t_box=0s events=0
+ins 18200/60000 t_ins=3.51623s t_box=0s events=0
+ins 18300/60000 t_ins=3.54238s t_box=0s events=0
+ins 18400/60000 t_ins=3.57037s t_box=0s events=0
+ins 18500/60000 t_ins=3.59793s t_box=0s events=0
+ins 18600/60000 t_ins=3.62543s t_box=0s events=0
+ins 18700/60000 t_ins=3.654s t_box=0s events=0
+ins 18800/60000 t_ins=3.68156s t_box=0s events=0
+ins 18900/60000 t_ins=3.70825s t_box=0s events=0
+ins 19000/60000 t_ins=3.73502s t_box=0s events=0
+ins 19100/60000 t_ins=3.76172s t_box=0s events=0
+ins 19200/60000 t_ins=3.78884s t_box=0s events=0
+ins 19300/60000 t_ins=3.81629s t_box=0s events=0
+ins 19400/60000 t_ins=3.84372s t_box=0s events=0
+ins 19500/60000 t_ins=3.8712s t_box=0s events=0
+ins 19600/60000 t_ins=3.89861s t_box=0s events=0
+ins 19700/60000 t_ins=3.92597s t_box=0s events=0
+ins 19800/60000 t_ins=3.95357s t_box=0s events=0
+ins 19900/60000 t_ins=3.98152s t_box=0s events=0
+ins 20000/60000 t_ins=4.0066s t_box=0s events=0
+ins 20100/60000 t_ins=4.03307s t_box=0s events=0
+ins 20200/60000 t_ins=4.06087s t_box=0s events=0
+ins 20300/60000 t_ins=4.08925s t_box=0s events=0
+ins 20400/60000 t_ins=4.11691s t_box=0s events=0
+ins 20500/60000 t_ins=4.14457s t_box=0s events=0
+ins 20600/60000 t_ins=4.17257s t_box=0s events=0
+ins 20700/60000 t_ins=4.20108s t_box=0s events=0
+ins 20800/60000 t_ins=4.22908s t_box=0s events=0
+ins 20900/60000 t_ins=4.25626s t_box=0s events=0
+ins 21000/60000 t_ins=4.28522s t_box=0s events=0
+ins 21100/60000 t_ins=4.3134s t_box=0s events=0
+ins 21200/60000 t_ins=4.34168s t_box=0s events=0
+ins 21300/60000 t_ins=4.37015s t_box=0s events=0
+ins 21400/60000 t_ins=4.39798s t_box=0s events=0
+ins 21500/60000 t_ins=4.42618s t_box=0s events=0
+ins 21600/60000 t_ins=4.45455s t_box=0s events=0
+ins 21700/60000 t_ins=4.48328s t_box=0s events=0
+ins 21800/60000 t_ins=4.51199s t_box=0s events=0
+ins 21900/60000 t_ins=4.54068s t_box=0s events=0
+ins 22000/60000 t_ins=4.56782s t_box=0s events=0
+ins 22100/60000 t_ins=4.59537s t_box=0s events=0
+ins 22200/60000 t_ins=4.6234s t_box=0s events=0
+ins 22300/60000 t_ins=4.65331s t_box=0s events=0
+ins 22400/60000 t_ins=4.68152s t_box=0s events=0
+ins 22500/60000 t_ins=4.71071s t_box=0s events=0
+ins 22600/60000 t_ins=4.74009s t_box=0s events=0
+ins 22700/60000 t_ins=4.76903s t_box=0s events=0
+ins 22800/60000 t_ins=4.79864s t_box=0s events=0
+ins 22900/60000 t_ins=4.8272s t_box=0s events=0
+ins 23000/60000 t_ins=4.8548s t_box=0s events=0
+ins 23100/60000 t_ins=4.88331s t_box=0s events=0
+ins 23200/60000 t_ins=4.91392s t_box=0s events=0
+ins 23300/60000 t_ins=4.94438s t_box=0s events=0
+ins 23400/60000 t_ins=4.97294s t_box=0s events=0
+ins 23500/60000 t_ins=5.00318s t_box=0s events=0
+ins 23600/60000 t_ins=5.03258s t_box=0s events=0
+ins 23700/60000 t_ins=5.06239s t_box=0s events=0
+ins 23800/60000 t_ins=5.09179s t_box=0s events=0
+ins 23900/60000 t_ins=5.12281s t_box=0s events=0
+ins 24000/60000 t_ins=5.15317s t_box=0s events=0
+ins 24100/60000 t_ins=5.18392s t_box=0s events=0
+ins 24200/60000 t_ins=5.21382s t_box=0s events=0
+ins 24300/60000 t_ins=5.24275s t_box=0s events=0
+ins 24400/60000 t_ins=5.2718s t_box=0s events=0
+ins 24500/60000 t_ins=5.30191s t_box=0s events=0
+ins 24600/60000 t_ins=5.3322s t_box=0s events=0
+ins 24700/60000 t_ins=5.36328s t_box=0s events=0
+ins 24800/60000 t_ins=5.3936s t_box=0s events=0
+ins 24900/60000 t_ins=5.42352s t_box=0s events=0
+ins 25000/60000 t_ins=5.45222s t_box=0s events=0
+ins 25100/60000 t_ins=5.48272s t_box=0s events=0
+ins 25200/60000 t_ins=5.51419s t_box=0s events=0
+ins 25300/60000 t_ins=5.5453s t_box=0s events=0
+ins 25400/60000 t_ins=5.5752s t_box=0s events=0
+ins 25500/60000 t_ins=5.6041s t_box=0s events=0
+ins 25600/60000 t_ins=5.63451s t_box=0s events=0
+ins 25700/60000 t_ins=5.66622s t_box=0s events=0
+ins 25800/60000 t_ins=5.69628s t_box=0s events=0
+ins 25900/60000 t_ins=5.72609s t_box=0s events=0
+ins 26000/60000 t_ins=5.75699s t_box=0s events=0
+ins 26100/60000 t_ins=5.78817s t_box=0s events=0
+ins 26200/60000 t_ins=5.81916s t_box=0s events=0
+ins 26300/60000 t_ins=5.8503s t_box=0s events=0
+ins 26400/60000 t_ins=5.88191s t_box=0s events=0
+ins 26500/60000 t_ins=5.91259s t_box=0s events=0
+ins 26600/60000 t_ins=5.94466s t_box=0s events=0
+ins 26700/60000 t_ins=5.97733s t_box=0s events=0
+ins 26800/60000 t_ins=6.00881s t_box=0s events=0
+ins 26900/60000 t_ins=6.03997s t_box=0s events=0
+ins 27000/60000 t_ins=6.07195s t_box=0s events=0
+ins 27100/60000 t_ins=6.10404s t_box=0s events=0
+ins 27200/60000 t_ins=6.13627s t_box=0s events=0
+ins 27300/60000 t_ins=6.16784s t_box=0s events=0
+ins 27400/60000 t_ins=6.19885s t_box=0s events=0
+ins 27500/60000 t_ins=6.22949s t_box=0s events=0
+ins 27600/60000 t_ins=6.26098s t_box=0s events=0
+ins 27700/60000 t_ins=6.29196s t_box=0s events=0
+ins 27800/60000 t_ins=6.3246s t_box=0s events=0
+ins 27900/60000 t_ins=6.35561s t_box=0s events=0
+ins 28000/60000 t_ins=6.38842s t_box=0s events=0
+ins 28100/60000 t_ins=6.41965s t_box=0s events=0
+ins 28200/60000 t_ins=6.45241s t_box=0s events=0
+ins 28300/60000 t_ins=6.48353s t_box=0s events=0
+ins 28400/60000 t_ins=6.51582s t_box=0s events=0
+ins 28500/60000 t_ins=6.54873s t_box=0s events=0
+ins 28600/60000 t_ins=6.58003s t_box=0s events=0
+ins 28700/60000 t_ins=6.61101s t_box=0s events=0
+ins 28800/60000 t_ins=6.64259s t_box=0s events=0
+ins 28900/60000 t_ins=6.67342s t_box=0s events=0
+ins 29000/60000 t_ins=6.70589s t_box=0s events=0
+ins 29100/60000 t_ins=6.73912s t_box=0s events=0
+ins 29200/60000 t_ins=6.77329s t_box=0s events=0
+ins 29300/60000 t_ins=6.80555s t_box=0s events=0
+ins 29400/60000 t_ins=6.8383s t_box=0s events=0
+ins 29500/60000 t_ins=6.87002s t_box=0s events=0
+ins 29600/60000 t_ins=6.9019s t_box=0s events=0
+ins 29700/60000 t_ins=6.93553s t_box=0s events=0
+ins 29800/60000 t_ins=6.96892s t_box=0s events=0
+ins 29900/60000 t_ins=7.00098s t_box=0s events=0
+ins 30000/60000 t_ins=7.03433s t_box=0s events=0
+ins 30100/60000 t_ins=7.06703s t_box=0s events=0
+ins 30200/60000 t_ins=7.0977s t_box=0s events=0
+ins 30300/60000 t_ins=7.12917s t_box=0s events=0
+ins 30400/60000 t_ins=7.16174s t_box=0s events=0
+ins 30500/60000 t_ins=7.19432s t_box=0s events=0
+ins 30600/60000 t_ins=7.22716s t_box=0s events=0
+ins 30700/60000 t_ins=7.25948s t_box=0s events=0
+ins 30800/60000 t_ins=7.2927s t_box=0s events=0
+ins 30900/60000 t_ins=7.32621s t_box=0s events=0
+ins 31000/60000 t_ins=7.35798s t_box=0s events=0
+ins 31100/60000 t_ins=7.39153s t_box=0s events=0
+ins 31200/60000 t_ins=7.42574s t_box=0s events=0
+ins 31300/60000 t_ins=7.45926s t_box=0s events=0
+ins 31400/60000 t_ins=7.49157s t_box=0s events=0
+ins 31500/60000 t_ins=7.52529s t_box=0s events=0
+ins 31600/60000 t_ins=7.55861s t_box=0s events=0
+ins 31700/60000 t_ins=7.59208s t_box=0s events=0
+ins 31800/60000 t_ins=7.62466s t_box=0s events=0
+ins 31900/60000 t_ins=7.6566s t_box=0s events=0
+ins 32000/60000 t_ins=7.68883s t_box=0s events=0
+ins 32100/60000 t_ins=7.72178s t_box=0s events=0
+ins 32200/60000 t_ins=7.75429s t_box=0s events=0
+ins 32300/60000 t_ins=7.78533s t_box=0s events=0
+ins 32400/60000 t_ins=7.81805s t_box=0s events=0
+ins 32500/60000 t_ins=7.8496s t_box=0s events=0
+ins 32600/60000 t_ins=7.88229s t_box=0s events=0
+ins 32700/60000 t_ins=7.91571s t_box=0s events=0
+ins 32800/60000 t_ins=7.94937s t_box=0s events=0
+ins 32900/60000 t_ins=7.98202s t_box=0s events=0
+ins 33000/60000 t_ins=8.0158s t_box=0s events=0
+ins 33100/60000 t_ins=8.04812s t_box=0s events=0
+ins 33200/60000 t_ins=8.0804s t_box=0s events=0
+ins 33300/60000 t_ins=8.11423s t_box=0s events=0
+ins 33400/60000 t_ins=8.14773s t_box=0s events=0
+ins 33500/60000 t_ins=8.18141s t_box=0s events=0
+ins 33600/60000 t_ins=8.21605s t_box=0s events=0
+ins 33700/60000 t_ins=8.24949s t_box=0s events=0
+ins 33800/60000 t_ins=8.28331s t_box=0s events=0
+ins 33900/60000 t_ins=8.31803s t_box=0s events=0
+ins 34000/60000 t_ins=8.35063s t_box=0s events=0
+ins 34100/60000 t_ins=8.38363s t_box=0s events=0
+ins 34200/60000 t_ins=8.4163s t_box=0s events=0
+ins 34300/60000 t_ins=8.44991s t_box=0s events=0
+ins 34400/60000 t_ins=8.48459s t_box=0s events=0
+ins 34500/60000 t_ins=8.51953s t_box=0s events=0
+ins 34600/60000 t_ins=8.55427s t_box=0s events=0
+ins 34700/60000 t_ins=8.58862s t_box=0s events=0
+ins 34800/60000 t_ins=8.62215s t_box=0s events=0
+ins 34900/60000 t_ins=8.65613s t_box=0s events=0
+ins 35000/60000 t_ins=8.68991s t_box=0s events=0
+ins 35100/60000 t_ins=8.7248s t_box=0s events=0
+ins 35200/60000 t_ins=8.75918s t_box=0s events=0
+ins 35300/60000 t_ins=8.7934s t_box=0s events=0
+ins 35400/60000 t_ins=8.82808s t_box=0s events=0
+ins 35500/60000 t_ins=8.86125s t_box=0s events=0
+ins 35600/60000 t_ins=8.89461s t_box=0s events=0
+ins 35700/60000 t_ins=8.92849s t_box=0s events=0
+ins 35800/60000 t_ins=8.96332s t_box=0s events=0
+ins 35900/60000 t_ins=8.99637s t_box=0s events=0
+ins 36000/60000 t_ins=9.03148s t_box=0s events=0
+ins 36100/60000 t_ins=9.06674s t_box=0s events=0
+ins 36200/60000 t_ins=9.10085s t_box=0s events=0
+ins 36300/60000 t_ins=9.13494s t_box=0s events=0
+ins 36400/60000 t_ins=9.16886s t_box=0s events=0
+ins 36500/60000 t_ins=9.20315s t_box=0s events=0
+ins 36600/60000 t_ins=9.23717s t_box=0s events=0
+ins 36700/60000 t_ins=9.27283s t_box=0s events=0
+ins 36800/60000 t_ins=9.3079s t_box=0s events=0
+ins 36900/60000 t_ins=9.34462s t_box=0s events=0
+ins 37000/60000 t_ins=9.37978s t_box=0s events=0
+ins 37100/60000 t_ins=9.41548s t_box=0s events=0
+ins 37200/60000 t_ins=9.44988s t_box=0s events=0
+ins 37300/60000 t_ins=9.4845s t_box=0s events=0
+ins 37400/60000 t_ins=9.52038s t_box=0s events=0
+ins 37500/60000 t_ins=9.55675s t_box=0s events=0
+ins 37600/60000 t_ins=9.59197s t_box=0s events=0
+ins 37700/60000 t_ins=9.62676s t_box=0s events=0
+ins 37800/60000 t_ins=9.66043s t_box=0s events=0
+ins 37900/60000 t_ins=9.69433s t_box=0s events=0
+ins 38000/60000 t_ins=9.72973s t_box=0s events=0
+ins 38100/60000 t_ins=9.76476s t_box=0s events=0
+ins 38200/60000 t_ins=9.80045s t_box=0s events=0
+ins 38300/60000 t_ins=9.83485s t_box=0s events=0
+ins 38400/60000 t_ins=9.8708s t_box=0s events=0
+ins 38500/60000 t_ins=9.90539s t_box=0s events=0
+ins 38600/60000 t_ins=9.94032s t_box=0s events=0
+ins 38700/60000 t_ins=9.97567s t_box=0s events=0
+ins 38800/60000 t_ins=10.0112s t_box=0s events=0
+ins 38900/60000 t_ins=10.0487s t_box=0s events=0
+ins 39000/60000 t_ins=10.0847s t_box=0s events=0
+ins 39100/60000 t_ins=10.1189s t_box=0s events=0
+ins 39200/60000 t_ins=10.154s t_box=0s events=0
+ins 39300/60000 t_ins=10.1893s t_box=0s events=0
+ins 39400/60000 t_ins=10.2256s t_box=0s events=0
+ins 39500/60000 t_ins=10.2626s t_box=0s events=0
+ins 39600/60000 t_ins=10.2978s t_box=0s events=0
+ins 39700/60000 t_ins=10.3326s t_box=0s events=0
+ins 39800/60000 t_ins=10.3685s t_box=0s events=0
+ins 39900/60000 t_ins=10.4043s t_box=0s events=0
+ins 40000/60000 t_ins=10.4416s t_box=0s events=0
+ins 40100/60000 t_ins=10.4764s t_box=0s events=0
+ins 40200/60000 t_ins=10.5121s t_box=0s events=0
+ins 40300/60000 t_ins=10.5474s t_box=0s events=0
+ins 40400/60000 t_ins=10.5812s t_box=0s events=0
+ins 40500/60000 t_ins=10.6157s t_box=0s events=0
+ins 40600/60000 t_ins=10.6505s t_box=0s events=0
+ins 40700/60000 t_ins=10.6863s t_box=0s events=0
+ins 40800/60000 t_ins=10.7211s t_box=0s events=0
+ins 40900/60000 t_ins=10.7556s t_box=0s events=0
+ins 41000/60000 t_ins=10.7909s t_box=0s events=0
+ins 41100/60000 t_ins=10.8264s t_box=0s events=0
+ins 41200/60000 t_ins=10.863s t_box=0s events=0
+ins 41300/60000 t_ins=10.8977s t_box=0s events=0
+ins 41400/60000 t_ins=10.9325s t_box=0s events=0
+ins 41500/60000 t_ins=10.9659s t_box=0s events=0
+ins 41600/60000 t_ins=11.0005s t_box=0s events=0
+ins 41700/60000 t_ins=11.0358s t_box=0s events=0
+ins 41800/60000 t_ins=11.0728s t_box=0s events=0
+ins 41900/60000 t_ins=11.1073s t_box=0s events=0
+ins 42000/60000 t_ins=11.1428s t_box=0s events=0
+ins 42100/60000 t_ins=11.179s t_box=0s events=0
+ins 42200/60000 t_ins=11.2127s t_box=0s events=0
+ins 42300/60000 t_ins=11.2482s t_box=0s events=0
+ins 42400/60000 t_ins=11.2857s t_box=0s events=0
+ins 42500/60000 t_ins=11.3212s t_box=0s events=0
+ins 42600/60000 t_ins=11.3568s t_box=0s events=0
+ins 42700/60000 t_ins=11.3917s t_box=0s events=0
+ins 42800/60000 t_ins=11.4279s t_box=0s events=0
+ins 42900/60000 t_ins=11.464s t_box=0s events=0
+ins 43000/60000 t_ins=11.5006s t_box=0s events=0
+ins 43100/60000 t_ins=11.5361s t_box=0s events=0
+ins 43200/60000 t_ins=11.5715s t_box=0s events=0
+ins 43300/60000 t_ins=11.6082s t_box=0s events=0
+ins 43400/60000 t_ins=11.643s t_box=0s events=0
+ins 43500/60000 t_ins=11.678s t_box=0s events=0
+ins 43600/60000 t_ins=11.7152s t_box=0s events=0
+ins 43700/60000 t_ins=11.7516s t_box=0s events=0
+ins 43800/60000 t_ins=11.7876s t_box=0s events=0
+ins 43900/60000 t_ins=11.8247s t_box=0s events=0
+ins 44000/60000 t_ins=11.8606s t_box=0s events=0
+ins 44100/60000 t_ins=11.8969s t_box=0s events=0
+ins 44200/60000 t_ins=11.9325s t_box=0s events=0
+ins 44300/60000 t_ins=11.9691s t_box=0s events=0
+ins 44400/60000 t_ins=12.0038s t_box=0s events=0
+ins 44500/60000 t_ins=12.0387s t_box=0s events=0
+ins 44600/60000 t_ins=12.0748s t_box=0s events=0
+ins 44700/60000 t_ins=12.1119s t_box=0s events=0
+ins 44800/60000 t_ins=12.1487s t_box=0s events=0
+ins 44900/60000 t_ins=12.1857s t_box=0s events=0
+ins 45000/60000 t_ins=12.2228s t_box=0s events=0
+ins 45100/60000 t_ins=12.26s t_box=0s events=0
+ins 45200/60000 t_ins=12.2966s t_box=0s events=0
+ins 45300/60000 t_ins=12.3332s t_box=0s events=0
+ins 45400/60000 t_ins=12.3705s t_box=0s events=0
+ins 45500/60000 t_ins=12.407s t_box=0s events=0
+ins 45600/60000 t_ins=12.4447s t_box=0s events=0
+ins 45700/60000 t_ins=12.4799s t_box=0s events=0
+ins 45800/60000 t_ins=12.5177s t_box=0s events=0
+ins 45900/60000 t_ins=12.5572s t_box=0s events=0
+ins 46000/60000 t_ins=12.5948s t_box=0s events=0
+ins 46100/60000 t_ins=12.6342s t_box=0s events=0
+ins 46200/60000 t_ins=12.671s t_box=0s events=0
+ins 46300/60000 t_ins=12.7089s t_box=0s events=0
+ins 46400/60000 t_ins=12.7438s t_box=0s events=0
+ins 46500/60000 t_ins=12.7814s t_box=0s events=0
+ins 46600/60000 t_ins=12.8177s t_box=0s events=0
+ins 46700/60000 t_ins=12.8547s t_box=0s events=0
+ins 46800/60000 t_ins=12.8932s t_box=0s events=0
+ins 46900/60000 t_ins=12.9326s t_box=0s events=0
+ins 47000/60000 t_ins=12.97s t_box=0s events=0
+ins 47100/60000 t_ins=13.0065s t_box=0s events=0
+ins 47200/60000 t_ins=13.0439s t_box=0s events=0
+ins 47300/60000 t_ins=13.0823s t_box=0s events=0
+ins 47400/60000 t_ins=13.1203s t_box=0s events=0
+ins 47500/60000 t_ins=13.1572s t_box=0s events=0
+ins 47600/60000 t_ins=13.1925s t_box=0s events=0
+ins 47700/60000 t_ins=13.2287s t_box=0s events=0
+ins 47800/60000 t_ins=13.2641s t_box=0s events=0
+ins 47900/60000 t_ins=13.3023s t_box=0s events=0
+ins 48000/60000 t_ins=13.3378s t_box=0s events=0
+ins 48100/60000 t_ins=13.3745s t_box=0s events=0
+ins 48200/60000 t_ins=13.4108s t_box=0s events=0
+ins 48300/60000 t_ins=13.4479s t_box=0s events=0
+ins 48400/60000 t_ins=13.4862s t_box=0s events=0
+ins 48500/60000 t_ins=13.5241s t_box=0s events=0
+ins 48600/60000 t_ins=13.5619s t_box=0s events=0
+ins 48700/60000 t_ins=13.5993s t_box=0s events=0
+ins 48800/60000 t_ins=13.6386s t_box=0s events=0
+ins 48900/60000 t_ins=13.6749s t_box=0s events=0
+ins 49000/60000 t_ins=13.7127s t_box=0s events=0
+ins 49100/60000 t_ins=13.7498s t_box=0s events=0
+ins 49200/60000 t_ins=13.787s t_box=0s events=0
+ins 49300/60000 t_ins=13.8238s t_box=0s events=0
+ins 49400/60000 t_ins=13.862s t_box=0s events=0
+ins 49500/60000 t_ins=13.9004s t_box=0s events=0
+ins 49600/60000 t_ins=13.9361s t_box=0s events=0
+ins 49700/60000 t_ins=13.9754s t_box=0s events=0
+ins 49800/60000 t_ins=14.0133s t_box=0s events=0
+ins 49900/60000 t_ins=14.0512s t_box=0s events=0
+ins 50000/60000 t_ins=14.0883s t_box=0s events=0
+ins 50100/60000 t_ins=14.1256s t_box=0s events=0
+ins 50200/60000 t_ins=14.1635s t_box=0s events=0
+ins 50300/60000 t_ins=14.2014s t_box=0s events=0
+ins 50400/60000 t_ins=14.239s t_box=0s events=0
+ins 50500/60000 t_ins=14.2773s t_box=0s events=0
+ins 50600/60000 t_ins=14.3152s t_box=0s events=0
+ins 50700/60000 t_ins=14.3522s t_box=0s events=0
+ins 50800/60000 t_ins=14.3921s t_box=0s events=0
+ins 50900/60000 t_ins=14.4294s t_box=0s events=0
+ins 51000/60000 t_ins=14.4676s t_box=0s events=0
+ins 51100/60000 t_ins=14.5038s t_box=0s events=0
+ins 51200/60000 t_ins=14.5417s t_box=0s events=0
+ins 51300/60000 t_ins=14.5788s t_box=0s events=0
+ins 51400/60000 t_ins=14.6167s t_box=0s events=0
+ins 51500/60000 t_ins=14.6546s t_box=0s events=0
+ins 51600/60000 t_ins=14.6924s t_box=0s events=0
+ins 51700/60000 t_ins=14.7305s t_box=0s events=0
+ins 51800/60000 t_ins=14.7679s t_box=0s events=0
+ins 51900/60000 t_ins=14.8066s t_box=0s events=0
+ins 52000/60000 t_ins=14.8458s t_box=0s events=0
+ins 52100/60000 t_ins=14.8836s t_box=0s events=0
+ins 52200/60000 t_ins=14.919s t_box=0s events=0
+ins 52300/60000 t_ins=14.9583s t_box=0s events=0
+ins 52400/60000 t_ins=14.9962s t_box=0s events=0
+ins 52500/60000 t_ins=15.034s t_box=0s events=0
+ins 52600/60000 t_ins=15.072s t_box=0s events=0
+ins 52700/60000 t_ins=15.1099s t_box=0s events=0
+ins 52800/60000 t_ins=15.1471s t_box=0s events=0
+ins 52900/60000 t_ins=15.1849s t_box=0s events=0
+ins 53000/60000 t_ins=15.2252s t_box=0s events=0
+ins 53100/60000 t_ins=15.2644s t_box=0s events=0
+ins 53200/60000 t_ins=15.3033s t_box=0s events=0
+ins 53300/60000 t_ins=15.3426s t_box=0s events=0
+ins 53400/60000 t_ins=15.3794s t_box=0s events=0
+ins 53500/60000 t_ins=15.4182s t_box=0s events=0
+ins 53600/60000 t_ins=15.4565s t_box=0s events=0
+ins 53700/60000 t_ins=15.4958s t_box=0s events=0
+ins 53800/60000 t_ins=15.5345s t_box=0s events=0
+ins 53900/60000 t_ins=15.5728s t_box=0s events=0
+ins 54000/60000 t_ins=15.6113s t_box=0s events=0
+ins 54100/60000 t_ins=15.649s t_box=0s events=0
+ins 54200/60000 t_ins=15.6888s t_box=0s events=0
+ins 54300/60000 t_ins=15.7278s t_box=0s events=0
+ins 54400/60000 t_ins=15.7658s t_box=0s events=0
+ins 54500/60000 t_ins=15.8048s t_box=0s events=0
+ins 54600/60000 t_ins=15.8439s t_box=0s events=0
+ins 54700/60000 t_ins=15.8833s t_box=0s events=0
+ins 54800/60000 t_ins=15.9234s t_box=0s events=0
+ins 54900/60000 t_ins=15.9602s t_box=0s events=0
+ins 55000/60000 t_ins=15.9984s t_box=0s events=0
+ins 55100/60000 t_ins=16.0359s t_box=0s events=0
+ins 55200/60000 t_ins=16.0744s t_box=0s events=0
+ins 55300/60000 t_ins=16.114s t_box=0s events=0
+ins 55400/60000 t_ins=16.1524s t_box=0s events=0
+ins 55500/60000 t_ins=16.1932s t_box=0s events=0
+ins 55600/60000 t_ins=16.2313s t_box=0s events=0
+ins 55700/60000 t_ins=16.2695s t_box=0s events=0
+ins 55800/60000 t_ins=16.3084s t_box=0s events=0
+ins 55900/60000 t_ins=16.3483s t_box=0s events=0
+ins 56000/60000 t_ins=16.3873s t_box=0s events=0
+ins 56100/60000 t_ins=16.4248s t_box=0s events=0
+ins 56200/60000 t_ins=16.4635s t_box=0s events=0
+ins 56300/60000 t_ins=16.5032s t_box=0s events=0
+ins 56400/60000 t_ins=16.5425s t_box=0s events=0
+ins 56500/60000 t_ins=16.5835s t_box=0s events=0
+ins 56600/60000 t_ins=16.6221s t_box=0s events=0
+ins 56700/60000 t_ins=16.6595s t_box=0s events=0
+ins 56800/60000 t_ins=16.6973s t_box=0s events=0
+ins 56900/60000 t_ins=16.7362s t_box=0s events=0
+ins 57000/60000 t_ins=16.7747s t_box=0s events=0
+ins 57100/60000 t_ins=16.8123s t_box=0s events=0
+ins 57200/60000 t_ins=16.8515s t_box=0s events=0
+ins 57300/60000 t_ins=16.8896s t_box=0s events=0
+ins 57400/60000 t_ins=16.929s t_box=0s events=0
+ins 57500/60000 t_ins=16.9668s t_box=0s events=0
+ins 57600/60000 t_ins=17.0041s t_box=0s events=0
+ins 57700/60000 t_ins=17.0452s t_box=0s events=0
+ins 57800/60000 t_ins=17.0836s t_box=0s events=0
+ins 57900/60000 t_ins=17.1215s t_box=0s events=0
+ins 58000/60000 t_ins=17.1601s t_box=0s events=0
+ins 58100/60000 t_ins=17.199s t_box=0s events=0
+ins 58200/60000 t_ins=17.237s t_box=0s events=0
+ins 58300/60000 t_ins=17.2755s t_box=0s events=0
+ins 58400/60000 t_ins=17.3109s t_box=0s events=0
+ins 58500/60000 t_ins=17.3497s t_box=0s events=0
+ins 58600/60000 t_ins=17.3873s t_box=0s events=0
+ins 58700/60000 t_ins=17.4237s t_box=0s events=0
+ins 58800/60000 t_ins=17.4627s t_box=0s events=0
+ins 58900/60000 t_ins=17.5012s t_box=0s events=0
+ins 59000/60000 t_ins=17.5381s t_box=0s events=0
+ins 59100/60000 t_ins=17.575s t_box=0s events=0
+ins 59200/60000 t_ins=17.6115s t_box=0s events=0
+ins 59300/60000 t_ins=17.6486s t_box=0s events=0
+ins 59400/60000 t_ins=17.6849s t_box=0s events=0
+ins 59500/60000 t_ins=17.7202s t_box=0s events=0
+ins 59600/60000 t_ins=17.7562s t_box=0s events=0
+ins 59700/60000 t_ins=17.7936s t_box=0s events=0
+ins 59800/60000 t_ins=17.8313s t_box=0s events=0
+ins 59900/60000 t_ins=17.869s t_box=0s events=0
+ins 60000/60000 t_ins=17.9033s t_box=0s events=0
+tnsw_online done: insert=17.9033s box=0s events=0 records=0
+ User time (seconds): 17.93; System time (seconds): 0.14; Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.08; Maximum resident set size (kbytes): 201888;
+rss_peak_sampled_kB(tree)=1797004086 201664
+=== [mnist] hnsw END rc=0 2026-12-11T15:48:07Z
+1e2003a3904428a90b8a051775e9030c  /mnt/greentoken-data/home/ailab/e36/out/mnist/hnsw/final.idx
+=== [mnist] tnsw_main START 2026-12-11T15:48:07Z rss_sampler=2s
+v4: base 60000x784 M=16 efc=96 threads=18 arm=main K=2 gate=1 start_add=0 schedule=construction-order points_per_round=42000
+v4 build: 19.6257s events=46255981 | harvest=format-conversion fold_thread=4.35166s build_stalled=3.29e-07s staging_buf_records=4194304 raw_trails_kept=0
+v4 batch 0: insertions=42000 events=30742332 distinct=822682 kept=704317 file=/mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+v4 batch 1: insertions=18000 events=15513649 distinct=1060595 kept=866598 file=/mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+v4 aggregate: 0.504915s (emit of the in-flight-converted tables)
+pseudoq: wrote 1000 queries + pseudo-GT rows (k=100, efq=2000)
+[tnsw::refiner::hnsw] external paths mode: statistics from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin, dynamic efq calibration disabled
+ parameters: R=16, efc=96, =4
+Base CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine.csv
+ Pruningefq_maintree: 500
+ Edge insertionefq_maintree: 500
+ Pruningtargetrecall: 0.9900
+ pseudo-GTfixedefq: 2000
+ QPS kparameters: k1=1, k2=10, k3=50, k4=100
+ parameters: total_batches=1, num_threads=18
+ parameters: total_batches=1, num_threads=18
+ k : 20 (Pruning/pseudo-GT/Edge insertion )
+Update CSV path to: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+ Pruning : 2.0%
+ Edge insertion : 8
+ Edge insertion : 1
+Generated CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+ : ( )
+ Pruning : 70.00%
+ level : 0level~1level Pruning localEdge insertion. 
+
+=== ===
+
+=== ===
+CSV initialized: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+
+=== ===
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=72564.8)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 478.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235194
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 57065.5
+ totaldistance evaluations: 556719
+ avgdistance evaluations=478.00, aecr=0.24
+,recall=0.99 range target efq, max0 (recall=0.9840, qps=1.0)
+ range target efq, max0 (recall=0.9775, qps=1.0)
+ range target efq, max0 (recall=0.9888, qps=1.0)
+ range target efq, max0 (recall=0.9917, qps=1.0)
+
+=== 1/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 0 uses trail batch 0: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=73010.8)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 478.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235194
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 60664.2
+ totaldistance evaluations: 556719
+ avgdistance evaluations=478.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -364677066->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+[external paths] loaded 704317 records -> 704317 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+edge , : 0.38 
+ edge ( )...
+ : 704317, : 8308596 ( =0.00%)
+ : 552598, : 5417025 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->969162, base 436759, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->40218, base 20023, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=532403, dedup =10649, remove=532403, =436759
+ Level 1: candidate=20195, dedup =404, remove=20195, =20023
+ candidateedge: 11053 ( level)
+ Pruning : seed set. 
+ Level 11053: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=10649, adopted==0=10649 ( discarded>0=10649)
+ Level 1: totaledge=404, adopted==0=404 ( discarded>0=404)
+ Pruning stage: removed edges=11053, cumulative removed=11053
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=73761.2)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 472.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.237238
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 61952.8
+ totaldistance evaluations: 550594
+ avgdistance evaluations=472.00, acer=0.237238
+ range target efq, max1 (recall=0.9830, qps=1.0)
+ range target efq, max1 (recall=0.9768, qps=1.0)
+ range target efq, max1 (recall=0.9885, qps=1.0)
+ range target efq, max1 (recall=0.9915, qps=1.0)
+[e36 round] iter=1 op=prune op_time=0.687 iter_wall=1.270 cum_wall=22.727 op_edges=11053 pruned_cum=11053 truth_add_cum=0 tree_add_cum=0
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter1.idx
+
+=== 2/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=74182.4)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 472.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.237238
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 61563.3
+ totaldistance evaluations: 550594
+ avgdistance evaluations=472.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.47 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9814, qps=132424.0)
+global : targetrecall=0.900, efq=20 ( recall=0.9814, qps=132424.0)
+ seed set recall@20: avg=0.9820, =0.0000, =1.0000, target node=1659/60000
+ recallnode global edge: node =1659, addedge=6539
+ node recall (efq=20, k=20):
+ Node 28: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 53: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 70: Recall@20 0.2500 -> 0.9500 (Δ=0.7000)
+ Node 100: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 132: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 180: Recall@20 0.5500 -> 0.9000 (Δ=0.3500)
+ Node 262: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 318: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 340: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 384: Recall@20 0.7500 -> 0.9500 (Δ=0.2000)
+ global : addedge=6539
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =965052, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.18 
+total Edge insertion : 27252, : 63653, : 0
+ Level 1 addedge=72
+ Level 0 addedge=27180
+ : , 60000 
+ localEdge insertion : addedge=27252
+ Edge insertion stage: local=27252, global=6539, cumulative added (truth=6539, tree=27252, total=33791)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9962, qps=97653.4)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 248.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.231804
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9962
+  QPS: 76515.7
+ totaldistance evaluations: 325878
+ avgdistance evaluations=248.00, acer=0.231804
+ range target efq, max2 (recall=0.9900, qps=1.0)
+ range target efq, max2 (recall=0.9866, qps=1.0)
+ range target efq, max2 (recall=0.9906, qps=1.0)
+ range target efq, max2 (recall=0.9930, qps=1.0)
+[e36 round] iter=2 op=add op_time=17.092 iter_wall=17.569 cum_wall=40.300 op_edges=33791 pruned_cum=11053 truth_add_cum=6539 tree_add_cum=27252
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter2.idx
+
+=== 3/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 1 uses trail batch 1: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9962, qps=133691.0)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 248.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.231804
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9962
+  QPS: 76909.4
+ totaldistance evaluations: 325878
+ avgdistance evaluations=248.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -364677066->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+[external paths] loaded 866598 records -> 866598 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+edge , : 0.49 
+ edge ( )...
+ : 866598, : 3739456 ( =0.00%)
+ : 806344, : 3462828 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->992232, base 219514, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->39886, base 6260, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=772718, dedup =15455, remove=772718, =219514
+ Level 1: candidate=33626, dedup =673, remove=33626, =6260
+ candidateedge: 16128 ( level)
+ Pruning : seed set. 
+ Level 16128: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=15455, adopted==0=15455 ( discarded>0=15455)
+ Level 1: totaledge=673, adopted==0=673 ( discarded>0=673)
+ Pruning stage: removed edges=16128, cumulative removed=27181
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9957, qps=84470.5)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 244.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235267
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9957
+  QPS: 71705.3
+ totaldistance evaluations: 321122
+ avgdistance evaluations=244.00, acer=0.235267
+ range target efq, max3 (recall=0.9880, qps=1.0)
+ range target efq, max3 (recall=0.9854, qps=1.0)
+ range target efq, max3 (recall=0.9901, qps=1.0)
+ range target efq, max3 (recall=0.9924, qps=1.0)
+[e36 round] iter=3 op=prune op_time=0.928 iter_wall=1.300 cum_wall=41.607 op_edges=16128 pruned_cum=27181 truth_add_cum=6539 tree_add_cum=27252
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter3.idx
+
+=== 4/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9957, qps=134923.7)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 244.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235267
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9957
+  QPS: 98330.8
+ totaldistance evaluations: 321122
+ avgdistance evaluations=244.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.84 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9957, qps=131439.7)
+global : targetrecall=0.900, efq=20 ( recall=0.9957, qps=131439.7)
+ seed set recall@20: avg=0.9950, =0.0000, =1.0000, target node=301/60000
+ recallnode global edge: node =301, addedge=1191
+ node recall (efq=20, k=20):
+ Node 500: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1047: Recall@20 0.6000 -> 0.8000 (Δ=0.2000)
+ Node 1053: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1164: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1165: Recall@20 0.8500 -> 0.7000 (Δ=-0.1500)
+ Node 1222: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 1804: Recall@20 0.6500 -> 0.7500 (Δ=0.1000)
+ Node 1875: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ Node 1880: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 2444: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ global : addedge=1191
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =977968, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.44 
+total Edge insertion : 10001, : 63653, : 0
+ Level 1 addedge=22
+ Level 0 addedge=9979
+ : , 60000 
+ localEdge insertion : addedge=10001
+ Edge insertion stage: local=10001, global=1191, cumulative added (truth=7730, tree=37253, total=44983)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9987, qps=100673.8)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 246.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.233203
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9987
+  QPS: 74945.9
+ totaldistance evaluations: 323296
+ avgdistance evaluations=246.00, acer=0.233203
+ range target efq, max4 (recall=0.9890, qps=1.0)
+ range target efq, max4 (recall=0.9854, qps=1.0)
+ range target efq, max4 (recall=0.9909, qps=1.0)
+ range target efq, max4 (recall=0.9928, qps=1.0)
+[e36 round] iter=4 op=add op_time=17.707 iter_wall=18.076 cum_wall=59.690 op_edges=11192 pruned_cum=27181 truth_add_cum=7730 tree_add_cum=37253
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter4.idx
+
+=== Refine ===
+total : removeedge =27181, truth_add=7730, tree_add=37253, totaladd=44983, =3
+[tnsw::refiner::hnsw] refined index saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/ref.idx
+v4 refine: rc=0 38.7455s
+v4 done: arm=main build=19.6257s aggr=0.504915s pseudoq=0.429689s refine=38.7455s total=59.3058s events=46255981
+ User time (seconds): 642.94; System time (seconds): 21.45; Elapsed (wall clock) time (h:mm:ss or m:ss): 0:59.74; Maximum resident set size (kbytes): 700476;
+rss_peak_sampled_kB(tree)=1797004108 674568
+=== [mnist] tnsw_main END rc=0 2026-12-11T15:49:07Z
+24b39b48a7fb01a1c5c1db09b68a4852  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+28f777e78ac6555374acae5531a8dcd8  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+md5sum: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/pq.fvecs: No such file or directory
+md5sum: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/pgt.ivecs: No such file or directory
+0581508e2226eab1cc776ec53040fd94  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/ref.idx
+=== [mnist] pigr START 2026-12-11T15:49:07Z rss_sampler=2s
+pigr_box refine: base=/mnt/greentoken-data/home/ailab/e36/data/mnist_base.fvecs in=/mnt/greentoken-data/home/ailab/e36/out/mnist/hnsw/final.idx out=/mnt/greentoken-data/home/ailab/e36/out/mnist/pigr.idx threads=18 iters=8
+ parameters: R=16, efc=96, =8
+Base CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr.csv
+ Pruningefq_maintree: 500
+ Edge insertionefq_maintree: 500
+ Pruningtargetrecall: 0.9900
+ pseudo-GTfixedefq: 2000
+ QPS kparameters: k1=1, k2=10, k3=50, k4=100
+ parameters: total_batches=1, num_threads=18
+ parameters: total_batches=1, num_threads=18
+ k : 20 (Pruning/pseudo-GT/Edge insertion )
+Update CSV path to: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr_prune0.020_jump8_repeat1.csv
+ Pruning : 2.0%
+ Edge insertion : 8
+ Edge insertion : 1
+Generated CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr_prune0.020_jump8_repeat1.csv
+ : ( )
+ Pruning : 70.00%
+ level : 0level~1level Pruning localEdge insertion. 
+
+=== ===
+
+=== ===
+CSV initialized: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr_prune0.020_jump8_repeat1.csv
+
+=== ===
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9931, qps=72191.1)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 492.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.248981
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9931
+  QPS: 50691.7
+ totaldistance evaluations: 570032
+ avgdistance evaluations=492.00, aecr=0.25
+,recall=0.99 range target efq, max0 (recall=0.8860, qps=1.0)
+ range target efq, max0 (recall=0.9137, qps=1.0)
+ range target efq, max0 (recall=0.9802, qps=1.0)
+ range target efq, max0 (recall=0.9863, qps=1.0)
+
+=== 1/8 ===
+ : Pruning
+ : ( )
+ efq (k=20, targetrecall=0.9900)...
+ range target efq, max42 (recall=0.9903, qps=81257.8)
+ efqparameters...
+Warning: pseudo-GTfixedefq=500 , 42
+Warning: pseudo-GTfixedefq=2000 , 2000
+ Edge insertionefq_maintree: 500 -> 2000
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9931, qps=72435.5)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 492.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.248981
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9931
+  QPS: 59400.2
+ totaldistance evaluations: 570032
+ avgdistance evaluations=492.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 42->42, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -1621089740->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+ Step 1: efq ( recall >= 0.99 efq )
+ 1 , 42000 node ( )
+ 1/1 : range[0, 42000)
+ efq scan: first efq achieving recall>=0.99 is 1 (recall=0.0000, qps=0.0)
+ 1 ...
+ efq scan: first efq achieving recall>=0.99 is 1 (recall=0.0000, qps=0.0)
+edge , : 4.18 
+ edge ( )...
+ : 1067416, : 4084955 ( =0.00%)
+ : 1002792, : 4064739 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->969162, base 84813, Recall@78724: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->40218, base 25292, Recall@24793: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=884349, dedup =17687, remove=884349, =84813
+ Level 1: candidate=14926, dedup =299, remove=14926, =25292
+ candidateedge: 17986 ( level)
+ Pruning : seed set. 
+ Level 60618: totaledge=60885, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=96411, adopted==0=96411 ( discarded>0=53568)
+ Level 1: totaledge=25092, adopted==0=25092 ( discarded>0=7050)
+ Pruning stage: removed edges=60618, cumulative removed=60618
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9918, qps=74628.7)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 471.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.258331
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9918
+  QPS: 57739.3
+ totaldistance evaluations: 544546
+ avgdistance evaluations=471.00, acer=0.258331
+ range target efq, max1 (recall=0.8780, qps=1.0)
+ range target efq, max1 (recall=0.9103, qps=1.0)
+ range target efq, max1 (recall=0.9777, qps=1.0)
+ range target efq, max1 (recall=0.9851, qps=1.0)
+[e36 round] iter=1 op=prune op_time=5.296 cum_wall=6.992 op_edges=60618 pruned_cum=60618 truth_add_cum=0 tree_add_cum=0
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr/snap/iter1.idx
+
+=== 2/8 ===
+ : Edge insertion
+ : ( )
+ efq (k=20, targetrecall=0.9900)...
+ range target efq, max46 (recall=0.9905, qps=79122.9)
+ efqparameters...
+Warning: pseudo-GTfixedefq=42 , 46
+Warning: pseudo-GTfixedefq=2000 , 2000
+ Edge insertionefq_maintree: 2000 -> 2000
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9918, qps=74942.0)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 471.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.258331
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9918
+  QPS: 52909.3
+ totaldistance evaluations: 544546
+ avgdistance evaluations=471.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.39 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9525, qps=134554.6)
+global : targetrecall=0.900, efq=20 ( recall=0.9525, qps=134554.6)
+ seed set recall@20: avg=0.9814, =0.0000, =1.0000, target node=1749/60000
+ recallnode global edge: node =1749, addedge=6875
+ node recall (efq=20, k=20):
+ Node 28: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 53: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 70: Recall@20 0.2500 -> 0.9500 (Δ=0.7000)
+ Node 100: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 132: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 180: Recall@20 0.5500 -> 0.9000 (Δ=0.3500)
+ Node 262: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 318: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 340: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 342: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ global : addedge=6875
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =922469, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.27 
+total Edge insertion : 33713, : 63653, : 0
+ Level 1 addedge=197
+ Level 0 addedge=33516
+ : , 60000 
+ localEdge insertion : addedge=33713
+ Edge insertion stage: local=33713, global=6875, cumulative added (truth=6875, tree=33713, total=40588)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9929, qps=72337.9)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 487.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.251121
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9929
+  QPS: 49047.0
+ totaldistance evaluations: 560509
+ avgdistance evaluations=487.00, acer=0.251121
+ range target efq, max2 (recall=0.8860, qps=1.0)
+ range target efq, max2 (recall=0.9230, qps=1.0)
+ range target efq, max2 (recall=0.9814, qps=1.0)
+ range target efq, max2 (recall=0.9873, qps=1.0)
+[e36 round] iter=2 op=add op_time=17.097 cum_wall=25.112 op_edges=40588 pruned_cum=60618 truth_add_cum=6875 tree_add_cum=33713
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr/snap/iter2.idx
+
+=== 3/8 ===
+ : Pruning
+ : ( )
+ efq (k=20, targetrecall=0.9900)...
+ range target efq, max42 (recall=0.9905, qps=81809.8)
+ efqparameters...
+Warning: pseudo-GTfixedefq=46 , 42
+Warning: pseudo-GTfixedefq=2000 , 2000
+ Edge insertionefq_maintree: 2000 -> 2000
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9929, qps=72270.8)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 487.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.251121
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9929
+  QPS: 59241.8
+ totaldistance evaluations: 560509
+ avgdistance evaluations=487.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 42->42, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -1621089740->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+ Step 1: efq ( recall >= 0.99 efq )
+ 1 , 42000 node ( )
+ 1/1 : range[0, 42000)
+ efq scan: first efq achieving recall>=0.99 is 0 (recall=0.0000, qps=0.0)
+ 1 ...
+ efq scan: first efq achieving recall>=0.99 is 1 (recall=0.0000, qps=0.0)
+edge , : 4.49 
+ edge ( )...
+ : 1041231, : 4071478 ( =0.00%)
+ : 983360, : 4051627 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->955985, base 70296, Recall@64945: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->33365, base 19026, Recall@18387: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=885689, dedup =17714, remove=885689, =70296
+ Level 1: candidate=14339, dedup =287, remove=14339, =19026
+ candidateedge: 18001 ( level)
+ Pruning : seed set. 
+ Level 53184: totaledge=48149, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=82659, adopted==0=82659 ( discarded>0=46595)
+ Level 1: totaledge=18674, adopted==0=18674 ( discarded>0=6589)
+ Pruning stage: removed edges=53184, cumulative removed=113802
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9919, qps=74775.7)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 468.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.260244
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9919
+  QPS: 56137.7
+ totaldistance evaluations: 538430
+ avgdistance evaluations=468.00, acer=0.260244
+ range target efq, max3 (recall=0.8820, qps=1.0)
+ range target efq, max3 (recall=0.9178, qps=1.0)
+ range target efq, max3 (recall=0.9798, qps=1.0)
+ range target efq, max3 (recall=0.9860, qps=1.0)
+[e36 round] iter=3 op=prune op_time=4.835 cum_wall=30.983 op_edges=53184 pruned_cum=113802 truth_add_cum=6875 tree_add_cum=33713
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr/snap/iter3.idx
+
+=== 4/8 ===
+ : Edge insertion
+ : ( )
+ efq (k=20, targetrecall=0.9900)...
+ range target efq, max46 (recall=0.9905, qps=79771.2)
+ efqparameters...
+Warning: pseudo-GTfixedefq=42 , 46
+Warning: pseudo-GTfixedefq=2000 , 2000
+ Edge insertionefq_maintree: 2000 -> 2000
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9919, qps=75053.1)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 468.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.260244
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9919
+  QPS: 49892.0
+ totaldistance evaluations: 538430
+ avgdistance evaluations=468.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.54 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9556, qps=98715.7)
+global : targetrecall=0.900, efq=20 ( recall=0.9556, qps=98715.7)
+ seed set recall@20: avg=0.9929, =0.0000, =1.0000, target node=472/60000
+ recallnode global edge: node =472, addedge=1801
+ node recall (efq=20, k=20):
+ Node 500: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ Node 627: Recall@20 0.5500 -> 0.9500 (Δ=0.4000)
+ Node 714: Recall@20 0.0000 -> 0.9500 (Δ=0.9500)
+ Node 1047: Recall@20 0.7500 -> 0.8500 (Δ=0.1000)
+ Node 1053: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 1120: Recall@20 0.7500 -> 0.9000 (Δ=0.1500)
+ Node 1137: Recall@20 0.8000 -> 0.9500 (Δ=0.1500)
+ Node 1165: Recall@20 0.8500 -> 0.7000 (Δ=-0.1500)
+ Node 1222: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 1402: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ global : addedge=1801
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =911191, node =5 (0.01%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.51 
+total Edge insertion : 20851, : 63653, : 0
+ Level 1 addedge=521
+ Level 0 addedge=20330
+ : , 60000 
+ localEdge insertion : addedge=20851
+ Edge insertion stage: local=20851, global=1801, cumulative added (truth=8676, tree=54564, total=63240)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9931, qps=73372.4)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 477.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.256283
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9931
+  QPS: 52383.6
+ totaldistance evaluations: 547611
+ avgdistance evaluations=477.00, acer=0.256283
+ range target efq, max4 (recall=0.8830, qps=1.0)
+ range target efq, max4 (recall=0.9219, qps=1.0)
+ range target efq, max4 (recall=0.9814, qps=1.0)
+ range target efq, max4 (recall=0.9869, qps=1.0)
+[e36 round] iter=4 op=add op_time=17.478 cum_wall=49.479 op_edges=22652 pruned_cum=113802 truth_add_cum=8676 tree_add_cum=54564
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr/snap/iter4.idx
+
+=== 5/8 ===
+ : Pruning
+ : ( )
+ efq (k=20, targetrecall=0.9900)...
+ range target efq, max42 (recall=0.9905, qps=82815.1)
+ efqparameters...
+Warning: pseudo-GTfixedefq=46 , 42
+Warning: pseudo-GTfixedefq=2000 , 2000
+ Edge insertionefq_maintree: 2000 -> 2000
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9931, qps=73255.3)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 477.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.256283
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9931
+  QPS: 57385.5
+ totaldistance evaluations: 547611
+ avgdistance evaluations=477.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 42->42, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -1621089740->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+ Step 1: efq ( recall >= 0.99 efq )
+ 1 , 42000 node ( )
+ 1/1 : range[0, 42000)
+ efq scan: first efq achieving recall>=0.99 is 0 (recall=0.0000, qps=0.0)
+ 1 ...
+ efq scan: first efq achieving recall>=0.99 is 1 (recall=0.0000, qps=0.0)
+edge , : 4.25 
+ edge ( )...
+ : 1001615, : 4071392 ( =0.00%)
+ : 952901, : 4051863 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->931521, base 61136, Recall@56002: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->27297, base 13740, Recall@12957: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=870385, dedup =17408, remove=870385, =61136
+ Level 1: candidate=13557, dedup =272, remove=13557, =13740
+ candidateedge: 17680 ( level)
+ Pruning : seed set. 
+ Level 48262: totaledge=38377, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=73410, adopted==0=73410 ( discarded>0=42455)
+ Level 1: totaledge=13229, adopted==0=13229 ( discarded>0=5807)
+ Pruning stage: removed edges=48262, cumulative removed=162064
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9925, qps=75774.1)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 460.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.265123
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9925
+  QPS: 53214.0
+ totaldistance evaluations: 527469
+ avgdistance evaluations=460.00, acer=0.265123
+ range target efq, max5 (recall=0.8790, qps=1.0)
+ range target efq, max5 (recall=0.9165, qps=1.0)
+ range target efq, max5 (recall=0.9795, qps=1.0)
+ range target efq, max5 (recall=0.9852, qps=1.0)
+[e36 round] iter=5 op=prune op_time=4.581 cum_wall=55.088 op_edges=48262 pruned_cum=162064 truth_add_cum=8676 tree_add_cum=54564
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr/snap/iter5.idx
+
+=== 6/8 ===
+ : Edge insertion
+ : ( )
+ efq (k=20, targetrecall=0.9900)...
+ range target efq, max44 (recall=0.9902, qps=83112.6)
+ efqparameters...
+Warning: pseudo-GTfixedefq=42 , 44
+Warning: pseudo-GTfixedefq=2000 , 2000
+ Edge insertionefq_maintree: 2000 -> 2000
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9925, qps=75789.1)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 460.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.265123
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9925
+  QPS: 52933.8
+ totaldistance evaluations: 527469
+ avgdistance evaluations=460.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.44 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9542, qps=110146.7)
+global : targetrecall=0.900, efq=20 ( recall=0.9542, qps=110146.7)
+ seed set recall@20: avg=0.9945, =0.0000, =1.0000, target node=293/60000
+ recallnode global edge: node =293, addedge=1084
+ node recall (efq=20, k=20):
+ Node 500: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1120: Recall@20 0.8000 -> 0.9500 (Δ=0.1500)
+ Node 1165: Recall@20 0.8000 -> 0.9500 (Δ=0.1500)
+ Node 1674: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1804: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 1875: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 2208: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 2554: Recall@20 0.8000 -> 0.9500 (Δ=0.1500)
+ Node 2980: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 3354: Recall@20 0.7000 -> 0.7500 (Δ=0.0500)
+ global : addedge=1084
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =890150, node =6 (0.01%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.61 
+total Edge insertion : 19240, : 63653, : 0
+ Level 1 addedge=900
+ Level 0 addedge=18340
+ : , 60000 
+ localEdge insertion : addedge=19240
+ Edge insertion stage: local=19240, global=1084, cumulative added (truth=9760, tree=73804, total=83564)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9931, qps=75125.1)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 468.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.261122
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9931
+  QPS: 53169.2
+ totaldistance evaluations: 536042
+ avgdistance evaluations=468.00, acer=0.261122
+ range target efq, max6 (recall=0.8820, qps=1.0)
+ range target efq, max6 (recall=0.9218, qps=1.0)
+ range target efq, max6 (recall=0.9807, qps=1.0)
+ range target efq, max6 (recall=0.9864, qps=1.0)
+[e36 round] iter=6 op=add op_time=17.465 cum_wall=73.579 op_edges=20324 pruned_cum=162064 truth_add_cum=9760 tree_add_cum=73804
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr/snap/iter6.idx
+
+=== 7/8 ===
+ : Pruning
+ : ( )
+ efq (k=20, targetrecall=0.9900)...
+ range target efq, max44 (recall=0.9909, qps=81848.5)
+ efqparameters...
+Warning: pseudo-GTfixedefq=44 , 44
+Warning: pseudo-GTfixedefq=2000 , 2000
+ Edge insertionefq_maintree: 2000 -> 2000
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9931, qps=73986.7)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 468.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.261122
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9931
+  QPS: 55796.6
+ totaldistance evaluations: 536042
+ avgdistance evaluations=468.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 44->44, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -1621089740->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+ Step 1: efq ( recall >= 0.99 efq )
+ 1 , 42000 node ( )
+ 1/1 : range[0, 42000)
+ efq scan: first efq achieving recall>=0.99 is 0 (recall=0.0000, qps=0.0)
+ 1 ...
+ efq scan: first efq achieving recall>=0.99 is 1 (recall=0.0000, qps=0.0)
+edge , : 4.16 
+ edge ( )...
+ : 964315, : 4205120 ( =0.00%)
+ : 925228, : 4186237 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->908490, base 50129, Recall@45329: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->22390, base 9801, Recall@8949: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=858361, dedup =17168, remove=858361, =50129
+ Level 1: candidate=12589, dedup =252, remove=12589, =9801
+ candidateedge: 17420 ( level)
+ Pruning : seed set. 
+ Level 43542: totaledge=28156, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=62497, adopted==0=62497 ( discarded>0=38606)
+ Level 1: totaledge=9201, adopted==0=9201 ( discarded>0=4936)
+ Pruning stage: removed edges=43542, cumulative removed=205606
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9922, qps=77311.9)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 453.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.268995
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9922
+  QPS: 59771.4
+ totaldistance evaluations: 518326
+ avgdistance evaluations=453.00, acer=0.268995
+ range target efq, max7 (recall=0.8730, qps=1.0)
+ range target efq, max7 (recall=0.9146, qps=1.0)
+ range target efq, max7 (recall=0.9785, qps=1.0)
+ range target efq, max7 (recall=0.9849, qps=1.0)
+[e36 round] iter=7 op=prune op_time=4.474 cum_wall=79.073 op_edges=43542 pruned_cum=205606 truth_add_cum=9760 tree_add_cum=73804
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr/snap/iter7.idx
+
+=== 8/8 ===
+ : Edge insertion
+ : ( )
+ efq (k=20, targetrecall=0.9900)...
+ range target efq, max46 (recall=0.9904, qps=81986.1)
+ efqparameters...
+Warning: pseudo-GTfixedefq=44 , 46
+Warning: pseudo-GTfixedefq=2000 , 2000
+ Edge insertionefq_maintree: 2000 -> 2000
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9922, qps=77401.4)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 453.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.268995
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9922
+  QPS: 62221.4
+ totaldistance evaluations: 518326
+ avgdistance evaluations=453.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.31 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9529, qps=121611.7)
+global : targetrecall=0.900, efq=20 ( recall=0.9529, qps=121611.7)
+ seed set recall@20: avg=0.9948, =0.0000, =1.0000, target node=266/60000
+ recallnode global edge: node =266, addedge=939
+ node recall (efq=20, k=20):
+ Node 262: Recall@20 0.6500 -> 0.8500 (Δ=0.2000)
+ Node 439: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 892: Recall@20 0.7000 -> 0.9000 (Δ=0.2000)
+ Node 2792: Recall@20 0.6000 -> 0.9000 (Δ=0.3000)
+ Node 2805: Recall@20 0.0000 -> 0.9500 (Δ=0.9500)
+ Node 2980: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 3205: Recall@20 0.0000 -> 0.9000 (Δ=0.9000)
+ Node 3354: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 3824: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 4058: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ global : addedge=939
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =870823, node =17 (0.03%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.68 
+total Edge insertion : 19344, : 63653, : 0
+ Level 1 addedge=1171
+ Level 0 addedge=18173
+ : , 60000 
+ localEdge insertion : addedge=19344
+ Edge insertion stage: local=19344, global=939, cumulative added (truth=10699, tree=93148, total=103847)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9926, qps=75898.2)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 461.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.264680
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9926
+  QPS: 62596.7
+ totaldistance evaluations: 526755
+ avgdistance evaluations=461.00, acer=0.264680
+ range target efq, max8 (recall=0.8740, qps=1.0)
+ range target efq, max8 (recall=0.9201, qps=1.0)
+ range target efq, max8 (recall=0.9796, qps=1.0)
+ range target efq, max8 (recall=0.9859, qps=1.0)
+[e36 round] iter=8 op=add op_time=17.396 cum_wall=97.460 op_edges=20283 pruned_cum=205606 truth_add_cum=10699 tree_add_cum=93148
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr/snap/iter8.idx
+
+=== PIGR9_2 ===
+total : removeedge =205606, truth_add=10699, tree_add=93148, totaladd=103847, =7
+[pigr::refiner::hnsw] refined index saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr.idx
+pigr_box refine done rc=0 wall=97.4899s
+ User time (seconds): 1382.59; System time (seconds): 50.25; Elapsed (wall clock) time (h:mm:ss or m:ss): 1:37.52; Maximum resident set size (kbytes): 851380;
+rss_peak_sampled_kB(tree)=1797004152 853896
+=== [mnist] pigr END rc=0 2026-12-11T15:50:45Z
+e58ac2c87027cb09f74a04b5e144ab0d  /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr.idx
+=== [mnist] nsg START 2026-12-11T15:50:45Z rss_sampler=2s
+build: N=60000 dim=784 R=64 Lc=256 time=5.01613s
+ User time (seconds): 73.26; System time (seconds): 10.84; Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.17; Maximum resident set size (kbytes): 208512;
+rss_peak_sampled_kB(tree)=1797004249 210056
+=== [mnist] nsg END rc=0 2026-12-11T15:50:50Z
+644ba6a9e04327be09d74361b1e64436  /mnt/greentoken-data/home/ailab/e36/out/mnist/nsg.idx
+=== [mnist] ivfpq START 2026-12-11T15:50:50Z rss_sampler=2s
+build: N=60000 dim=784 nlist=256 M=28 nbits=8 time=3.16s
+ User time (seconds): 40.50; System time (seconds): 3.24; Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.42; Maximum resident set size (kbytes): 1261132;
+rss_peak_sampled_kB(tree)=1797004252 423228
+=== [mnist] ivfpq END rc=0 2026-12-11T15:50:54Z
+aae7905c016131004eb3a3341835f173  /mnt/greentoken-data/home/ailab/e36/out/mnist/ivf.idx
+=== [mnist] EVAL 5 interleaved reps 2026-12-11T15:50:54Z
+########## hnsw rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10525.5 t=0.0950077s
+ef=24 recall@10=0.9792 qps=8155.13 t=0.122622s
+ef=32 recall@10=0.9879 qps=6723.78 t=0.148726s
+ef=48 recall@10=0.994 qps=5075.4 t=0.197029s
+ef=64 recall@10=0.9966 qps=4132.44 t=0.241988s
+ef=96 recall@10=0.9981 qps=3061.31 t=0.326657s
+ef=128 recall@10=0.9984 qps=2480.62 t=0.403124s
+ef=192 recall@10=0.9992 qps=1824.65 t=0.54805s
+########## tnsw_main rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9663 qps=10341.5 t=0.0966977s
+ef=24 recall@10=0.9827 qps=8017.32 t=0.12473s
+ef=32 recall@10=0.9906 qps=6593.66 t=0.151661s
+ef=48 recall@10=0.996 qps=4968.02 t=0.201287s
+ef=64 recall@10=0.9975 qps=4051.94 t=0.246795s
+ef=96 recall@10=0.999 qps=3019.28 t=0.331205s
+ef=128 recall@10=0.9992 qps=2439.21 t=0.409969s
+ef=192 recall@10=0.9997 qps=1799.48 t=0.555717s
+########## pigr rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10805.1 t=0.0925489s
+ef=24 recall@10=0.9787 qps=8381.18 t=0.119315s
+ef=32 recall@10=0.9885 qps=6916.4 t=0.144584s
+ef=48 recall@10=0.9943 qps=5226.18 t=0.191344s
+ef=64 recall@10=0.9961 qps=4260.69 t=0.234704s
+ef=96 recall@10=0.9983 qps=3172.95 t=0.315164s
+ef=128 recall@10=0.9988 qps=2561.63 t=0.390377s
+ef=192 recall@10=0.9995 qps=1884.09 t=0.530761s
+########## nsg rep 1
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10548.4 t=0.0948013s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8241.95 t=0.12133s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6836.16 t=0.146281s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5187.12 t=0.192785s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4261.53 t=0.234658s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3175.68 t=0.314893s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2564.93 t=0.389874s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1878.19 t=0.532427s
+########## ivfpq rep 1
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11326.8 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10077.3 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8659.9 t=0.12s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6794.7 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4831.5 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3053.4 t=0.33s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1788.2 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=975.4 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=522.5 t=1.91s
+########## hnsw rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10343.6 t=0.0966785s
+ef=24 recall@10=0.9792 qps=8030.86 t=0.12452s
+ef=32 recall@10=0.9879 qps=6581.84 t=0.151933s
+ef=48 recall@10=0.994 qps=4987.65 t=0.200495s
+ef=64 recall@10=0.9966 qps=4063.73 t=0.246079s
+ef=96 recall@10=0.9981 qps=3023.48 t=0.330745s
+ef=128 recall@10=0.9984 qps=2440.89 t=0.409687s
+ef=192 recall@10=0.9992 qps=1798.28 t=0.556087s
+########## tnsw_main rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9663 qps=10054.7 t=0.0994563s
+ef=24 recall@10=0.9827 qps=7832.05 t=0.127681s
+ef=32 recall@10=0.9906 qps=6456.72 t=0.154877s
+ef=48 recall@10=0.996 qps=4870.36 t=0.205323s
+ef=64 recall@10=0.9975 qps=3975.61 t=0.251534s
+ef=96 recall@10=0.999 qps=2962.78 t=0.337521s
+ef=128 recall@10=0.9992 qps=2395.32 t=0.417481s
+ef=192 recall@10=0.9997 qps=1767.9 t=0.565642s
+########## pigr rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10915.5 t=0.0916131s
+ef=24 recall@10=0.9787 qps=8492.16 t=0.117756s
+ef=32 recall@10=0.9885 qps=6986.58 t=0.143132s
+ef=48 recall@10=0.9943 qps=5280.42 t=0.189379s
+ef=64 recall@10=0.9961 qps=4307.04 t=0.232178s
+ef=96 recall@10=0.9983 qps=3199.75 t=0.312524s
+ef=128 recall@10=0.9988 qps=2577.5 t=0.387972s
+ef=192 recall@10=0.9995 qps=1893.04 t=0.528251s
+########## nsg rep 2
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10292.4 t=0.097159s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8090.22 t=0.123606s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6714.42 t=0.148933s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5099.94 t=0.196081s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4189.06 t=0.238717s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3122.84 t=0.320221s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2526.64 t=0.395782s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1851.57 t=0.540082s
+########## ivfpq rep 2
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11313.5 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10192.1 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8697.4 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6868.6 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4892.2 t=0.20s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3107.1 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1803.7 t=0.55s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=982.9 t=1.02s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=527.5 t=1.90s
+########## hnsw rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10573 t=0.0945802s
+ef=24 recall@10=0.9792 qps=8204.37 t=0.121886s
+ef=32 recall@10=0.9879 qps=6762.02 t=0.147885s
+ef=48 recall@10=0.994 qps=5103.83 t=0.195931s
+ef=64 recall@10=0.9966 qps=4160.36 t=0.240364s
+ef=96 recall@10=0.9981 qps=3093.03 t=0.323308s
+ef=128 recall@10=0.9984 qps=2499.2 t=0.400128s
+ef=192 recall@10=0.9992 qps=1841.7 t=0.542976s
+########## tnsw_main rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9663 qps=10274.4 t=0.0973294s
+ef=24 recall@10=0.9827 qps=7529.19 t=0.132816s
+ef=32 recall@10=0.9906 qps=6705.43 t=0.149133s
+ef=48 recall@10=0.996 qps=5064.22 t=0.197464s
+ef=64 recall@10=0.9975 qps=4122.35 t=0.24258s
+ef=96 recall@10=0.999 qps=3078.21 t=0.324864s
+ef=128 recall@10=0.9992 qps=2482.4 t=0.402837s
+ef=192 recall@10=0.9997 qps=1833.31 t=0.545461s
+########## pigr rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=11139.5 t=0.0897707s
+ef=24 recall@10=0.9787 qps=8697.7 t=0.114973s
+ef=32 recall@10=0.9885 qps=7163.71 t=0.139593s
+ef=48 recall@10=0.9943 qps=5404.74 t=0.185023s
+ef=64 recall@10=0.9961 qps=4408.75 t=0.226822s
+ef=96 recall@10=0.9983 qps=3274.98 t=0.305345s
+ef=128 recall@10=0.9988 qps=2643.48 t=0.378289s
+ef=192 recall@10=0.9995 qps=1944.08 t=0.514383s
+########## nsg rep 3
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10584.4 t=0.0944788s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8290.76 t=0.120616s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6886.86 t=0.145204s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5225.39 t=0.191373s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4292.57 t=0.232961s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3202.19 t=0.312286s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2585.69 t=0.386744s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1895.64 t=0.527526s
+########## ivfpq rep 3
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11526.6 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10229.7 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8746.6 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6855.1 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4890.9 t=0.20s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3115.3 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1800.4 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=986.2 t=1.01s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=528.9 t=1.89s
+########## hnsw rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10337.6 t=0.0967339s
+ef=24 recall@10=0.9792 qps=8019.34 t=0.124699s
+ef=32 recall@10=0.9879 qps=6593.21 t=0.151671s
+ef=48 recall@10=0.994 qps=4980.89 t=0.200767s
+ef=64 recall@10=0.9966 qps=4055.57 t=0.246575s
+ef=96 recall@10=0.9981 qps=3016.83 t=0.331474s
+ef=128 recall@10=0.9984 qps=2433.33 t=0.410959s
+ef=192 recall@10=0.9992 qps=1789.36 t=0.558859s
+########## tnsw_main rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9663 qps=10355.5 t=0.0965673s
+ef=24 recall@10=0.9827 qps=8073.33 t=0.123865s
+ef=32 recall@10=0.9906 qps=6653.49 t=0.150297s
+ef=48 recall@10=0.996 qps=5030.12 t=0.198802s
+ef=64 recall@10=0.9975 qps=4098.41 t=0.243997s
+ef=96 recall@10=0.999 qps=3052.75 t=0.327573s
+ef=128 recall@10=0.9992 qps=2464.25 t=0.405803s
+ef=192 recall@10=0.9997 qps=1816.95 t=0.550374s
+########## pigr rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=11215.5 t=0.0891623s
+ef=24 recall@10=0.9787 qps=8733 t=0.114508s
+ef=32 recall@10=0.9885 qps=7183.17 t=0.139214s
+ef=48 recall@10=0.9943 qps=5427.85 t=0.184235s
+ef=64 recall@10=0.9961 qps=4433.85 t=0.225538s
+ef=96 recall@10=0.9983 qps=3293.41 t=0.303636s
+ef=128 recall@10=0.9988 qps=2651.81 t=0.377101s
+ef=192 recall@10=0.9995 qps=1950.59 t=0.512666s
+########## nsg rep 4
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10323.1 t=0.0968698s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8073.09 t=0.123868s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6705.65 t=0.149128s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5101.79 t=0.19601s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4180.58 t=0.239201s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3124.29 t=0.320073s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2526.74 t=0.395767s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1851.68 t=0.540049s
+########## ivfpq rep 4
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11343.0 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10129.8 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8733.6 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6836.5 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4844.6 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3061.2 t=0.33s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1780.2 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=969.3 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=519.7 t=1.92s
+########## hnsw rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10150.1 t=0.0985211s
+ef=24 recall@10=0.9792 qps=7881.51 t=0.126879s
+ef=32 recall@10=0.9879 qps=6494.98 t=0.153965s
+ef=48 recall@10=0.994 qps=4907.25 t=0.20378s
+ef=64 recall@10=0.9966 qps=4001.58 t=0.249901s
+ef=96 recall@10=0.9981 qps=2982.07 t=0.335337s
+ef=128 recall@10=0.9984 qps=2408.38 t=0.415218s
+ef=192 recall@10=0.9992 qps=1775.74 t=0.563146s
+########## tnsw_main rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9663 qps=10171.7 t=0.0983118s
+ef=24 recall@10=0.9827 qps=7862.85 t=0.12718s
+ef=32 recall@10=0.9906 qps=6483.99 t=0.154226s
+ef=48 recall@10=0.996 qps=4902.75 t=0.203967s
+ef=64 recall@10=0.9975 qps=3994.04 t=0.250373s
+ef=96 recall@10=0.999 qps=2977.7 t=0.33583s
+ef=128 recall@10=0.9992 qps=2408.28 t=0.415234s
+ef=192 recall@10=0.9997 qps=1768.36 t=0.565496s
+########## pigr rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=11110.1 t=0.0900083s
+ef=24 recall@10=0.9787 qps=8640.93 t=0.115728s
+ef=32 recall@10=0.9885 qps=7119.41 t=0.140461s
+ef=48 recall@10=0.9943 qps=5374.51 t=0.186063s
+ef=64 recall@10=0.9961 qps=4391.1 t=0.227733s
+ef=96 recall@10=0.9983 qps=3257.76 t=0.30696s
+ef=128 recall@10=0.9988 qps=2634.04 t=0.379645s
+ef=192 recall@10=0.9995 qps=1939.56 t=0.51558s
+########## nsg rep 5
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10582.8 t=0.0944928s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8305 t=0.120409s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6891.54 t=0.145105s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5242.37 t=0.190753s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4295.99 t=0.232775s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3199.76 t=0.312524s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2585.37 t=0.386792s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1890.38 t=0.528993s
+########## ivfpq rep 5
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11437.3 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10195.7 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8739.5 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6825.4 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4829.2 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3067.7 t=0.33s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1784.0 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=971.6 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=520.6 t=1.92s
+##### E36 mnist END 2026-12-11T15:52:03Z
+##### E36 mnist BEGIN 2026-12-11T16:05:59Z host=ailab nproc=18 pigr_iters=8 nlist=256
+md5 base/q/gt:
+3f23115871e052e89b1853f6ad87cf3b  /mnt/greentoken-data/home/ailab/e36/data/mnist_q1k.fvecs
+f488207c56f7418e39dcd27cee5a739b  /mnt/greentoken-data/home/ailab/e36/data/mnist_gt1k.ivecs
+188400000 /mnt/greentoken-data/home/ailab/e36/data/mnist_base.fvecs
+=== [mnist] hnsw SKIP (done earlier)
+1e2003a3904428a90b8a051775e9030c  /mnt/greentoken-data/home/ailab/e36/out/mnist/hnsw/final.idx
+=== [mnist] tnsw_main START 2026-12-11T16:05:59Z rss_sampler=2s
+v4: base 60000x784 M=16 efc=96 threads=18 arm=main gate=1 start_add=0 schedule=fixed-trail-amount(do-while) chunks=100 chunk_insertions=600
+v4 build: 20.0448s events=46255981 | harvest=format-conversion fold_thread=5.99781s build_stalled=5.29e-07s staging_buf_records=4194304 raw_trails_kept=0
+[e36 schedule] fixed_amount_per_round=35866600 events (= 42000 points x 853.967 events per search on the complete graph) total=46255981 chunks=100
+[e36 schedule] round 0: insertions=[0,48600) events=36329725 amount=1.01291
+[e36 schedule] round 1: insertions=[48600,60000) events=9926256 amount=0.276755
+v4 batch 0: chunks=[0,81) insertions=48600 events=36329725 distinct=16330744 kept=823817 file=/mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+v4 batch 1: chunks=[81,100) insertions=11400 events=9926256 distinct=6074447 kept=768261 file=/mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+v4 aggregate: 2.97417s rounds=2 (chunk tables merged, sorted and gated per round)
+v4 pseudoq: reuse /mnt/greentoken-data/home/ailab/e36/out/mnist/pq/pq.fvecs
+[tnsw::refiner::hnsw] external paths mode: statistics from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin, dynamic efq calibration disabled
+ parameters: R=16, efc=96, =4
+Base CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine.csv
+ Pruningefq_maintree: 500
+ Edge insertionefq_maintree: 500
+ Pruningtargetrecall: 0.9900
+ pseudo-GTfixedefq: 2000
+ QPS kparameters: k1=1, k2=10, k3=50, k4=100
+ parameters: total_batches=1, num_threads=18
+ parameters: total_batches=1, num_threads=18
+ k : 20 (Pruning/pseudo-GT/Edge insertion )
+Update CSV path to: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+ Pruning : 2.0%
+ Edge insertion : 8
+ Edge insertion : 1
+Generated CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+ : ( )
+ Pruning : 70.00%
+ level : 0level~1level Pruning localEdge insertion. 
+
+=== ===
+
+=== ===
+CSV initialized: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+
+=== ===
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=72554.3)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 478.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235194
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 52985.5
+ totaldistance evaluations: 556719
+ avgdistance evaluations=478.00, aecr=0.24
+,recall=0.99 range target efq, max0 (recall=0.9840, qps=1.0)
+ range target efq, max0 (recall=0.9775, qps=1.0)
+ range target efq, max0 (recall=0.9888, qps=1.0)
+ range target efq, max0 (recall=0.9917, qps=1.0)
+
+=== 1/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 0 uses trail batch 0: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=72827.0)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 478.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235194
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 56717.1
+ totaldistance evaluations: 556719
+ avgdistance evaluations=478.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -1286620928->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+[external paths] loaded 823817 records -> 823817 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+edge , : 0.51 
+ edge ( )...
+ : 823817, : 9670747 ( =0.00%)
+ : 667997, : 6651603 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->969162, base 326247, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->40218, base 15136, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=642915, dedup =12859, remove=642915, =326247
+ Level 1: candidate=25082, dedup =502, remove=25082, =15136
+ candidateedge: 13361 ( level)
+ Pruning : seed set. 
+ Level 13361: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=12859, adopted==0=12859 ( discarded>0=12859)
+ Level 1: totaledge=502, adopted==0=502 ( discarded>0=502)
+ Pruning stage: removed edges=13361, cumulative removed=13361
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=67445.6)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 471.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.238020
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 51388.5
+ totaldistance evaluations: 549290
+ avgdistance evaluations=471.00, acer=0.238020
+ range target efq, max1 (recall=0.9850, qps=1.0)
+ range target efq, max1 (recall=0.9763, qps=1.0)
+ range target efq, max1 (recall=0.9886, qps=1.0)
+ range target efq, max1 (recall=0.9914, qps=1.0)
+[e36 round] iter=1 op=prune op_time=0.925 iter_wall=1.517 cum_wall=25.591 op_edges=13361 pruned_cum=13361 truth_add_cum=0 tree_add_cum=0
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter1.idx
+
+=== 2/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=73667.0)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 471.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.238020
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 60306.6
+ totaldistance evaluations: 549290
+ avgdistance evaluations=471.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.45 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9810, qps=133559.3)
+global : targetrecall=0.900, efq=20 ( recall=0.9810, qps=133559.3)
+ seed set recall@20: avg=0.9818, =0.0000, =1.0000, target node=1670/60000
+ recallnode global edge: node =1670, addedge=6585
+ node recall (efq=20, k=20):
+ Node 28: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 53: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 70: Recall@20 0.2500 -> 0.9500 (Δ=0.7000)
+ Node 100: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 132: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 180: Recall@20 0.5500 -> 0.9000 (Δ=0.3500)
+ Node 262: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 268: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 318: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 340: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ global : addedge=6585
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =962888, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.24 
+total Edge insertion : 27465, : 63653, : 0
+ Level 1 addedge=72
+ Level 0 addedge=27393
+ : , 60000 
+ localEdge insertion : addedge=27465
+ Edge insertion stage: local=27465, global=6585, cumulative added (truth=6585, tree=27465, total=34050)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9961, qps=111128.2)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 247.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.232519
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9961
+  QPS: 74005.6
+ totaldistance evaluations: 325222
+ avgdistance evaluations=247.00, acer=0.232519
+ range target efq, max2 (recall=0.9930, qps=1.0)
+ range target efq, max2 (recall=0.9863, qps=1.0)
+ range target efq, max2 (recall=0.9908, qps=1.0)
+ range target efq, max2 (recall=0.9929, qps=1.0)
+[e36 round] iter=2 op=add op_time=17.132 iter_wall=17.606 cum_wall=43.202 op_edges=34050 pruned_cum=13361 truth_add_cum=6585 tree_add_cum=27465
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter2.idx
+
+=== 3/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 1 uses trail batch 1: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9961, qps=128828.3)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 247.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.232519
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9961
+  QPS: 74753.5
+ totaldistance evaluations: 325222
+ avgdistance evaluations=247.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -1286620928->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+[external paths] loaded 768261 records -> 768261 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+edge , : 0.40 
+ edge ( )...
+ : 768261, : 2377305 ( =0.00%)
+ : 727059, : 2235016 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->990281, base 295083, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->39788, base 7927, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=695198, dedup =13904, remove=695198, =295083
+ Level 1: candidate=31861, dedup =638, remove=31861, =7927
+ candidateedge: 14542 ( level)
+ Pruning : seed set. 
+ Level 14542: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=13904, adopted==0=13904 ( discarded>0=13904)
+ Level 1: totaledge=638, adopted==0=638 ( discarded>0=638)
+ Pruning stage: removed edges=14542, cumulative removed=27903
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9951, qps=71408.7)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 243.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.236123
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9951
+  QPS: 94045.3
+ totaldistance evaluations: 320247
+ avgdistance evaluations=243.00, acer=0.236123
+ range target efq, max3 (recall=0.9900, qps=1.0)
+ range target efq, max3 (recall=0.9846, qps=1.0)
+ range target efq, max3 (recall=0.9901, qps=1.0)
+ range target efq, max3 (recall=0.9923, qps=1.0)
+[e36 round] iter=3 op=prune op_time=0.804 iter_wall=1.174 cum_wall=44.382 op_edges=14542 pruned_cum=27903 truth_add_cum=6585 tree_add_cum=27465
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter3.idx
+
+=== 4/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9951, qps=130184.7)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 243.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.236123
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9951
+  QPS: 85076.5
+ totaldistance evaluations: 320247
+ avgdistance evaluations=243.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.83 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9951, qps=107717.5)
+global : targetrecall=0.900, efq=20 ( recall=0.9951, qps=107717.5)
+ seed set recall@20: avg=0.9950, =0.0000, =1.0000, target node=293/60000
+ recallnode global edge: node =293, addedge=1163
+ node recall (efq=20, k=20):
+ Node 500: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1047: Recall@20 0.6000 -> 0.8000 (Δ=0.2000)
+ Node 1053: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1165: Recall@20 0.8500 -> 0.7000 (Δ=-0.1500)
+ Node 1804: Recall@20 0.7500 -> 0.8500 (Δ=0.1000)
+ Node 1875: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ Node 2444: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 2980: Recall@20 0.6500 -> 0.8000 (Δ=0.1500)
+ Node 3094: Recall@20 0.7000 -> 0.9000 (Δ=0.2000)
+ Node 3260: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ global : addedge=1163
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =977540, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.51 
+total Edge insertion : 10318, : 63653, : 0
+ Level 1 addedge=19
+ Level 0 addedge=10299
+ : , 60000 
+ localEdge insertion : addedge=10318
+ Edge insertion stage: local=10318, global=1163, cumulative added (truth=7748, tree=37783, total=45531)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9985, qps=101028.6)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 245.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.234061
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9985
+  QPS: 67737.5
+ totaldistance evaluations: 322345
+ avgdistance evaluations=245.00, acer=0.234061
+ range target efq, max4 (recall=0.9910, qps=1.0)
+ range target efq, max4 (recall=0.9866, qps=1.0)
+ range target efq, max4 (recall=0.9909, qps=1.0)
+ range target efq, max4 (recall=0.9928, qps=1.0)
+[e36 round] iter=4 op=add op_time=17.781 iter_wall=18.152 cum_wall=62.540 op_edges=11481 pruned_cum=27903 truth_add_cum=7748 tree_add_cum=37783
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter4.idx
+
+=== Refine ===
+total : removeedge =27903, truth_add=7748, tree_add=37783, totaladd=45531, =3
+[tnsw::refiner::hnsw] refined index saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/ref.idx
+v4 refine: rc=0 38.9817s
+v4 done: arm=main build=20.0448s aggr=2.97417s pseudoq=0.000249517s refine=38.9817s total=62.0009s events=46255981
+ User time (seconds): 644.71; System time (seconds): 24.16; Elapsed (wall clock) time (h:mm:ss or m:ss): 1:02.59; Maximum resident set size (kbytes): 1997888;
+rss_peak_sampled_kB(tree)=1797005180 1692712
+=== [mnist] tnsw_main END rc=0 2026-12-11T16:07:02Z
+7f4c9090497fd299c323b2c935ff6385  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+5bc92c7c3ccd61db136c53986248c90a  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+md5sum: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/pq.fvecs: No such file or directory
+md5sum: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/pgt.ivecs: No such file or directory
+3727624b69b8b4e92bab1a43aaa72020  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/ref.idx
+=== [mnist] pigr SKIP (done earlier)
+e58ac2c87027cb09f74a04b5e144ab0d  /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr.idx
+=== [mnist] nsg SKIP (done earlier)
+644ba6a9e04327be09d74361b1e64436  /mnt/greentoken-data/home/ailab/e36/out/mnist/nsg.idx
+=== [mnist] ivfpq SKIP (done earlier)
+aae7905c016131004eb3a3341835f173  /mnt/greentoken-data/home/ailab/e36/out/mnist/ivf.idx
+=== [mnist] EVAL 5 interleaved reps 2026-12-11T16:07:02Z
+########## hnsw rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10476.7 t=0.0954497s
+ef=24 recall@10=0.9792 qps=8139.03 t=0.122865s
+ef=32 recall@10=0.9879 qps=6708.84 t=0.149057s
+ef=48 recall@10=0.994 qps=5061.43 t=0.197573s
+ef=64 recall@10=0.9966 qps=4120.33 t=0.242699s
+ef=96 recall@10=0.9981 qps=3048.15 t=0.328068s
+ef=128 recall@10=0.9984 qps=2476.79 t=0.403749s
+ef=192 recall@10=0.9992 qps=1823.49 t=0.548398s
+########## tnsw_main rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10410.5 t=0.0960573s
+ef=24 recall@10=0.9825 qps=8076.28 t=0.123819s
+ef=32 recall@10=0.9904 qps=6672.2 t=0.149876s
+ef=48 recall@10=0.9961 qps=5036.14 t=0.198565s
+ef=64 recall@10=0.9973 qps=4106.37 t=0.243524s
+ef=96 recall@10=0.9987 qps=3059.55 t=0.326845s
+ef=128 recall@10=0.999 qps=2471.08 t=0.404682s
+ef=192 recall@10=0.9995 qps=1823.83 t=0.548296s
+########## pigr rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=11117.9 t=0.0899449s
+ef=24 recall@10=0.9787 qps=8627.62 t=0.115907s
+ef=32 recall@10=0.9885 qps=7122.56 t=0.140399s
+ef=48 recall@10=0.9943 qps=5367.28 t=0.186314s
+ef=64 recall@10=0.9961 qps=4385.02 t=0.228049s
+ef=96 recall@10=0.9983 qps=3253.11 t=0.307398s
+ef=128 recall@10=0.9988 qps=2625.03 t=0.380948s
+ef=192 recall@10=0.9995 qps=1929.31 t=0.51832s
+########## nsg rep 1
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10599.4 t=0.0943446s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8332.22 t=0.120016s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6908.02 t=0.144759s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5256.62 t=0.190236s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4312.35 t=0.231892s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3208.83 t=0.31164s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2595.23 t=0.385323s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1901.17 t=0.525992s
+########## ivfpq rep 1
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11398.5 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10148.3 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8754.6 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6847.8 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4882.0 t=0.20s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3098.0 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1797.0 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=978.9 t=1.02s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=525.1 t=1.90s
+########## hnsw rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10488.8 t=0.0953397s
+ef=24 recall@10=0.9792 qps=8130.55 t=0.122993s
+ef=32 recall@10=0.9879 qps=6698.34 t=0.149291s
+ef=48 recall@10=0.994 qps=5055.28 t=0.197813s
+ef=64 recall@10=0.9966 qps=4122.34 t=0.242581s
+ef=96 recall@10=0.9981 qps=3063.61 t=0.326412s
+ef=128 recall@10=0.9984 qps=2474.13 t=0.404182s
+ef=192 recall@10=0.9992 qps=1820.48 t=0.549307s
+########## tnsw_main rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10404.8 t=0.0961096s
+ef=24 recall@10=0.9825 qps=8056.61 t=0.124122s
+ef=32 recall@10=0.9904 qps=6649.43 t=0.150389s
+ef=48 recall@10=0.9961 qps=5030.85 t=0.198774s
+ef=64 recall@10=0.9973 qps=4093.12 t=0.244313s
+ef=96 recall@10=0.9987 qps=3050.35 t=0.327832s
+ef=128 recall@10=0.999 qps=2466.62 t=0.405413s
+ef=192 recall@10=0.9995 qps=1817.8 t=0.550114s
+########## pigr rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10840.4 t=0.0922474s
+ef=24 recall@10=0.9787 qps=8408.13 t=0.118932s
+ef=32 recall@10=0.9885 qps=6934.39 t=0.144209s
+ef=48 recall@10=0.9943 qps=5223.37 t=0.191447s
+ef=64 recall@10=0.9961 qps=4270.46 t=0.234167s
+ef=96 recall@10=0.9983 qps=3156.88 t=0.316768s
+ef=128 recall@10=0.9988 qps=2559.4 t=0.390716s
+ef=192 recall@10=0.9995 qps=1883.85 t=0.530828s
+########## nsg rep 2
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10337.4 t=0.0967363s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8079.34 t=0.123772s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6677.37 t=0.14976s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5090.83 t=0.196432s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4175.48 t=0.239494s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3110.61 t=0.32148s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2510.74 t=0.398288s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1839.54 t=0.543613s
+########## ivfpq rep 2
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11466.1 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10230.1 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8834.8 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6872.4 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4881.9 t=0.20s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3117.9 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1803.4 t=0.55s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=988.7 t=1.01s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=529.8 t=1.89s
+########## hnsw rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10462.7 t=0.0955774s
+ef=24 recall@10=0.9792 qps=8111.86 t=0.123276s
+ef=32 recall@10=0.9879 qps=6686.68 t=0.149551s
+ef=48 recall@10=0.994 qps=5051.05 t=0.197979s
+ef=64 recall@10=0.9966 qps=4113.39 t=0.243109s
+ef=96 recall@10=0.9981 qps=3059.68 t=0.326831s
+ef=128 recall@10=0.9984 qps=2470.57 t=0.404765s
+ef=192 recall@10=0.9992 qps=1819.97 t=0.549459s
+########## tnsw_main rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10416 t=0.0960059s
+ef=24 recall@10=0.9825 qps=8087.4 t=0.123649s
+ef=32 recall@10=0.9904 qps=6669.41 t=0.149938s
+ef=48 recall@10=0.9961 qps=5029.56 t=0.198825s
+ef=64 recall@10=0.9973 qps=4110.81 t=0.243261s
+ef=96 recall@10=0.9987 qps=3058.7 t=0.326937s
+ef=128 recall@10=0.999 qps=2472.3 t=0.404482s
+ef=192 recall@10=0.9995 qps=1821.21 t=0.549086s
+########## pigr rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10971.1 t=0.0911485s
+ef=24 recall@10=0.9787 qps=8548.87 t=0.116975s
+ef=32 recall@10=0.9885 qps=7042.07 t=0.142004s
+ef=48 recall@10=0.9943 qps=5321.98 t=0.1879s
+ef=64 recall@10=0.9961 qps=4332.43 t=0.230818s
+ef=96 recall@10=0.9983 qps=3222.59 t=0.31031s
+ef=128 recall@10=0.9988 qps=2602.56 t=0.384237s
+ef=192 recall@10=0.9995 qps=1912.54 t=0.522866s
+########## nsg rep 3
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10583.8 t=0.0944837s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8293.71 t=0.120573s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6881.33 t=0.145321s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5227.06 t=0.191312s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4289.85 t=0.233108s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3198.01 t=0.312695s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2585.56 t=0.386763s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1891.76 t=0.528608s
+########## ivfpq rep 3
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=10933.2 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=9812.5 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8603.3 t=0.12s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6680.1 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4845.6 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3096.4 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1786.5 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=986.9 t=1.01s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=528.9 t=1.89s
+########## hnsw rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10330.9 t=0.0967974s
+ef=24 recall@10=0.9792 qps=8021.93 t=0.124658s
+ef=32 recall@10=0.9879 qps=6598.99 t=0.151538s
+ef=48 recall@10=0.994 qps=4976.83 t=0.200931s
+ef=64 recall@10=0.9966 qps=4057.65 t=0.246448s
+ef=96 recall@10=0.9981 qps=3018.56 t=0.331284s
+ef=128 recall@10=0.9984 qps=2439.15 t=0.409978s
+ef=192 recall@10=0.9992 qps=1796.36 t=0.556681s
+########## tnsw_main rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10374 t=0.0963952s
+ef=24 recall@10=0.9825 qps=8032.31 t=0.124497s
+ef=32 recall@10=0.9904 qps=6643.97 t=0.150512s
+ef=48 recall@10=0.9961 qps=5018.25 t=0.199273s
+ef=64 recall@10=0.9973 qps=4089.95 t=0.244502s
+ef=96 recall@10=0.9987 qps=3048.94 t=0.327983s
+ef=128 recall@10=0.999 qps=2465.44 t=0.405607s
+ef=192 recall@10=0.9995 qps=1819.2 t=0.549693s
+########## pigr rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=11145.5 t=0.0897225s
+ef=24 recall@10=0.9787 qps=8678.11 t=0.115232s
+ef=32 recall@10=0.9885 qps=7149.07 t=0.139878s
+ef=48 recall@10=0.9943 qps=5387.03 t=0.185631s
+ef=64 recall@10=0.9961 qps=4398.77 t=0.227337s
+ef=96 recall@10=0.9983 qps=3266.78 t=0.306112s
+ef=128 recall@10=0.9988 qps=2638.15 t=0.379054s
+ef=192 recall@10=0.9995 qps=1936.26 t=0.516459s
+########## nsg rep 4
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10589.8 t=0.0944302s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8301.13 t=0.120466s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6884.76 t=0.145248s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5232 t=0.191131s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4289.9 t=0.233106s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3193.72 t=0.313115s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2583.48 t=0.387075s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1891.06 t=0.528803s
+########## ivfpq rep 4
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11481.4 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10217.7 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8767.2 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6767.3 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4863.8 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3102.4 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1801.6 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=983.0 t=1.02s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=527.7 t=1.89s
+########## hnsw rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10515.6 t=0.0950965s
+ef=24 recall@10=0.9792 qps=8180.72 t=0.122239s
+ef=32 recall@10=0.9879 qps=6740.01 t=0.148368s
+ef=48 recall@10=0.994 qps=5083.05 t=0.196732s
+ef=64 recall@10=0.9966 qps=4135.4 t=0.241815s
+ef=96 recall@10=0.9981 qps=3082.85 t=0.324375s
+ef=128 recall@10=0.9984 qps=2489.13 t=0.401746s
+ef=192 recall@10=0.9992 qps=1834.01 t=0.545254s
+########## tnsw_main rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10371.1 t=0.0964213s
+ef=24 recall@10=0.9825 qps=8058.95 t=0.124086s
+ef=32 recall@10=0.9904 qps=6657.66 t=0.150203s
+ef=48 recall@10=0.9961 qps=5024.03 t=0.199043s
+ef=64 recall@10=0.9973 qps=4099.25 t=0.243947s
+ef=96 recall@10=0.9987 qps=3051.35 t=0.327724s
+ef=128 recall@10=0.999 qps=2466.75 t=0.405392s
+ef=192 recall@10=0.9995 qps=1820.95 t=0.549165s
+########## pigr rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=11011 t=0.0908183s
+ef=24 recall@10=0.9787 qps=8566.07 t=0.11674s
+ef=32 recall@10=0.9885 qps=7054.4 t=0.141756s
+ef=48 recall@10=0.9943 qps=5323.56 t=0.187844s
+ef=64 recall@10=0.9961 qps=4342.99 t=0.230256s
+ef=96 recall@10=0.9983 qps=3231.5 t=0.309454s
+ef=128 recall@10=0.9988 qps=2611.51 t=0.38292s
+ef=192 recall@10=0.9995 qps=1919.74 t=0.520905s
+########## nsg rep 5
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10445.8 t=0.0957323s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8130.4 t=0.122995s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6797.17 t=0.14712s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5168.58 t=0.193477s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4240.43 t=0.235825s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3161.04 t=0.316351s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2554.37 t=0.391487s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1872.36 t=0.534085s
+########## ivfpq rep 5
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11468.1 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10264.4 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8795.5 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6855.3 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4868.6 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3101.1 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1801.3 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=984.1 t=1.02s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=528.0 t=1.89s
+##### E36 mnist END 2026-12-11T16:08:10Z
+##### E36 mnist BEGIN 2026-12-11T16:44:02Z host=ailab nproc=18 pigr_iters=8 nlist=256
+md5 base/q/gt:
+3f23115871e052e89b1853f6ad87cf3b  /mnt/greentoken-data/home/ailab/e36/data/mnist_q1k.fvecs
+f488207c56f7418e39dcd27cee5a739b  /mnt/greentoken-data/home/ailab/e36/data/mnist_gt1k.ivecs
+188400000 /mnt/greentoken-data/home/ailab/e36/data/mnist_base.fvecs
+=== [mnist] hnsw SKIP (done earlier)
+1e2003a3904428a90b8a051775e9030c  /mnt/greentoken-data/home/ailab/e36/out/mnist/hnsw/final.idx
+=== [mnist] tnsw_main START 2026-12-11T16:44:02Z rss_sampler=2s
+v4: base 60000x784 M=16 efc=96 threads=18 arm=main gate=1 start_add=0 schedule=fixed-trail-amount(do-while) chunks=100 chunk_insertions=600
+v4 build: 19.6599s events=46255981 | harvest=format-conversion fold_thread=7.92929s build_stalled=5.56e-07s staging_buf_records=4194304 raw_trails_kept=0
+[e36 tables] merged_round_tables=2 merged_entries=1836794 standalone_chunks=18 standalone_entries=4247823
+[e36 schedule] fixed_amount_per_round=35866600 events (= 42000 points x 853.967 events per search on the complete graph) total=46255981 chunks=100 predicted=37058690 pred_err=-0.0321676
+[e36 schedule] round 0: insertions=[0,48600) events=36329725 amount=1.01291
+[e36 schedule] round 1: insertions=[48600,60000) events=9926256 amount=0.276755
+v4 batch 0: chunks=[0,81) insertions=48600 events=36329725 distinct=2585537 kept=823817 file=/mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+v4 batch 1: chunks=[81,100) insertions=11400 events=9926256 distinct=3499080 kept=768261 file=/mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+v4 aggregate: 0.910773s rounds=2 (chunk tables merged, sorted and gated per round)
+v4 pseudoq: reuse /mnt/greentoken-data/home/ailab/e36/out/mnist/pq/pq.fvecs
+[tnsw::refiner::hnsw] external paths mode: statistics from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin, dynamic efq calibration disabled
+ parameters: R=16, efc=96, =4
+Base CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine.csv
+ Pruningefq_maintree: 500
+ Edge insertionefq_maintree: 500
+ Pruningtargetrecall: 0.9900
+ pseudo-GTfixedefq: 2000
+ QPS kparameters: k1=1, k2=10, k3=50, k4=100
+ parameters: total_batches=1, num_threads=18
+ parameters: total_batches=1, num_threads=18
+ k : 20 (Pruning/pseudo-GT/Edge insertion )
+Update CSV path to: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+ Pruning : 2.0%
+ Edge insertion : 8
+ Edge insertion : 1
+Generated CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+ : ( )
+ Pruning : 70.00%
+ level : 0level~1level Pruning localEdge insertion. 
+
+=== ===
+
+=== ===
+CSV initialized: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+
+=== ===
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=71920.3)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 478.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235194
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 50791.6
+ totaldistance evaluations: 556719
+ avgdistance evaluations=478.00, aecr=0.24
+,recall=0.99 range target efq, max0 (recall=0.9840, qps=1.0)
+ range target efq, max0 (recall=0.9775, qps=1.0)
+ range target efq, max0 (recall=0.9888, qps=1.0)
+ range target efq, max0 (recall=0.9917, qps=1.0)
+
+=== 1/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 0 uses trail batch 0: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=71703.0)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 478.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235194
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 53030.6
+ totaldistance evaluations: 556719
+ avgdistance evaluations=478.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge 67177171->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+[external paths] loaded 823817 records -> 823817 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+edge , : 0.51 
+ edge ( )...
+ : 823817, : 9670747 ( =0.00%)
+ : 667997, : 6651603 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->969162, base 326247, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->40218, base 15136, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=642915, dedup =12859, remove=642915, =326247
+ Level 1: candidate=25082, dedup =502, remove=25082, =15136
+ candidateedge: 13361 ( level)
+ Pruning : seed set. 
+ Level 13361: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=12859, adopted==0=12859 ( discarded>0=12859)
+ Level 1: totaledge=502, adopted==0=502 ( discarded>0=502)
+ Pruning stage: removed edges=13361, cumulative removed=13361
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=72917.9)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 471.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.238020
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 57474.0
+ totaldistance evaluations: 549290
+ avgdistance evaluations=471.00, acer=0.238020
+ range target efq, max1 (recall=0.9850, qps=1.0)
+ range target efq, max1 (recall=0.9763, qps=1.0)
+ range target efq, max1 (recall=0.9886, qps=1.0)
+ range target efq, max1 (recall=0.9914, qps=1.0)
+[e36 round] iter=1 op=prune op_time=0.919 iter_wall=1.501 cum_wall=23.468 op_edges=13361 pruned_cum=13361 truth_add_cum=0 tree_add_cum=0
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter1.idx
+
+=== 2/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=72858.9)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 471.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.238020
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 51163.3
+ totaldistance evaluations: 549290
+ avgdistance evaluations=471.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.52 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9810, qps=115970.6)
+global : targetrecall=0.900, efq=20 ( recall=0.9810, qps=115970.6)
+ seed set recall@20: avg=0.9818, =0.0000, =1.0000, target node=1670/60000
+ recallnode global edge: node =1670, addedge=6585
+ node recall (efq=20, k=20):
+ Node 28: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 53: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 70: Recall@20 0.2500 -> 0.9500 (Δ=0.7000)
+ Node 100: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 132: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 180: Recall@20 0.5500 -> 0.9000 (Δ=0.3500)
+ Node 262: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 268: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 318: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 340: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ global : addedge=6585
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =962888, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.21 
+total Edge insertion : 27464, : 63653, : 0
+ Level 1 addedge=72
+ Level 0 addedge=27392
+ : , 60000 
+ localEdge insertion : addedge=27464
+ Edge insertion stage: local=27464, global=6585, cumulative added (truth=6585, tree=27464, total=34049)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9961, qps=83238.4)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 247.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.232521
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9961
+  QPS: 73302.8
+ totaldistance evaluations: 325220
+ avgdistance evaluations=247.00, acer=0.232521
+ range target efq, max2 (recall=0.9930, qps=1.0)
+ range target efq, max2 (recall=0.9863, qps=1.0)
+ range target efq, max2 (recall=0.9908, qps=1.0)
+ range target efq, max2 (recall=0.9929, qps=1.0)
+[e36 round] iter=2 op=add op_time=17.193 iter_wall=17.681 cum_wall=41.153 op_edges=34049 pruned_cum=13361 truth_add_cum=6585 tree_add_cum=27464
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter2.idx
+
+=== 3/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 1 uses trail batch 1: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9961, qps=125653.6)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 247.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.232521
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9961
+  QPS: 82213.0
+ totaldistance evaluations: 325220
+ avgdistance evaluations=247.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge 67177171->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+[external paths] loaded 768261 records -> 768261 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+edge , : 0.40 
+ edge ( )...
+ : 768261, : 2377305 ( =0.00%)
+ : 727060, : 2235020 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->990280, base 295081, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->39788, base 7927, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=695199, dedup =13904, remove=695199, =295081
+ Level 1: candidate=31861, dedup =638, remove=31861, =7927
+ candidateedge: 14542 ( level)
+ Pruning : seed set. 
+ Level 14542: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=13904, adopted==0=13904 ( discarded>0=13904)
+ Level 1: totaledge=638, adopted==0=638 ( discarded>0=638)
+ Pruning stage: removed edges=14542, cumulative removed=27903
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9951, qps=81270.0)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 243.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.236125
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9951
+  QPS: 74531.0
+ totaldistance evaluations: 320245
+ avgdistance evaluations=243.00, acer=0.236125
+ range target efq, max3 (recall=0.9900, qps=1.0)
+ range target efq, max3 (recall=0.9846, qps=1.0)
+ range target efq, max3 (recall=0.9901, qps=1.0)
+ range target efq, max3 (recall=0.9923, qps=1.0)
+[e36 round] iter=3 op=prune op_time=0.807 iter_wall=1.182 cum_wall=42.341 op_edges=14542 pruned_cum=27903 truth_add_cum=6585 tree_add_cum=27464
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter3.idx
+
+=== 4/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9951, qps=132384.4)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 243.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.236125
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9951
+  QPS: 67462.2
+ totaldistance evaluations: 320245
+ avgdistance evaluations=243.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.89 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9951, qps=92654.0)
+global : targetrecall=0.900, efq=20 ( recall=0.9951, qps=92654.0)
+ seed set recall@20: avg=0.9950, =0.0000, =1.0000, target node=293/60000
+ recallnode global edge: node =293, addedge=1163
+ node recall (efq=20, k=20):
+ Node 500: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1047: Recall@20 0.6000 -> 0.8000 (Δ=0.2000)
+ Node 1053: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1165: Recall@20 0.8500 -> 0.7000 (Δ=-0.1500)
+ Node 1804: Recall@20 0.7500 -> 0.8500 (Δ=0.1000)
+ Node 1875: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ Node 2444: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 2980: Recall@20 0.6500 -> 0.8000 (Δ=0.1500)
+ Node 3094: Recall@20 0.7000 -> 0.9000 (Δ=0.2000)
+ Node 3260: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ global : addedge=1163
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =977539, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.47 
+total Edge insertion : 10325, : 63653, : 0
+ Level 1 addedge=19
+ Level 0 addedge=10306
+ : , 60000 
+ localEdge insertion : addedge=10325
+ Edge insertion stage: local=10325, global=1163, cumulative added (truth=7748, tree=37789, total=45537)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9985, qps=110554.8)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 245.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.234061
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9985
+  QPS: 75614.6
+ totaldistance evaluations: 322344
+ avgdistance evaluations=245.00, acer=0.234061
+ range target efq, max4 (recall=0.9910, qps=1.0)
+ range target efq, max4 (recall=0.9866, qps=1.0)
+ range target efq, max4 (recall=0.9909, qps=1.0)
+ range target efq, max4 (recall=0.9928, qps=1.0)
+[e36 round] iter=4 op=add op_time=17.813 iter_wall=18.184 cum_wall=60.532 op_edges=11488 pruned_cum=27903 truth_add_cum=7748 tree_add_cum=37789
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter4.idx
+
+=== Refine ===
+total : removeedge =27903, truth_add=7748, tree_add=37789, totaladd=45537, =3
+[tnsw::refiner::hnsw] refined index saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/ref.idx
+v4 refine: rc=0 39.0812s
+v4 done: arm=main build=19.6599s aggr=0.910773s pseudoq=3.4248e-05s refine=39.0812s total=59.6519s events=46255981
+ User time (seconds): 646.29; System time (seconds): 22.38; Elapsed (wall clock) time (h:mm:ss or m:ss): 1:00.58; Maximum resident set size (kbytes): 1062092;
+rss_peak_sampled_kB(tree)=1797007465 1064544
+=== [mnist] tnsw_main END rc=0 2026-12-11T16:45:03Z
+7f4c9090497fd299c323b2c935ff6385  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+5bc92c7c3ccd61db136c53986248c90a  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+md5sum: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/pq.fvecs: No such file or directory
+md5sum: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/pgt.ivecs: No such file or directory
+2445efd1d07e1353ce02ef6b6cb98bf7  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/ref.idx
+=== [mnist] pigr SKIP (done earlier)
+e58ac2c87027cb09f74a04b5e144ab0d  /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr.idx
+=== [mnist] nsg SKIP (done earlier)
+644ba6a9e04327be09d74361b1e64436  /mnt/greentoken-data/home/ailab/e36/out/mnist/nsg.idx
+=== [mnist] ivfpq SKIP (done earlier)
+aae7905c016131004eb3a3341835f173  /mnt/greentoken-data/home/ailab/e36/out/mnist/ivf.idx
+=== [mnist] EVAL 5 interleaved reps 2026-12-11T16:45:03Z
+########## hnsw rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10462.3 t=0.095581s
+ef=24 recall@10=0.9792 qps=8113.46 t=0.123252s
+ef=32 recall@10=0.9879 qps=6684.66 t=0.149596s
+ef=48 recall@10=0.994 qps=5043.36 t=0.198281s
+ef=64 recall@10=0.9966 qps=4109.83 t=0.243319s
+ef=96 recall@10=0.9981 qps=3059.33 t=0.326869s
+ef=128 recall@10=0.9984 qps=2467.56 t=0.405259s
+ef=192 recall@10=0.9992 qps=1817.33 t=0.550259s
+########## tnsw_main rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=9991.24 t=0.100088s
+ef=24 recall@10=0.9825 qps=7762.24 t=0.128829s
+ef=32 recall@10=0.9904 qps=6408.36 t=0.156046s
+ef=48 recall@10=0.9961 qps=4844.83 t=0.206406s
+ef=64 recall@10=0.9973 qps=3950.18 t=0.253153s
+ef=96 recall@10=0.9987 qps=2944.48 t=0.339618s
+ef=128 recall@10=0.999 qps=2384.18 t=0.419431s
+ef=192 recall@10=0.9995 qps=1757.11 t=0.569116s
+########## pigr rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10782.2 t=0.0927452s
+ef=24 recall@10=0.9787 qps=8372.83 t=0.119434s
+ef=32 recall@10=0.9885 qps=6897.65 t=0.144977s
+ef=48 recall@10=0.9943 qps=5210.64 t=0.191915s
+ef=64 recall@10=0.9961 qps=4253.2 t=0.235117s
+ef=96 recall@10=0.9983 qps=3162.11 t=0.316244s
+ef=128 recall@10=0.9988 qps=2550.33 t=0.392107s
+ef=192 recall@10=0.9995 qps=1875.2 t=0.533278s
+########## nsg rep 1
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10243.8 t=0.0976197s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8001.23 t=0.124981s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6637.39 t=0.150662s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5047.51 t=0.198118s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4143.61 t=0.241335s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3091.51 t=0.323466s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2498.91 t=0.400174s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1831.82 t=0.545905s
+########## ivfpq rep 1
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11384.9 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10177.7 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8710.0 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6816.9 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4826.1 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3080.3 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1784.9 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=975.0 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=522.5 t=1.91s
+########## hnsw rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10145.3 t=0.0985674s
+ef=24 recall@10=0.9792 qps=7890.49 t=0.126735s
+ef=32 recall@10=0.9879 qps=6498.6 t=0.153879s
+ef=48 recall@10=0.994 qps=4906.4 t=0.203815s
+ef=64 recall@10=0.9966 qps=3995.67 t=0.250271s
+ef=96 recall@10=0.9981 qps=2978.66 t=0.335721s
+ef=128 recall@10=0.9984 qps=2407.29 t=0.415405s
+ef=192 recall@10=0.9992 qps=1772.84 t=0.564068s
+########## tnsw_main rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10370.1 t=0.0964313s
+ef=24 recall@10=0.9825 qps=8044.93 t=0.124302s
+ef=32 recall@10=0.9904 qps=6653.06 t=0.150307s
+ef=48 recall@10=0.9961 qps=5025.16 t=0.198999s
+ef=64 recall@10=0.9973 qps=4097.15 t=0.244072s
+ef=96 recall@10=0.9987 qps=3052.82 t=0.327566s
+ef=128 recall@10=0.999 qps=2463.12 t=0.40599s
+ef=192 recall@10=0.9995 qps=1818.82 t=0.549806s
+########## pigr rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10743.6 t=0.093079s
+ef=24 recall@10=0.9787 qps=8379.09 t=0.119345s
+ef=32 recall@10=0.9885 qps=6887.21 t=0.145197s
+ef=48 recall@10=0.9943 qps=5203.2 t=0.192189s
+ef=64 recall@10=0.9961 qps=4248.83 t=0.235359s
+ef=96 recall@10=0.9983 qps=3156.42 t=0.316815s
+ef=128 recall@10=0.9988 qps=2547.96 t=0.39247s
+ef=192 recall@10=0.9995 qps=1876.29 t=0.532965s
+########## nsg rep 2
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10231.7 t=0.0977357s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8015.38 t=0.12476s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6647.43 t=0.150434s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5051.18 t=0.197974s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4143.17 t=0.241361s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3094.17 t=0.323189s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2502.48 t=0.399603s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1834.78 t=0.545024s
+########## ivfpq rep 2
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11403.6 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10107.2 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8694.3 t=0.12s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6799.2 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4818.0 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3039.0 t=0.33s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1781.4 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=970.7 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=519.6 t=1.92s
+########## hnsw rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10464.4 t=0.0955617s
+ef=24 recall@10=0.9792 qps=8135.28 t=0.122921s
+ef=32 recall@10=0.9879 qps=6706.56 t=0.149108s
+ef=48 recall@10=0.994 qps=5059.31 t=0.197656s
+ef=64 recall@10=0.9966 qps=4120.76 t=0.242673s
+ef=96 recall@10=0.9981 qps=3068.63 t=0.325878s
+ef=128 recall@10=0.9984 qps=2478.63 t=0.403449s
+ef=192 recall@10=0.9992 qps=1827.36 t=0.547239s
+########## tnsw_main rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=9991.28 t=0.100087s
+ef=24 recall@10=0.9825 qps=7759.02 t=0.128882s
+ef=32 recall@10=0.9904 qps=6391.27 t=0.156463s
+ef=48 recall@10=0.9961 qps=4834.68 t=0.206839s
+ef=64 recall@10=0.9973 qps=3940.51 t=0.253774s
+ef=96 recall@10=0.9987 qps=2942.46 t=0.339852s
+ef=128 recall@10=0.999 qps=2379.46 t=0.420264s
+ef=192 recall@10=0.9995 qps=1755.48 t=0.569646s
+########## pigr rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10765.9 t=0.0928863s
+ef=24 recall@10=0.9787 qps=8370.91 t=0.119461s
+ef=32 recall@10=0.9885 qps=6898.21 t=0.144965s
+ef=48 recall@10=0.9943 qps=5204.51 t=0.192141s
+ef=64 recall@10=0.9961 qps=4248.6 t=0.235371s
+ef=96 recall@10=0.9983 qps=3159.01 t=0.316555s
+ef=128 recall@10=0.9988 qps=2548.71 t=0.392355s
+ef=192 recall@10=0.9995 qps=1872.7 t=0.533988s
+########## nsg rep 3
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10212.2 t=0.0979223s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=7992.07 t=0.125124s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6636.13 t=0.15069s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5046.36 t=0.198163s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4137.49 t=0.241692s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3088.93 t=0.323736s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2497.19 t=0.40045s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1829.51 t=0.546594s
+########## ivfpq rep 3
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11442.8 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10184.5 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8756.1 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6835.8 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4840.6 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3074.6 t=0.33s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1784.4 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=973.7 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=522.0 t=1.92s
+########## hnsw rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10118.4 t=0.0988299s
+ef=24 recall@10=0.9792 qps=7824.39 t=0.127805s
+ef=32 recall@10=0.9879 qps=6451.7 t=0.154998s
+ef=48 recall@10=0.994 qps=4871.4 t=0.20528s
+ef=64 recall@10=0.9966 qps=3976.45 t=0.251481s
+ef=96 recall@10=0.9981 qps=2956.69 t=0.338216s
+ef=128 recall@10=0.9984 qps=2387.09 t=0.41892s
+ef=192 recall@10=0.9992 qps=1757.95 t=0.568843s
+########## tnsw_main rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10044.4 t=0.0995582s
+ef=24 recall@10=0.9825 qps=7779.74 t=0.128539s
+ef=32 recall@10=0.9904 qps=6429.89 t=0.155524s
+ef=48 recall@10=0.9961 qps=4856.81 t=0.205897s
+ef=64 recall@10=0.9973 qps=3960.03 t=0.252524s
+ef=96 recall@10=0.9987 qps=2952.42 t=0.338706s
+ef=128 recall@10=0.999 qps=2383.33 t=0.419581s
+ef=192 recall@10=0.9995 qps=1757.77 t=0.568902s
+########## pigr rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10786.3 t=0.0927105s
+ef=24 recall@10=0.9787 qps=8394.16 t=0.11913s
+ef=32 recall@10=0.9885 qps=6915.68 t=0.144599s
+ef=48 recall@10=0.9943 qps=5216.04 t=0.191716s
+ef=64 recall@10=0.9961 qps=4258.17 t=0.234843s
+ef=96 recall@10=0.9983 qps=3170.56 t=0.315402s
+ef=128 recall@10=0.9988 qps=2557.13 t=0.391063s
+ef=192 recall@10=0.9995 qps=1881.13 t=0.531595s
+########## nsg rep 4
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10203.2 t=0.0980086s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8007.91 t=0.124876s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6623.28 t=0.150983s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5042.56 t=0.198312s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4138.99 t=0.241605s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3089.19 t=0.323709s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2498.49 t=0.400242s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1827.73 t=0.547126s
+########## ivfpq rep 4
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11244.4 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10036.0 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8708.6 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6827.0 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4831.6 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3074.1 t=0.33s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1783.1 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=970.4 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=520.0 t=1.92s
+########## hnsw rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10092.7 t=0.0990812s
+ef=24 recall@10=0.9792 qps=7835.97 t=0.127617s
+ef=32 recall@10=0.9879 qps=6455.48 t=0.154907s
+ef=48 recall@10=0.994 qps=4870.82 t=0.205304s
+ef=64 recall@10=0.9966 qps=3978.12 t=0.251375s
+ef=96 recall@10=0.9981 qps=2958.6 t=0.337998s
+ef=128 recall@10=0.9984 qps=2387.69 t=0.418814s
+ef=192 recall@10=0.9992 qps=1758.02 t=0.568823s
+########## tnsw_main rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10016.2 t=0.0998386s
+ef=24 recall@10=0.9825 qps=7757.37 t=0.12891s
+ef=32 recall@10=0.9904 qps=6408.19 t=0.15605s
+ef=48 recall@10=0.9961 qps=4844.82 t=0.206406s
+ef=64 recall@10=0.9973 qps=3945.13 t=0.253477s
+ef=96 recall@10=0.9987 qps=2943.15 t=0.339772s
+ef=128 recall@10=0.999 qps=2369.1 t=0.422102s
+ef=192 recall@10=0.9995 qps=1750.96 t=0.571115s
+########## pigr rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10765.5 t=0.0928893s
+ef=24 recall@10=0.9787 qps=8372.83 t=0.119434s
+ef=32 recall@10=0.9885 qps=6891.47 t=0.145107s
+ef=48 recall@10=0.9943 qps=5205.55 t=0.192103s
+ef=64 recall@10=0.9961 qps=4249.83 t=0.235304s
+ef=96 recall@10=0.9983 qps=3155.73 t=0.316883s
+ef=128 recall@10=0.9988 qps=2547.75 t=0.392502s
+ef=192 recall@10=0.9995 qps=1871.64 t=0.534291s
+########## nsg rep 5
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10205 t=0.0979908s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=7990.76 t=0.125144s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6626.92 t=0.1509s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5047.79 t=0.198106s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4135.92 t=0.241784s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3087.97 t=0.323838s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2485.38 t=0.402354s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1828.3 t=0.546955s
+########## ivfpq rep 5
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11446.5 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10216.0 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8772.5 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6845.2 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4851.7 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3090.2 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1795.2 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=978.8 t=1.02s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=525.7 t=1.90s
+##### E36 mnist END 2026-12-11T16:46:13Z
+##### E36 mnist BEGIN 2026-12-12T09:07:46Z host=ailab nproc=18 pigr_iters=8 nlist=256
+md5 base/q/gt:
+3f23115871e052e89b1853f6ad87cf3b  /mnt/greentoken-data/home/ailab/e36/data/mnist_q1k.fvecs
+f488207c56f7418e39dcd27cee5a739b  /mnt/greentoken-data/home/ailab/e36/data/mnist_gt1k.ivecs
+188400000 /mnt/greentoken-data/home/ailab/e36/data/mnist_base.fvecs
+=== [mnist] hnsw SKIP (done earlier)
+1e2003a3904428a90b8a051775e9030c  /mnt/greentoken-data/home/ailab/e36/out/mnist/hnsw/final.idx
+=== [mnist] tnsw_main START 2026-12-12T09:07:46Z rss_sampler=2s
+v4: base 60000x784 M=16 efc=96 threads=18 arm=main gate=1 start_add=0 schedule=fixed-trail-amount(do-while) chunks=100 chunk_insertions=600
+v4 build: 19.739s events=46255981 | harvest=format-conversion fold_workers=16 fold_cpu=10.3362s fold_wall=0.69696s build_stalled=4.19e-07s staging_buf_records=4194304 raw_trails_kept=0
+[e36 tables] merged_round_tables=2 merged_entries=1836794 standalone_chunks=18 standalone_entries=4247823
+[e36 schedule] fixed_amount_per_round=35866600 events (= 42000 points x 853.967 events per search on the complete graph) total=46255981 chunks=100 predicted=37058690 pred_err=-0.0321676
+[e36 schedule] round 0: insertions=[0,48600) events=36329725 amount=1.01291
+[e36 schedule] round 1: insertions=[48600,60000) events=9926256 amount=0.276755
+v4 batch 0: chunks=[0,81) insertions=48600 events=36329725 distinct=2585537 kept=823817 file=/mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+v4 batch 1: chunks=[81,100) insertions=11400 events=9926256 distinct=3499080 kept=768261 file=/mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+v4 aggregate: 0.591179s rounds=2 (chunk tables merged, sorted and gated per round)
+pseudoq: wrote 1000 queries + pseudo-GT rows (k=100, efq=2000)
+[tnsw::refiner::hnsw] external paths mode: statistics from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin, dynamic efq calibration disabled
+ parameters: R=16, efc=96, =4
+Base CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine.csv
+ Pruningefq_maintree: 500
+ Edge insertionefq_maintree: 500
+ Pruningtargetrecall: 0.9900
+ pseudo-GTfixedefq: 2000
+ QPS kparameters: k1=1, k2=10, k3=50, k4=100
+ parameters: total_batches=1, num_threads=18
+ parameters: total_batches=1, num_threads=18
+ k : 20 (Pruning/pseudo-GT/Edge insertion )
+Update CSV path to: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+ Pruning : 2.0%
+ Edge insertion : 8
+ Edge insertion : 1
+Generated CSV path: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+ : ( )
+ Pruning : 70.00%
+ level : 0level~1level Pruning localEdge insertion. 
+
+=== ===
+
+=== ===
+CSV initialized: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/refine_prune0.020_jump8_repeat1.csv
+
+=== ===
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=70020.4)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 478.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235194
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 54835.9
+ totaldistance evaluations: 556719
+ avgdistance evaluations=478.00, aecr=0.24
+,recall=0.99 range target efq, max0 (recall=0.9840, qps=1.0)
+ range target efq, max0 (recall=0.9775, qps=1.0)
+ range target efq, max0 (recall=0.9888, qps=1.0)
+ range target efq, max0 (recall=0.9917, qps=1.0)
+
+=== 1/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 0 uses trail batch 0: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=72670.5)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 478.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.235194
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 56394.7
+ totaldistance evaluations: 556719
+ avgdistance evaluations=478.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -276862021->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+[external paths] loaded 823817 records -> 823817 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+edge , : 0.53 
+ edge ( )...
+ : 823817, : 9670747 ( =0.00%)
+ : 667997, : 6651603 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->969162, base 326247, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->40218, base 15136, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=642915, dedup =12859, remove=642915, =326247
+ Level 1: candidate=25082, dedup =502, remove=25082, =15136
+ candidateedge: 13361 ( level)
+ Pruning : seed set. 
+ Level 13361: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=12859, adopted==0=12859 ( discarded>0=12859)
+ Level 1: totaledge=502, adopted==0=502 ( discarded>0=502)
+ Pruning stage: removed edges=13361, cumulative removed=13361
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=72289.2)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 471.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.238020
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 57100.9
+ totaldistance evaluations: 549290
+ avgdistance evaluations=471.00, acer=0.238020
+ range target efq, max1 (recall=0.9850, qps=1.0)
+ range target efq, max1 (recall=0.9763, qps=1.0)
+ range target efq, max1 (recall=0.9886, qps=1.0)
+ range target efq, max1 (recall=0.9914, qps=1.0)
+[e36 round] iter=1 op=prune op_time=0.936 iter_wall=1.529 cum_wall=22.929 op_edges=13361 pruned_cum=13361 truth_add_cum=0 tree_add_cum=0
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter1.idx
+
+=== 2/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max50 (recall=0.9967, qps=73402.6)
+ Step 2: compute total distance evaluations on query samples with efq=50
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=50
+ total : 1000 ( 1000)
+ avgdistance evaluations: 471.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.238020
+ Step 4: efq=50 k=20 
+k=20 (efq=50):
+  recall@20: 0.9967
+  QPS: 62030.5
+ totaldistance evaluations: 549290
+ avgdistance evaluations=471.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.56 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9810, qps=127185.4)
+global : targetrecall=0.900, efq=20 ( recall=0.9810, qps=127185.4)
+ seed set recall@20: avg=0.9818, =0.0000, =1.0000, target node=1670/60000
+ recallnode global edge: node =1670, addedge=6585
+ node recall (efq=20, k=20):
+ Node 28: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 53: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 70: Recall@20 0.2500 -> 0.9500 (Δ=0.7000)
+ Node 100: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 132: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 180: Recall@20 0.5500 -> 0.9000 (Δ=0.3500)
+ Node 262: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 268: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 318: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 340: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ global : addedge=6585
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =962888, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.26 
+total Edge insertion : 27465, : 63653, : 0
+ Level 1 addedge=72
+ Level 0 addedge=27393
+ : , 60000 
+ localEdge insertion : addedge=27465
+ Edge insertion stage: local=27465, global=6585, cumulative added (truth=6585, tree=27465, total=34050)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9961, qps=115794.0)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 247.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.232521
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9961
+  QPS: 97110.1
+ totaldistance evaluations: 325220
+ avgdistance evaluations=247.00, acer=0.232521
+ range target efq, max2 (recall=0.9930, qps=1.0)
+ range target efq, max2 (recall=0.9863, qps=1.0)
+ range target efq, max2 (recall=0.9908, qps=1.0)
+ range target efq, max2 (recall=0.9929, qps=1.0)
+[e36 round] iter=2 op=add op_time=17.265 iter_wall=17.742 cum_wall=40.676 op_edges=34050 pruned_cum=13361 truth_add_cum=6585 tree_add_cum=27465
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter2.idx
+
+=== 3/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 1 uses trail batch 1: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9961, qps=121105.6)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 247.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.232521
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9961
+  QPS: 93198.2
+ totaldistance evaluations: 325220
+ avgdistance evaluations=247.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 42000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -276862021->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=60000 (recall=70.0000, qps=60000.0), [42000, 0]
+ levelrange: 0~1
+[external paths] loaded 768261 records -> 768261 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+edge , : 0.41 
+ edge ( )...
+ : 768261, : 2377305 ( =0.00%)
+ : 727059, : 2235016 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->990281, base 295083, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->39788, base 7927, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=695198, dedup =13904, remove=695198, =295083
+ Level 1: candidate=31861, dedup =638, remove=31861, =7927
+ candidateedge: 14542 ( level)
+ Pruning : seed set. 
+ Level 14542: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=13904, adopted==0=13904 ( discarded>0=13904)
+ Level 1: totaledge=638, adopted==0=638 ( discarded>0=638)
+ Pruning stage: removed edges=14542, cumulative removed=27903
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9951, qps=74188.2)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 243.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.236125
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9951
+  QPS: 71027.2
+ totaldistance evaluations: 320245
+ avgdistance evaluations=243.00, acer=0.236125
+ range target efq, max3 (recall=0.9900, qps=1.0)
+ range target efq, max3 (recall=0.9846, qps=1.0)
+ range target efq, max3 (recall=0.9901, qps=1.0)
+ range target efq, max3 (recall=0.9923, qps=1.0)
+[e36 round] iter=3 op=prune op_time=0.805 iter_wall=1.178 cum_wall=41.860 op_edges=14542 pruned_cum=27903 truth_add_cum=6585 tree_add_cum=27465
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter3.idx
+
+=== 4/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9951, qps=133665.9)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 243.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.236125
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9951
+  QPS: 96870.7
+ totaldistance evaluations: 320245
+ avgdistance evaluations=243.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 13.94 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9951, qps=98581.1)
+global : targetrecall=0.900, efq=20 ( recall=0.9951, qps=98581.1)
+ seed set recall@20: avg=0.9950, =0.0000, =1.0000, target node=293/60000
+ recallnode global edge: node =293, addedge=1163
+ node recall (efq=20, k=20):
+ Node 500: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1047: Recall@20 0.6000 -> 0.8000 (Δ=0.2000)
+ Node 1053: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 1165: Recall@20 0.8500 -> 0.7000 (Δ=-0.1500)
+ Node 1804: Recall@20 0.7500 -> 0.8500 (Δ=0.1000)
+ Node 1875: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ Node 2444: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 2980: Recall@20 0.6500 -> 0.8000 (Δ=0.1500)
+ Node 3094: Recall@20 0.7000 -> 0.9000 (Δ=0.2000)
+ Node 3260: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ global : addedge=1163
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 60000, 18 
+ Edge insertion ( )...
+ : totaledge =977540, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 63653 node-level )...
+ : totaledge =31827, node =63653 (50.00%)
+ Edge insertion ( ), total : 3.52 
+total Edge insertion : 10319, : 63653, : 0
+ Level 1 addedge=19
+ Level 0 addedge=10300
+ : , 60000 
+ localEdge insertion : addedge=10319
+ Edge insertion stage: local=10319, global=1163, cumulative added (truth=7748, tree=37784, total=45532)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max20 (recall=0.9985, qps=112056.1)
+ Step 2: compute total distance evaluations on query samples with efq=20
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=20
+ total : 1000 ( 1000)
+ avgdistance evaluations: 245.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.234062
+ Step 4: efq=20 k=20 
+k=20 (efq=20):
+  recall@20: 0.9985
+  QPS: 84552.0
+ totaldistance evaluations: 322344
+ avgdistance evaluations=245.00, acer=0.234062
+ range target efq, max4 (recall=0.9910, qps=1.0)
+ range target efq, max4 (recall=0.9866, qps=1.0)
+ range target efq, max4 (recall=0.9909, qps=1.0)
+ range target efq, max4 (recall=0.9928, qps=1.0)
+[e36 round] iter=4 op=add op_time=17.909 iter_wall=18.276 cum_wall=60.142 op_edges=11482 pruned_cum=27903 truth_add_cum=7748 tree_add_cum=37784
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/snap/iter4.idx
+
+=== Refine ===
+total : removeedge =27903, truth_add=7748, tree_add=37784, totaladd=45532, =3
+[tnsw::refiner::hnsw] refined index saved: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/ref.idx
+v4 refine: rc=0 39.2604s
+v4 done: arm=main build=19.739s aggr=0.591179s pseudoq=0.415865s refine=39.2604s total=60.0064s events=46255981
+ User time (seconds): 654.15; System time (seconds): 23.58; Elapsed (wall clock) time (h:mm:ss or m:ss): 1:00.20; Maximum resident set size (kbytes): 941844;
+rss_peak_sampled_kB(tree)=1797066486 891088
+=== [mnist] tnsw_main END rc=0 2026-12-12T09:08:46Z
+7f4c9090497fd299c323b2c935ff6385  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b0.bin
+5bc92c7c3ccd61db136c53986248c90a  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/aggr_b1.bin
+md5sum: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/pq.fvecs: No such file or directory
+md5sum: /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/pgt.ivecs: No such file or directory
+bb988842081d77a3bbaacd7bedb87024  /mnt/greentoken-data/home/ailab/e36/out/mnist/tnsw_main/ref.idx
+=== [mnist] pigr SKIP (done earlier)
+e58ac2c87027cb09f74a04b5e144ab0d  /mnt/greentoken-data/home/ailab/e36/out/mnist/pigr.idx
+=== [mnist] nsg SKIP (done earlier)
+644ba6a9e04327be09d74361b1e64436  /mnt/greentoken-data/home/ailab/e36/out/mnist/nsg.idx
+=== [mnist] ivfpq SKIP (done earlier)
+aae7905c016131004eb3a3341835f173  /mnt/greentoken-data/home/ailab/e36/out/mnist/ivf.idx
+=== [mnist] EVAL 5 interleaved reps 2026-12-12T09:08:46Z
+########## hnsw rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10324.4 t=0.0968579s
+ef=24 recall@10=0.9792 qps=8031.68 t=0.124507s
+ef=32 recall@10=0.9879 qps=6616.58 t=0.151135s
+ef=48 recall@10=0.994 qps=4983.42 t=0.200665s
+ef=64 recall@10=0.9966 qps=4061.02 t=0.246244s
+ef=96 recall@10=0.9981 qps=3020.36 t=0.331087s
+ef=128 recall@10=0.9984 qps=2436.34 t=0.410452s
+ef=192 recall@10=0.9992 qps=1791 t=0.558346s
+########## tnsw_main rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10041.9 t=0.0995832s
+ef=24 recall@10=0.9825 qps=7808.68 t=0.128063s
+ef=32 recall@10=0.9904 qps=6432.19 t=0.155468s
+ef=48 recall@10=0.9961 qps=4868.56 t=0.205399s
+ef=64 recall@10=0.9973 qps=3967.07 t=0.252075s
+ef=96 recall@10=0.9987 qps=2950.84 t=0.338887s
+ef=128 recall@10=0.999 qps=2384.73 t=0.419335s
+ef=192 recall@10=0.9995 qps=1754.61 t=0.569927s
+########## pigr rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=11004.1 t=0.0908755s
+ef=24 recall@10=0.9787 qps=8588.99 t=0.116428s
+ef=32 recall@10=0.9885 qps=7042.78 t=0.141989s
+ef=48 recall@10=0.9943 qps=5327.02 t=0.187722s
+ef=64 recall@10=0.9961 qps=4337.18 t=0.230564s
+ef=96 recall@10=0.9983 qps=3220.74 t=0.310488s
+ef=128 recall@10=0.9988 qps=2602.55 t=0.384238s
+ef=192 recall@10=0.9995 qps=1907.08 t=0.524363s
+########## nsg rep 1
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10236.4 t=0.0976909s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8061.65 t=0.124044s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6702.75 t=0.149192s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5088 t=0.196541s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4180.51 t=0.239205s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3115.39 t=0.320987s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2516.81 t=0.397329s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1844.4 t=0.542182s
+########## ivfpq rep 1
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11452.5 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10172.8 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8760.4 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6825.1 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4839.8 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3088.9 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1783.8 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=973.6 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=521.5 t=1.92s
+########## hnsw rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10440.7 t=0.0957786s
+ef=24 recall@10=0.9792 qps=8123.09 t=0.123106s
+ef=32 recall@10=0.9879 qps=6683.36 t=0.149625s
+ef=48 recall@10=0.994 qps=5042.2 t=0.198326s
+ef=64 recall@10=0.9966 qps=4103.02 t=0.243723s
+ef=96 recall@10=0.9981 qps=3048.96 t=0.327981s
+ef=128 recall@10=0.9984 qps=2459.54 t=0.406579s
+ef=192 recall@10=0.9992 qps=1807.09 t=0.553375s
+########## tnsw_main rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10012.8 t=0.0998725s
+ef=24 recall@10=0.9825 qps=7797.38 t=0.128248s
+ef=32 recall@10=0.9904 qps=6424.19 t=0.155662s
+ef=48 recall@10=0.9961 qps=4848.82 t=0.206236s
+ef=64 recall@10=0.9973 qps=3952.75 t=0.252988s
+ef=96 recall@10=0.9987 qps=2943.38 t=0.339746s
+ef=128 recall@10=0.999 qps=2377.42 t=0.420625s
+ef=192 recall@10=0.9995 qps=1749.99 t=0.571433s
+########## pigr rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10739.1 t=0.0931178s
+ef=24 recall@10=0.9787 qps=8389.34 t=0.119199s
+ef=32 recall@10=0.9885 qps=6913.78 t=0.144639s
+ef=48 recall@10=0.9943 qps=5215.15 t=0.191749s
+ef=64 recall@10=0.9961 qps=4255.1 t=0.235012s
+ef=96 recall@10=0.9983 qps=3155.88 t=0.316869s
+ef=128 recall@10=0.9988 qps=2550 t=0.392156s
+ef=192 recall@10=0.9995 qps=1870.86 t=0.534513s
+########## nsg rep 2
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10418.5 t=0.0959829s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8171.62 t=0.122375s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6794.34 t=0.147181s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5160.89 t=0.193765s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4230.4 t=0.236384s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3154.91 t=0.316966s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2548.32 t=0.392415s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1866.62 t=0.535726s
+########## ivfpq rep 2
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11388.9 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10167.3 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8726.7 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6818.0 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4853.7 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3089.7 t=0.32s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1794.8 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=973.3 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=518.4 t=1.93s
+########## hnsw rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10274 t=0.0973328s
+ef=24 recall@10=0.9792 qps=7995.14 t=0.125076s
+ef=32 recall@10=0.9879 qps=6587.44 t=0.151804s
+ef=48 recall@10=0.994 qps=4967.82 t=0.201295s
+ef=64 recall@10=0.9966 qps=4041.15 t=0.247455s
+ef=96 recall@10=0.9981 qps=3007.84 t=0.332465s
+ef=128 recall@10=0.9984 qps=2426.73 t=0.412078s
+ef=192 recall@10=0.9992 qps=1783.61 t=0.560661s
+########## tnsw_main rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10014.9 t=0.0998509s
+ef=24 recall@10=0.9825 qps=7713.59 t=0.129641s
+ef=32 recall@10=0.9904 qps=6432.95 t=0.15545s
+ef=48 recall@10=0.9961 qps=4862.31 t=0.205664s
+ef=64 recall@10=0.9973 qps=3962.97 t=0.252336s
+ef=96 recall@10=0.9987 qps=2946.61 t=0.339373s
+ef=128 recall@10=0.999 qps=2380.08 t=0.420154s
+ef=192 recall@10=0.9995 qps=1752.35 t=0.570663s
+########## pigr rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=11006.1 t=0.0908583s
+ef=24 recall@10=0.9787 qps=8586.83 t=0.116457s
+ef=32 recall@10=0.9885 qps=7056.24 t=0.141719s
+ef=48 recall@10=0.9943 qps=5329.73 t=0.187627s
+ef=64 recall@10=0.9961 qps=4340.12 t=0.230408s
+ef=96 recall@10=0.9983 qps=3219.45 t=0.310612s
+ef=128 recall@10=0.9988 qps=2595.34 t=0.385306s
+ef=192 recall@10=0.9995 qps=1905.45 t=0.52481s
+########## nsg rep 3
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10576.4 t=0.09455s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8237.88 t=0.12139s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6828.85 t=0.146438s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5185.17 t=0.192858s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4249.96 t=0.235296s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3168.37 t=0.31562s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2562.14 t=0.390298s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1874.01 t=0.533615s
+########## ivfpq rep 3
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11320.2 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10163.6 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8701.7 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6799.7 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4815.7 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3060.0 t=0.33s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1774.0 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=965.7 t=1.04s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=517.0 t=1.93s
+########## hnsw rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10254.1 t=0.0975222s
+ef=24 recall@10=0.9792 qps=7966.16 t=0.125531s
+ef=32 recall@10=0.9879 qps=6559.73 t=0.152445s
+ef=48 recall@10=0.994 qps=4951.98 t=0.201939s
+ef=64 recall@10=0.9966 qps=4028.27 t=0.248246s
+ef=96 recall@10=0.9981 qps=2995.31 t=0.333855s
+ef=128 recall@10=0.9984 qps=2413.8 t=0.414284s
+ef=192 recall@10=0.9992 qps=1777.54 t=0.562576s
+########## tnsw_main rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10395.5 t=0.0961953s
+ef=24 recall@10=0.9825 qps=8035.19 t=0.124453s
+ef=32 recall@10=0.9904 qps=6666.43 t=0.150005s
+ef=48 recall@10=0.9961 qps=5030.75 t=0.198777s
+ef=64 recall@10=0.9973 qps=4096.53 t=0.244109s
+ef=96 recall@10=0.9987 qps=3050.41 t=0.327825s
+ef=128 recall@10=0.999 qps=2461.8 t=0.406206s
+ef=192 recall@10=0.9995 qps=1805.74 t=0.55379s
+########## pigr rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10749.9 t=0.0930238s
+ef=24 recall@10=0.9787 qps=8356.27 t=0.119671s
+ef=32 recall@10=0.9885 qps=6884.57 t=0.145252s
+ef=48 recall@10=0.9943 qps=5204.79 t=0.192131s
+ef=64 recall@10=0.9961 qps=4250.88 t=0.235245s
+ef=96 recall@10=0.9983 qps=3160.05 t=0.31645s
+ef=128 recall@10=0.9988 qps=2544.76 t=0.392964s
+ef=192 recall@10=0.9995 qps=1873 t=0.533904s
+########## nsg rep 4
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10192.8 t=0.0981082s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8039.66 t=0.124383s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6662.14 t=0.150102s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5068.66 t=0.197291s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4147.99 t=0.241081s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3027.4 t=0.330316s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2486.81 t=0.402122s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1834.38 t=0.545145s
+########## ivfpq rep 4
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11293.8 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10112.1 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8693.9 t=0.12s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6806.9 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4806.9 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3066.7 t=0.33s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1779.8 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=969.4 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=518.7 t=1.93s
+########## hnsw rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9586 qps=10192.2 t=0.098114s
+ef=24 recall@10=0.9792 qps=7927.58 t=0.126142s
+ef=32 recall@10=0.9879 qps=6506.65 t=0.153689s
+ef=48 recall@10=0.994 qps=4921.78 t=0.203178s
+ef=64 recall@10=0.9966 qps=4004.76 t=0.249703s
+ef=96 recall@10=0.9981 qps=2981.41 t=0.335411s
+ef=128 recall@10=0.9984 qps=2404 t=0.415974s
+ef=192 recall@10=0.9992 qps=1773.73 t=0.563783s
+########## tnsw_main rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9648 qps=10248.1 t=0.0975788s
+ef=24 recall@10=0.9825 qps=7965.5 t=0.125541s
+ef=32 recall@10=0.9904 qps=6572.75 t=0.152143s
+ef=48 recall@10=0.9961 qps=4965.13 t=0.201404s
+ef=64 recall@10=0.9973 qps=4042.54 t=0.247369s
+ef=96 recall@10=0.9987 qps=3008.95 t=0.332341s
+ef=128 recall@10=0.999 qps=2428.6 t=0.41176s
+ef=192 recall@10=0.9995 qps=1789.42 t=0.558839s
+########## pigr rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.9589 qps=10787.2 t=0.0927023s
+ef=24 recall@10=0.9787 qps=8402.65 t=0.11901s
+ef=32 recall@10=0.9885 qps=6909.77 t=0.144723s
+ef=48 recall@10=0.9943 qps=5223.02 t=0.19146s
+ef=64 recall@10=0.9961 qps=4261.91 t=0.234637s
+ef=96 recall@10=0.9983 qps=3167.71 t=0.315685s
+ef=128 recall@10=0.9988 qps=2557.05 t=0.391075s
+ef=192 recall@10=0.9995 qps=1877.03 t=0.532757s
+########## nsg rep 5
+Reading neighbors,num{60000},R{64},dim{784},Lc{256},enterpoint_node{9924}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.952 recall@1=0.969 recall@100=0.15969 qps=10258.4 t=0.0974812s
+ef=24 recall@10=0.9778 recall@1=0.988 recall@100=0.24 qps=8066.12 t=0.123975s
+ef=32 recall@10=0.9866 recall@1=0.994 recall@100=0.31995 qps=6695.36 t=0.149357s
+ef=48 recall@10=0.9943 recall@1=0.996 recall@100=0.48 qps=5098 t=0.196155s
+ef=64 recall@10=0.9958 recall@1=0.996 recall@100=0.64 qps=4167.72 t=0.239939s
+ef=96 recall@10=0.9981 recall@1=0.997 recall@100=0.9546 qps=3117.68 t=0.320751s
+ef=128 recall@10=0.9985 recall@1=0.997 recall@100=0.99017 qps=2520.03 t=0.39682s
+ef=192 recall@10=0.9993 recall@1=0.998 recall@100=0.99571 qps=1845.65 t=0.541815s
+########## ivfpq rep 5
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.4851 recall@1=0.4240 recall@100=0.4072 qps=11316.5 t=0.09s
+nprobe=2 recall@10=0.5995 recall@1=0.5020 recall@100=0.5785 qps=10032.0 t=0.10s
+nprobe=4 recall@10=0.6569 recall@1=0.5390 recall@100=0.6943 qps=8709.9 t=0.11s
+nprobe=8 recall@10=0.6770 recall@1=0.5470 recall@100=0.7442 qps=6809.5 t=0.15s
+nprobe=16 recall@10=0.6810 recall@1=0.5460 recall@100=0.7574 qps=4847.5 t=0.21s
+nprobe=32 recall@10=0.6815 recall@1=0.5470 recall@100=0.7604 qps=3074.0 t=0.33s
+nprobe=64 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=1785.5 t=0.56s
+nprobe=128 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=971.5 t=1.03s
+nprobe=256 recall@10=0.6815 recall@1=0.5470 recall@100=0.7609 qps=520.5 t=1.92s
+##### E36 mnist END 2026-12-12T09:09:56Z

@@ -1,0 +1,1929 @@
+##### E36 ABL dbpedia1m BEGIN 2026-12-13T18:29:36Z
+=== [dbpedia1m] tnsw_add_only START 2026-12-13T18:29:36Z rss_sampler=2s
+v4: base 990000x1536 M=16 efc=96 threads=18 arm=add_only gate=1 start_add=1 schedule=fixed-trail-amount(do-while) chunks=100 chunk_insertions=9900
+v4 build: 1509.02s events=1638998940 | harvest=format-conversion fold_workers=16 fold_cpu=657.564s fold_wall=43.6641s build_stalled=1.471e-05s staging_buf_records=4194304 raw_trails_kept=0
+[e36 tables] merged_round_tables=2 merged_entries=47534952 standalone_chunks=17 standalone_entries=113425130
+[e36 schedule] fixed_amount_per_round=1189858740 events (= 693000 points x 1716.97 events per search on the complete graph) total=1638998940 chunks=100 predicted=1191068930 pred_err=-0.00101605
+[e36 schedule] round 0: insertions=[0,732600) events=1198763754 amount=1.00748
+[e36 schedule] round 1: insertions=[732600,990000) events=440235186 amount=0.369989
+v4 batch 0: chunks=[0,74) insertions=732600 events=1198763754 distinct=80838772 kept=21263496 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/aggr_b0.bin
+v4 batch 1: chunks=[74,100) insertions=257400 events=440235186 distinct=80121310 kept=19309372 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/aggr_b1.bin
+v4 aggregate: 26.9078s rounds=2 (chunk tables merged, sorted and gated per round)
+v4 pseudoq: reuse /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/pq/pq.fvecs
+[tnsw::refiner::hnsw] external paths mode: statistics from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/aggr_b0.bin, dynamic efq calibration disabled
+ parameters: R=16, efc=96, =4
+Base CSV path: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/refine.csv
+ Pruningefq_maintree: 500
+ Edge insertionefq_maintree: 500
+ Pruningtargetrecall: 0.9900
+ pseudo-GTfixedefq: 2000
+ QPS kparameters: k1=1, k2=10, k3=50, k4=100
+ parameters: total_batches=1, num_threads=18
+ parameters: total_batches=1, num_threads=18
+ k : 20 (Pruning/pseudo-GT/Edge insertion )
+Update CSV path to: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/refine_prune0.020_jump8_repeat1.csv
+ Pruning : 2.0%
+ Edge insertion : 8
+ Edge insertion : 1
+Generated CSV path: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/refine_prune0.020_jump8_repeat1.csv
+ : ( )
+ Pruning : 70.00%
+ level : 0level~1level Pruning localEdge insertion. 
+
+=== ===
+
+=== ===
+CSV initialized: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/refine_prune0.020_jump8_repeat1.csv
+
+=== ===
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max290 (recall=0.9901, qps=4738.6)
+ Step 2: compute total distance evaluations on query samples with efq=290
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=290
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3784.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.192059
+ Step 4: efq=290 k=20 
+k=20 (efq=290):
+  recall@20: 0.9901
+  QPS: 4673.2
+ totaldistance evaluations: 3909894
+ avgdistance evaluations=3784.00, aecr=0.19
+,recall=0.99 range target efq, max0 (recall=0.9270, qps=1.0)
+ range target efq, max0 (recall=0.9239, qps=1.0)
+ range target efq, max0 (recall=0.9389, qps=1.0)
+ range target efq, max0 (recall=0.9411, qps=1.0)
+
+=== 1/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max290 (recall=0.9901, qps=4730.6)
+ Step 2: compute total distance evaluations on query samples with efq=290
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=290
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3784.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.192059
+ Step 4: efq=290 k=20 
+k=20 (efq=290):
+  recall@20: 0.9901
+  QPS: 4642.6
+ totaldistance evaluations: 3909894
+ avgdistance evaluations=3784.00, efq=808528997
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1036.20 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9319, qps=33758.7)
+global : targetrecall=0.900, efq=20 ( recall=0.9319, qps=33758.7)
+ seed set recall@20: avg=0.9342, =0.0000, =1.0000, target node=153938/990000
+ recallnode global edge: node =153855, addedge=598670
+ node recall (efq=20, k=20):
+ Node 0: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 10: Recall@20 0.5500 -> 0.6500 (Δ=0.1000)
+ Node 15: Recall@20 0.7500 -> 0.8500 (Δ=0.1000)
+ Node 26: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 27: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 31: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 51: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 53: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 63: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ Node 78: Recall@20 0.6500 -> 0.7500 (Δ=0.1000)
+ global : addedge=598670
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =22160970, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 72.49 
+total Edge insertion : 718981, : 1052396, : 0
+ Level 1 addedge=2261
+ Level 0 addedge=716720
+ : , 990000 
+ localEdge insertion : addedge=718981
+ Edge insertion stage: local=718981, global=598670, cumulative added (truth=598670, tree=718981, total=1317651)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9908, qps=7920.8)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2226.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.171227
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9908
+  QPS: 7761.2
+ totaldistance evaluations: 2351746
+ avgdistance evaluations=2226.00, acer=0.171227
+ range target efq, max1 (recall=0.9560, qps=1.0)
+ range target efq, max1 (recall=0.9551, qps=1.0)
+ range target efq, max1 (recall=0.9526, qps=1.0)
+ range target efq, max1 (recall=0.9507, qps=1.0)
+[e36 round] iter=1 op=add op_time=1139.195 iter_wall=1156.919 cum_wall=2722.095 op_edges=1317651 pruned_cum=0 truth_add_cum=598670 tree_add_cum=718981
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/snap/iter1.idx
+
+=== 2/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 0 uses trail batch 0: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/aggr_b0.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9908, qps=7948.8)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2226.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.171227
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9908
+  QPS: 7648.0
+ totaldistance evaluations: 2351746
+ avgdistance evaluations=2226.00, efq=950619689
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -1411519557->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 21263496 records -> 21263496 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/aggr_b0.bin
+edge , : 63.46 
+ edge ( )...
+ : 21263496, : 215208673 ( =0.00%)
+ : 12168555, : 110916990 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->22877690, base 11172733, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->905337, base 441739, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=11704957, dedup =234100, remove=11704957, =11172733
+ Level 1: candidate=463598, dedup =9272, remove=463598, =441739
+ candidateedge: 243372 ( level)
+ Pruning : seed set. 
+ Level 243372: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=234100, adopted==0=234100 ( discarded>0=234100)
+ Level 1: totaledge=9272, adopted==0=9272 ( discarded>0=9272)
+ Pruning stage: removed edges=243372, cumulative removed=243372
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9905, qps=7877.7)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2198.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.173439
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9905
+  QPS: 7815.3
+ totaldistance evaluations: 2322896
+ avgdistance evaluations=2198.00, acer=0.173439
+ range target efq, max2 (recall=0.9540, qps=1.0)
+ range target efq, max2 (recall=0.9549, qps=1.0)
+ range target efq, max2 (recall=0.9521, qps=1.0)
+ range target efq, max2 (recall=0.9499, qps=1.0)
+[e36 round] iter=2 op=prune op_time=81.958 iter_wall=98.045 cum_wall=2820.310 op_edges=243372 pruned_cum=243372 truth_add_cum=598670 tree_add_cum=718981
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/snap/iter2.idx
+
+=== 3/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9905, qps=7994.9)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2198.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.173439
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9905
+  QPS: 7826.8
+ totaldistance evaluations: 2322896
+ avgdistance evaluations=2198.00, efq=972940745
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1098.23 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9746, qps=30601.0)
+global : targetrecall=0.900, efq=20 ( recall=0.9746, qps=30601.0)
+ seed set recall@20: avg=0.9757, =0.0000, =1.0000, target node=33784/990000
+ recallnode global edge: node =33784, addedge=131940
+ node recall (efq=20, k=20):
+ Node 2: Recall@20 0.0000 -> 0.9500 (Δ=0.9500)
+ Node 10: Recall@20 0.7000 -> 0.7500 (Δ=0.0500)
+ Node 63: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 78: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 149: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 159: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 172: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 264: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 309: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 358: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ global : addedge=131940
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =22775530, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 72.64 
+total Edge insertion : 274744, : 1052396, : 0
+ Level 1 addedge=316
+ Level 0 addedge=274428
+ : , 990000 
+ localEdge insertion : addedge=274744
+ Edge insertion stage: local=274744, global=131940, cumulative added (truth=730610, tree=993725, total=1724335)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9911, qps=9610.8)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1841.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.168248
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9911
+  QPS: 9359.0
+ totaldistance evaluations: 1966074
+ avgdistance evaluations=1841.00, acer=0.168248
+ range target efq, max3 (recall=0.9600, qps=1.0)
+ range target efq, max3 (recall=0.9623, qps=1.0)
+ range target efq, max3 (recall=0.9552, qps=1.0)
+ range target efq, max3 (recall=0.9521, qps=1.0)
+[e36 round] iter=3 op=add op_time=1200.270 iter_wall=1214.359 cum_wall=4034.836 op_edges=406684 pruned_cum=243372 truth_add_cum=730610 tree_add_cum=993725
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/snap/iter3.idx
+
+=== 4/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 1 uses trail batch 1: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/aggr_b1.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9911, qps=9637.5)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1841.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.168248
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9911
+  QPS: 9230.9
+ totaldistance evaluations: 1966074
+ avgdistance evaluations=1841.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -1411519557->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 19309372 records -> 19309372 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/aggr_b1.bin
+edge , : 37.22 
+ edge ( )...
+ : 19309372, : 78840807 ( =0.00%)
+ : 17188509, : 70835499 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->23049958, base 6597485, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->896381, base 160345, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=16452473, dedup =329050, remove=16452473, =6597485
+ Level 1: candidate=736036, dedup =14721, remove=736036, =160345
+ candidateedge: 343771 ( level)
+ Pruning : seed set. 
+ Level 343771: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=329050, adopted==0=329050 ( discarded>0=329050)
+ Level 1: totaledge=14721, adopted==0=14721 ( discarded>0=14721)
+ Pruning stage: removed edges=343771, cumulative removed=587143
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9907, qps=9469.6)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1803.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.171932
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9907
+  QPS: 9548.2
+ totaldistance evaluations: 1927980
+ avgdistance evaluations=1803.00, acer=0.171932
+ range target efq, max4 (recall=0.9570, qps=1.0)
+ range target efq, max4 (recall=0.9609, qps=1.0)
+ range target efq, max4 (recall=0.9537, qps=1.0)
+ range target efq, max4 (recall=0.9508, qps=1.0)
+[e36 round] iter=4 op=prune op_time=55.914 iter_wall=70.310 cum_wall=4105.318 op_edges=343771 pruned_cum=587143 truth_add_cum=730610 tree_add_cum=993725
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/snap/iter4.idx
+
+=== Refine ===
+total : removeedge =587143, truth_add=730610, tree_add=993725, totaladd=1724335, =3
+[tnsw::refiner::hnsw] refined index saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/ref.idx
+v4 refine: rc=0 2565.84s
+v4 done: arm=add_only build=1509.02s aggr=26.9078s pseudoq=4.2077e-05s refine=2565.84s total=4101.76s events=1638998940
+ User time (seconds): 45305.83; System time (seconds): 207.75; Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08:26; Maximum resident set size (kbytes): 22675052;
+rss_peak_sampled_kB(tree)=1797189374 22675676
+=== [dbpedia1m] tnsw_add_only END rc=0 2026-12-13T19:38:02Z
+d2932b135c7cb81b6abf0a307d6c880d  /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_add_only/ref.idx
+########## tnsw_add_only rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8494 qps=2819.26 t=0.354702s
+ef=24 recall@10=0.8956 qps=2180.72 t=0.458563s
+ef=32 recall@10=0.918 qps=1819.55 t=0.549586s
+ef=48 recall@10=0.9427 qps=1403.03 t=0.712741s
+ef=64 recall@10=0.9557 qps=1117.67 t=0.894718s
+ef=96 recall@10=0.9674 qps=827.363 t=1.20866s
+ef=128 recall@10=0.9747 qps=659.671 t=1.51591s
+ef=192 recall@10=0.9835 qps=480.513 t=2.08111s
+=== [dbpedia1m] tnsw_gate_off START 2026-12-13T19:38:15Z rss_sampler=2s
+v4: base 990000x1536 M=16 efc=96 threads=18 arm=gate_off gate=0 start_add=0 schedule=fixed-trail-amount(do-while) chunks=100 chunk_insertions=9900
+v4 build: 1514.73s events=1638998940 | harvest=format-conversion fold_workers=16 fold_cpu=655.252s fold_wall=43.4325s build_stalled=1.5997e-05s staging_buf_records=4194304 raw_trails_kept=0
+[e36 tables] merged_round_tables=2 merged_entries=47534952 standalone_chunks=17 standalone_entries=113425130
+[e36 schedule] fixed_amount_per_round=1189858740 events (= 693000 points x 1716.97 events per search on the complete graph) total=1638998940 chunks=100 predicted=1191068930 pred_err=-0.00101605
+[e36 schedule] round 0: insertions=[0,732600) events=1198763754 amount=1.00748
+[e36 schedule] round 1: insertions=[732600,990000) events=440235186 amount=0.369989
+v4 batch 0: chunks=[0,74) insertions=732600 events=1198763754 distinct=80838772 kept=25737638 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/aggr_b0.bin
+v4 batch 1: chunks=[74,100) insertions=257400 events=440235186 distinct=80121310 kept=25300070 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/aggr_b1.bin
+v4 aggregate: 27.3727s rounds=2 (chunk tables merged, sorted and gated per round)
+v4 pseudoq: reuse /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/pq/pq.fvecs
+[tnsw::refiner::hnsw] external paths mode: statistics from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/aggr_b0.bin, dynamic efq calibration disabled
+ parameters: R=16, efc=96, =4
+Base CSV path: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/refine.csv
+ Pruningefq_maintree: 500
+ Edge insertionefq_maintree: 500
+ Pruningtargetrecall: 0.9900
+ pseudo-GTfixedefq: 2000
+ QPS kparameters: k1=1, k2=10, k3=50, k4=100
+ parameters: total_batches=1, num_threads=18
+ parameters: total_batches=1, num_threads=18
+ k : 20 (Pruning/pseudo-GT/Edge insertion )
+Update CSV path to: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/refine_prune0.020_jump8_repeat1.csv
+ Pruning : 2.0%
+ Edge insertion : 8
+ Edge insertion : 1
+Generated CSV path: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/refine_prune0.020_jump8_repeat1.csv
+ : ( )
+ Pruning : 70.00%
+ level : 0level~1level Pruning localEdge insertion. 
+
+=== ===
+
+=== ===
+CSV initialized: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/refine_prune0.020_jump8_repeat1.csv
+
+=== ===
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max290 (recall=0.9901, qps=4750.4)
+ Step 2: compute total distance evaluations on query samples with efq=290
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=290
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3784.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.192059
+ Step 4: efq=290 k=20 
+k=20 (efq=290):
+  recall@20: 0.9901
+  QPS: 4642.9
+ totaldistance evaluations: 3909894
+ avgdistance evaluations=3784.00, aecr=0.19
+,recall=0.99 range target efq, max0 (recall=0.9270, qps=1.0)
+ range target efq, max0 (recall=0.9239, qps=1.0)
+ range target efq, max0 (recall=0.9389, qps=1.0)
+ range target efq, max0 (recall=0.9411, qps=1.0)
+
+=== 1/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 0 uses trail batch 0: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/aggr_b0.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max290 (recall=0.9901, qps=4748.2)
+ Step 2: compute total distance evaluations on query samples with efq=290
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=290
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3784.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.192059
+ Step 4: efq=290 k=20 
+k=20 (efq=290):
+  recall@20: 0.9901
+  QPS: 4536.2
+ totaldistance evaluations: 3909894
+ avgdistance evaluations=3784.00, efq=-457082230
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge 478165947->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 25737638 records -> 25737638 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/aggr_b0.bin
+edge , : 88.60 
+ edge ( )...
+ : 25737638, : 215208673 ( =0.00%)
+ : 14028744, : 109465869 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->21562300, base 9953639, Recall@1900104: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->903076, base 439745, Recall@56648: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=11608661, dedup =232174, remove=11608661, =9953639
+ Level 1: candidate=463331, dedup =9267, remove=463331, =439745
+ candidateedge: 241441 ( level)
+ Pruning : seed set. 
+ Level 957947: totaledge=1240246, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=2132278, adopted==0=2132278 ( discarded>0=919649)
+ Level 1: totaledge=65915, adopted==0=65915 ( discarded>0=38298)
+ Pruning stage: removed edges=957947, cumulative removed=957947
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max320 (recall=0.9902, qps=4548.8)
+ Step 2: compute total distance evaluations on query samples with efq=320
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=320
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3953.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.200605
+ Step 4: efq=320 k=20 
+k=20 (efq=320):
+  recall@20: 0.9902
+  QPS: 4434.6
+ totaldistance evaluations: 4076845
+ avgdistance evaluations=3953.00, acer=0.200605
+ range target efq, max1 (recall=0.9200, qps=1.0)
+ range target efq, max1 (recall=0.9115, qps=1.0)
+ range target efq, max1 (recall=0.9336, qps=1.0)
+ range target efq, max1 (recall=0.9375, qps=1.0)
+[e36 round] iter=1 op=prune op_time=109.218 iter_wall=136.966 cum_wall=1708.361 op_edges=957947 pruned_cum=957947 truth_add_cum=0 tree_add_cum=0
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/snap/iter1.idx
+
+=== 2/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max320 (recall=0.9902, qps=4487.4)
+ Step 2: compute total distance evaluations on query samples with efq=320
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=320
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3953.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.200605
+ Step 4: efq=320 k=20 
+k=20 (efq=320):
+  recall@20: 0.9902
+  QPS: 4424.7
+ totaldistance evaluations: 4076845
+ avgdistance evaluations=3953.00, efq=181594278
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1001.58 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9238, qps=30434.1)
+global : targetrecall=0.900, efq=20 ( recall=0.9238, qps=30434.1)
+ seed set recall@20: avg=0.9266, =0.0000, =1.0000, target node=174313/990000
+ recallnode global edge: node =174230, addedge=671884
+ node recall (efq=20, k=20):
+ Node 0: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 10: Recall@20 0.5500 -> 0.6500 (Δ=0.1000)
+ Node 15: Recall@20 0.7500 -> 0.8500 (Δ=0.1000)
+ Node 26: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 27: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 31: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ Node 51: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 53: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 63: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ Node 67: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ global : addedge=671884
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =21314535, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 71.71 
+total Edge insertion : 800158, : 1052396, : 0
+ Level 1 addedge=4284
+ Level 0 addedge=795874
+ : , 990000 
+ localEdge insertion : addedge=800158
+ Edge insertion stage: local=800158, global=671884, cumulative added (truth=671884, tree=800158, total=1472042)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9909, qps=8143.0)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2167.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.175948
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9909
+  QPS: 7856.3
+ totaldistance evaluations: 2291040
+ avgdistance evaluations=2167.00, acer=0.175948
+ range target efq, max2 (recall=0.9560, qps=1.0)
+ range target efq, max2 (recall=0.9569, qps=1.0)
+ range target efq, max2 (recall=0.9508, qps=1.0)
+ range target efq, max2 (recall=0.9490, qps=1.0)
+[e36 round] iter=2 op=add op_time=1103.371 iter_wall=1121.779 cum_wall=2830.221 op_edges=1472042 pruned_cum=957947 truth_add_cum=671884 tree_add_cum=800158
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/snap/iter2.idx
+
+=== 3/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 1 uses trail batch 1: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/aggr_b1.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9909, qps=8038.1)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2167.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.175948
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9909
+  QPS: 7740.0
+ totaldistance evaluations: 2291040
+ avgdistance evaluations=2167.00, efq=-598227553
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge 478165947->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 25300070 records -> 25300070 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/aggr_b1.bin
+edge , : 60.82 
+ edge ( )...
+ : 25300070, : 78840807 ( =0.00%)
+ : 20789586, : 69265473 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->22110409, base 6133966, Recall@3977413: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->869062, base 155851, Recall@122519: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=15976443, dedup =319529, remove=15976443, =6133966
+ Level 1: candidate=713211, dedup =14265, remove=713211, =155851
+ candidateedge: 333794 ( level)
+ Pruning : seed set. 
+ Level 1470188: totaledge=2963538, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=4296942, adopted==0=4296942 ( discarded>0=1404303)
+ Level 1: totaledge=136784, adopted==0=136784 ( discarded>0=65885)
+ Pruning stage: removed edges=1470188, cumulative removed=2428135
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max170 (recall=0.9908, qps=7249.7)
+ Step 2: compute total distance evaluations on query samples with efq=170
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=170
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2404.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.187384
+ Step 4: efq=170 k=20 
+k=20 (efq=170):
+  recall@20: 0.9908
+  QPS: 7218.7
+ totaldistance evaluations: 2526519
+ avgdistance evaluations=2404.00, acer=0.187384
+ range target efq, max3 (recall=0.9430, qps=1.0)
+ range target efq, max3 (recall=0.9442, qps=1.0)
+ range target efq, max3 (recall=0.9449, qps=1.0)
+ range target efq, max3 (recall=0.9442, qps=1.0)
+[e36 round] iter=3 op=prune op_time=85.573 iter_wall=104.636 cum_wall=2934.999 op_edges=1470188 pruned_cum=2428135 truth_add_cum=671884 tree_add_cum=800158
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/snap/iter3.idx
+
+=== 4/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max170 (recall=0.9908, qps=7288.2)
+ Step 2: compute total distance evaluations on query samples with efq=170
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=170
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2404.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.187384
+ Step 4: efq=170 k=20 
+k=20 (efq=170):
+  recall@20: 0.9908
+  QPS: 7156.0
+ totaldistance evaluations: 2526519
+ avgdistance evaluations=2404.00, efq=72471552
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1028.95 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9645, qps=31473.9)
+global : targetrecall=0.900, efq=20 ( recall=0.9645, qps=31473.9)
+ seed set recall@20: avg=0.9640, =0.0000, =1.0000, target node=57313/990000
+ recallnode global edge: node =57310, addedge=217352
+ node recall (efq=20, k=20):
+ Node 10: Recall@20 0.7000 -> 0.7500 (Δ=0.0500)
+ Node 31: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 32: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 37: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 63: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 78: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 86: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 111: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 127: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 147: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ global : addedge=217352
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =20923458, node =1 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 72.39 
+total Edge insertion : 531957, : 1052396, : 0
+ Level 1 addedge=4144
+ Level 0 addedge=527813
+ : , 990000 
+ localEdge insertion : addedge=531957
+ Edge insertion stage: local=531957, global=217352, cumulative added (truth=889236, tree=1332115, total=2221351)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9910, qps=10086.3)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1747.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.177870
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9910
+  QPS: 9728.9
+ totaldistance evaluations: 1869555
+ avgdistance evaluations=1747.00, acer=0.177870
+ range target efq, max4 (recall=0.9540, qps=1.0)
+ range target efq, max4 (recall=0.9608, qps=1.0)
+ range target efq, max4 (recall=0.9512, qps=1.0)
+ range target efq, max4 (recall=0.9486, qps=1.0)
+[e36 round] iter=4 op=add op_time=1129.563 iter_wall=1145.509 cum_wall=4080.647 op_edges=749309 pruned_cum=2428135 truth_add_cum=889236 tree_add_cum=1332115
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/snap/iter4.idx
+
+=== Refine ===
+total : removeedge =2428135, truth_add=889236, tree_add=1332115, totaladd=2221351, =3
+[tnsw::refiner::hnsw] refined index saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/ref.idx
+v4 refine: rc=0 2534.86s
+v4 done: arm=gate_off build=1514.73s aggr=27.3727s pseudoq=5.7793e-05s refine=2534.86s total=4076.96s events=1638998940
+ User time (seconds): 43763.89; System time (seconds): 173.94; Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08:01; Maximum resident set size (kbytes): 23041796;
+rss_peak_sampled_kB(tree)=1797192372 23042116
+=== [dbpedia1m] tnsw_gate_off END rc=0 2026-12-13T20:46:17Z
+85ffb6a1bf5d7744d0e90aefd8174758  /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_gate_off/ref.idx
+########## tnsw_gate_off rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8433 qps=2649.87 t=0.377377s
+ef=24 recall@10=0.8898 qps=2197.82 t=0.454997s
+ef=32 recall@10=0.9171 qps=1776.83 t=0.5628s
+ef=48 recall@10=0.9429 qps=1376.5 t=0.726481s
+ef=64 recall@10=0.9558 qps=1099.95 t=0.909133s
+ef=96 recall@10=0.9671 qps=815.268 t=1.22659s
+ef=128 recall@10=0.9747 qps=653.615 t=1.52995s
+ef=192 recall@10=0.9834 qps=472.177 t=2.11785s
+=== [dbpedia1m] tnsw_split2 START 2026-12-13T20:46:29Z rss_sampler=2s
+v4: base 990000x1536 M=16 efc=96 threads=18 arm=split2 gate=1 start_add=0 schedule=interleaved chunks=2 chunk_insertions=0
+v4 build: 1489.42s events=1638998940 | harvest=format-conversion fold_workers=16 fold_cpu=369.071s fold_wall=33.0795s build_stalled=1.4926e-05s staging_buf_records=4194304 raw_trails_kept=0
+v4 batch 0: chunks=[0,1) insertions=495000 events=819309560 distinct=32842361 kept=25308783 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/aggr_b0.bin
+v4 batch 1: chunks=[1,2) insertions=495000 events=819689380 distinct=32841277 kept=25311494 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/aggr_b1.bin
+v4 aggregate: 13.8844s rounds=2 (chunk tables merged, sorted and gated per round)
+v4 pseudoq: reuse /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/pq/pq.fvecs
+[tnsw::refiner::hnsw] external paths mode: statistics from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/aggr_b0.bin, dynamic efq calibration disabled
+ parameters: R=16, efc=96, =4
+Base CSV path: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/refine.csv
+ Pruningefq_maintree: 500
+ Edge insertionefq_maintree: 500
+ Pruningtargetrecall: 0.9900
+ pseudo-GTfixedefq: 2000
+ QPS kparameters: k1=1, k2=10, k3=50, k4=100
+ parameters: total_batches=1, num_threads=18
+ parameters: total_batches=1, num_threads=18
+ k : 20 (Pruning/pseudo-GT/Edge insertion )
+Update CSV path to: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/refine_prune0.020_jump8_repeat1.csv
+ Pruning : 2.0%
+ Edge insertion : 8
+ Edge insertion : 1
+Generated CSV path: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/refine_prune0.020_jump8_repeat1.csv
+ : ( )
+ Pruning : 70.00%
+ level : 0level~1level Pruning localEdge insertion. 
+
+=== ===
+
+=== ===
+CSV initialized: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/refine_prune0.020_jump8_repeat1.csv
+
+=== ===
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max290 (recall=0.9901, qps=4712.5)
+ Step 2: compute total distance evaluations on query samples with efq=290
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=290
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3784.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.192059
+ Step 4: efq=290 k=20 
+k=20 (efq=290):
+  recall@20: 0.9901
+  QPS: 4687.2
+ totaldistance evaluations: 3909894
+ avgdistance evaluations=3784.00, aecr=0.19
+,recall=0.99 range target efq, max0 (recall=0.9270, qps=1.0)
+ range target efq, max0 (recall=0.9239, qps=1.0)
+ range target efq, max0 (recall=0.9389, qps=1.0)
+ range target efq, max0 (recall=0.9411, qps=1.0)
+
+=== 1/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 0 uses trail batch 0: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/aggr_b0.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max290 (recall=0.9901, qps=4537.2)
+ Step 2: compute total distance evaluations on query samples with efq=290
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=290
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3784.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.192059
+ Step 4: efq=290 k=20 
+k=20 (efq=290):
+  recall@20: 0.9901
+  QPS: 4677.6
+ totaldistance evaluations: 3909894
+ avgdistance evaluations=3784.00, efq=1718324316
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge 455646139->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 25308783 records -> 25308783 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/aggr_b0.bin
+edge , : 75.04 
+ edge ( )...
+ : 25308783, : 146988907 ( =0.00%)
+ : 16524208, : 90211841 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->21562300, base 5732610, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->903076, base 208558, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=15829690, dedup =316594, remove=15829690, =5732610
+ Level 1: candidate=694518, dedup =13891, remove=694518, =208558
+ candidateedge: 330485 ( level)
+ Pruning : seed set. 
+ Level 330485: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=316594, adopted==0=316594 ( discarded>0=316594)
+ Level 1: totaledge=13891, adopted==0=13891 ( discarded>0=13891)
+ Pruning stage: removed edges=330485, cumulative removed=330485
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max320 (recall=0.9908, qps=4427.5)
+ Step 2: compute total distance evaluations on query samples with efq=320
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=320
+ total : 1000 ( 1000)
+ avgdistance evaluations: 4021.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.197352
+ Step 4: efq=320 k=20 
+k=20 (efq=320):
+  recall@20: 0.9908
+  QPS: 4413.7
+ totaldistance evaluations: 4145417
+ avgdistance evaluations=4021.00, acer=0.197352
+ range target efq, max1 (recall=0.9190, qps=1.0)
+ range target efq, max1 (recall=0.9196, qps=1.0)
+ range target efq, max1 (recall=0.9368, qps=1.0)
+ range target efq, max1 (recall=0.9401, qps=1.0)
+[e36 round] iter=1 op=prune op_time=94.853 iter_wall=122.047 cum_wall=1654.670 op_edges=330485 pruned_cum=330485 truth_add_cum=0 tree_add_cum=0
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/snap/iter1.idx
+
+=== 2/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max320 (recall=0.9908, qps=4413.5)
+ Step 2: compute total distance evaluations on query samples with efq=320
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=320
+ total : 1000 ( 1000)
+ avgdistance evaluations: 4021.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.197352
+ Step 4: efq=320 k=20 
+k=20 (efq=320):
+  recall@20: 0.9908
+  QPS: 4374.4
+ totaldistance evaluations: 4145417
+ avgdistance evaluations=4021.00, efq=-615778211
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1019.24 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9287, qps=31729.9)
+global : targetrecall=0.900, efq=20 ( recall=0.9287, qps=31729.9)
+ seed set recall@20: avg=0.9320, =0.0000, =1.0000, target node=158910/990000
+ recallnode global edge: node =158827, addedge=617077
+ node recall (efq=20, k=20):
+ Node 0: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 10: Recall@20 0.5500 -> 0.6500 (Δ=0.1000)
+ Node 15: Recall@20 0.7500 -> 0.8500 (Δ=0.1000)
+ Node 26: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 27: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 31: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 51: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 53: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 63: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ Node 78: Recall@20 0.6500 -> 0.7500 (Δ=0.1000)
+ global : addedge=617077
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =21862783, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 71.88 
+total Edge insertion : 736702, : 1052396, : 0
+ Level 1 addedge=2548
+ Level 0 addedge=734154
+ : , 990000 
+ localEdge insertion : addedge=736702
+ Edge insertion stage: local=736702, global=617077, cumulative added (truth=617077, tree=736702, total=1353779)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9906, qps=8127.7)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2192.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.173849
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9906
+  QPS: 7775.3
+ totaldistance evaluations: 2316716
+ avgdistance evaluations=2192.00, acer=0.173849
+ range target efq, max2 (recall=0.9530, qps=1.0)
+ range target efq, max2 (recall=0.9553, qps=1.0)
+ range target efq, max2 (recall=0.9516, qps=1.0)
+ range target efq, max2 (recall=0.9499, qps=1.0)
+[e36 round] iter=2 op=add op_time=1121.194 iter_wall=1139.312 cum_wall=2794.066 op_edges=1353779 pruned_cum=330485 truth_add_cum=617077 tree_add_cum=736702
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/snap/iter2.idx
+
+=== 3/4 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 1 uses trail batch 1: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/aggr_b1.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9906, qps=8130.5)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2192.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.173849
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9906
+  QPS: 7751.6
+ totaldistance evaluations: 2316716
+ avgdistance evaluations=2192.00, efq=1876801745
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge 455646139->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 25311494 records -> 25311494 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/aggr_b1.bin
+edge , : 76.15 
+ edge ( )...
+ : 25311494, : 147060573 ( =0.00%)
+ : 16356791, : 90120970 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->22596937, base 6922620, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->891733, base 209259, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=15674317, dedup =313487, remove=15674317, =6922620
+ Level 1: candidate=682474, dedup =13650, remove=682474, =209259
+ candidateedge: 327137 ( level)
+ Pruning : seed set. 
+ Level 327137: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=313487, adopted==0=313487 ( discarded>0=313487)
+ Level 1: totaledge=13650, adopted==0=13650 ( discarded>0=13650)
+ Pruning stage: removed edges=327137, cumulative removed=657622
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9903, qps=8022.3)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2154.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.177389
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9903
+  QPS: 7886.3
+ totaldistance evaluations: 2278292
+ avgdistance evaluations=2154.00, acer=0.177389
+ range target efq, max3 (recall=0.9450, qps=1.0)
+ range target efq, max3 (recall=0.9511, qps=1.0)
+ range target efq, max3 (recall=0.9506, qps=1.0)
+ range target efq, max3 (recall=0.9488, qps=1.0)
+[e36 round] iter=3 op=prune op_time=97.899 iter_wall=114.828 cum_wall=2909.051 op_edges=327137 pruned_cum=657622 truth_add_cum=617077 tree_add_cum=736702
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/snap/iter3.idx
+
+=== 4/4 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9903, qps=8211.9)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2154.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.177389
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9903
+  QPS: 7957.0
+ totaldistance evaluations: 2278292
+ avgdistance evaluations=2154.00, efq=1811958702
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1076.74 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9715, qps=29977.6)
+global : targetrecall=0.900, efq=20 ( recall=0.9715, qps=29977.6)
+ seed set recall@20: avg=0.9743, =0.0000, =1.0000, target node=36262/990000
+ recallnode global edge: node =36262, addedge=141140
+ node recall (efq=20, k=20):
+ Node 10: Recall@20 0.6000 -> 0.6500 (Δ=0.0500)
+ Node 63: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 78: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 97: Recall@20 0.0000 -> 0.9500 (Δ=0.9500)
+ Node 126: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 149: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 167: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 172: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 214: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 239: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ global : addedge=141140
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =22424590, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 72.84 
+total Edge insertion : 308321, : 1052396, : 0
+ Level 1 addedge=551
+ Level 0 addedge=307770
+ : , 990000 
+ localEdge insertion : addedge=308321
+ Edge insertion stage: local=308321, global=141140, cumulative added (truth=758217, tree=1045023, total=1803240)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9911, qps=9694.2)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1810.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.171764
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9911
+  QPS: 9392.3
+ totaldistance evaluations: 1934548
+ avgdistance evaluations=1810.00, acer=0.171764
+ range target efq, max4 (recall=0.9510, qps=1.0)
+ range target efq, max4 (recall=0.9612, qps=1.0)
+ range target efq, max4 (recall=0.9542, qps=1.0)
+ range target efq, max4 (recall=0.9514, qps=1.0)
+[e36 round] iter=4 op=add op_time=1178.656 iter_wall=1193.143 cum_wall=4102.353 op_edges=449461 pruned_cum=657622 truth_add_cum=758217 tree_add_cum=1045023
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/snap/iter4.idx
+
+=== Refine ===
+total : removeedge =657622, truth_add=758217, tree_add=1045023, totaladd=1803240, =3
+[tnsw::refiner::hnsw] refined index saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/ref.idx
+v4 refine: rc=0 2595.37s
+v4 done: arm=split2 build=1489.42s aggr=13.8844s pseudoq=4.7486e-05s refine=2595.37s total=4098.67s events=1638998940
+ User time (seconds): 44560.62; System time (seconds): 179.64; Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08:23; Maximum resident set size (kbytes): 16893508;
+rss_peak_sampled_kB(tree)=1797196412 16893420
+=== [dbpedia1m] tnsw_split2 END rc=0 2026-12-13T21:54:53Z
+7010e0f93e52578a1677045e97f835ff  /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split2/ref.idx
+########## tnsw_split2 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8511 qps=2683.8 t=0.372606s
+ef=24 recall@10=0.8967 qps=2080.07 t=0.480754s
+ef=32 recall@10=0.9192 qps=1752.2 t=0.570712s
+ef=48 recall@10=0.9445 qps=1332.5 t=0.750466s
+ef=64 recall@10=0.9565 qps=1068.08 t=0.936256s
+ef=96 recall@10=0.9687 qps=791.114 t=1.26404s
+ef=128 recall@10=0.9766 qps=630.026 t=1.58723s
+ef=192 recall@10=0.9846 qps=459.037 t=2.17847s
+=== [dbpedia1m] tnsw_split4 START 2026-12-13T21:55:06Z rss_sampler=2s
+v4: base 990000x1536 M=16 efc=96 threads=18 arm=split4 gate=1 start_add=0 schedule=interleaved chunks=4 chunk_insertions=0
+v4 build: 1508.16s events=1638998940 | harvest=format-conversion fold_workers=16 fold_cpu=390.362s fold_wall=29.3539s build_stalled=1.5201e-05s staging_buf_records=4194304 raw_trails_kept=0
+v4 batch 0: chunks=[0,1) insertions=247500 events=409815435 distinct=30743792 kept=20860106 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b0.bin
+v4 batch 1: chunks=[1,2) insertions=247500 events=409540482 distinct=30742400 kept=20852209 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b1.bin
+v4 batch 2: chunks=[2,3) insertions=247500 events=409494125 distinct=30744412 kept=20859171 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b2.bin
+v4 batch 3: chunks=[3,4) insertions=247500 events=410148898 distinct=30746525 kept=20879560 file=/mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b3.bin
+v4 aggregate: 27.8069s rounds=4 (chunk tables merged, sorted and gated per round)
+v4 pseudoq: reuse /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/pq/pq.fvecs
+[tnsw::refiner::hnsw] external paths mode: statistics from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b0.bin, dynamic efq calibration disabled
+ parameters: R=16, efc=96, =8
+Base CSV path: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/refine.csv
+ Pruningefq_maintree: 500
+ Edge insertionefq_maintree: 500
+ Pruningtargetrecall: 0.9900
+ pseudo-GTfixedefq: 2000
+ QPS kparameters: k1=1, k2=10, k3=50, k4=100
+ parameters: total_batches=1, num_threads=18
+ parameters: total_batches=1, num_threads=18
+ k : 20 (Pruning/pseudo-GT/Edge insertion )
+Update CSV path to: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/refine_prune0.020_jump8_repeat1.csv
+ Pruning : 2.0%
+ Edge insertion : 8
+ Edge insertion : 1
+Generated CSV path: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/refine_prune0.020_jump8_repeat1.csv
+ : ( )
+ Pruning : 70.00%
+ level : 0level~1level Pruning localEdge insertion. 
+
+=== ===
+
+=== ===
+CSV initialized: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/refine_prune0.020_jump8_repeat1.csv
+
+=== ===
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max290 (recall=0.9901, qps=4751.5)
+ Step 2: compute total distance evaluations on query samples with efq=290
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=290
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3784.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.192059
+ Step 4: efq=290 k=20 
+k=20 (efq=290):
+  recall@20: 0.9901
+  QPS: 4681.2
+ totaldistance evaluations: 3909894
+ avgdistance evaluations=3784.00, aecr=0.19
+,recall=0.99 range target efq, max0 (recall=0.9270, qps=1.0)
+ range target efq, max0 (recall=0.9239, qps=1.0)
+ range target efq, max0 (recall=0.9389, qps=1.0)
+ range target efq, max0 (recall=0.9411, qps=1.0)
+
+=== 1/8 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 0 uses trail batch 0: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b0.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max290 (recall=0.9901, qps=4564.7)
+ Step 2: compute total distance evaluations on query samples with efq=290
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=290
+ total : 1000 ( 1000)
+ avgdistance evaluations: 3784.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.192059
+ Step 4: efq=290 k=20 
+k=20 (efq=290):
+  recall@20: 0.9901
+  QPS: 4671.2
+ totaldistance evaluations: 3909894
+ avgdistance evaluations=3784.00, efq=1257463396
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -977790021->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 20860106 records -> 20860106 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b0.bin
+edge , : 52.15 
+ edge ( )...
+ : 20860106, : 73512865 ( =0.00%)
+ : 13414789, : 45117178 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->21562300, base 8726564, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->903076, base 324023, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=12835736, dedup =256715, remove=12835736, =8726564
+ Level 1: candidate=579053, dedup =11582, remove=579053, =324023
+ candidateedge: 268297 ( level)
+ Pruning : seed set. 
+ Level 268297: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=256715, adopted==0=256715 ( discarded>0=256715)
+ Level 1: totaledge=11582, adopted==0=11582 ( discarded>0=11582)
+ Pruning stage: removed edges=268297, cumulative removed=268297
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max320 (recall=0.9906, qps=4471.8)
+ Step 2: compute total distance evaluations on query samples with efq=320
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=320
+ total : 1000 ( 1000)
+ avgdistance evaluations: 4029.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.196877
+ Step 4: efq=320 k=20 
+k=20 (efq=320):
+  recall@20: 0.9906
+  QPS: 4393.9
+ totaldistance evaluations: 4153431
+ avgdistance evaluations=4029.00, acer=0.196877
+ range target efq, max1 (recall=0.9220, qps=1.0)
+ range target efq, max1 (recall=0.9201, qps=1.0)
+ range target efq, max1 (recall=0.9377, qps=1.0)
+ range target efq, max1 (recall=0.9403, qps=1.0)
+[e36 round] iter=1 op=prune op_time=68.064 iter_wall=94.875 cum_wall=1660.105 op_edges=268297 pruned_cum=268297 truth_add_cum=0 tree_add_cum=0
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/snap/iter1.idx
+
+=== 2/8 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max320 (recall=0.9906, qps=4415.6)
+ Step 2: compute total distance evaluations on query samples with efq=320
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=320
+ total : 1000 ( 1000)
+ avgdistance evaluations: 4029.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.196877
+ Step 4: efq=320 k=20 
+k=20 (efq=320):
+  recall@20: 0.9906
+  QPS: 4382.2
+ totaldistance evaluations: 4153431
+ avgdistance evaluations=4029.00, efq=-2129863105
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1021.06 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9299, qps=32272.1)
+global : targetrecall=0.900, efq=20 ( recall=0.9299, qps=32272.1)
+ seed set recall@20: avg=0.9323, =0.0000, =1.0000, target node=157981/990000
+ recallnode global edge: node =157900, addedge=613497
+ node recall (efq=20, k=20):
+ Node 0: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 10: Recall@20 0.5500 -> 0.6500 (Δ=0.1000)
+ Node 15: Recall@20 0.7500 -> 0.8500 (Δ=0.1000)
+ Node 26: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 27: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 31: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 32: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 51: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 53: Recall@20 0.8000 -> 0.9000 (Δ=0.1000)
+ Node 63: Recall@20 0.7500 -> 0.8000 (Δ=0.0500)
+ global : addedge=613497
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =21919082, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 71.72 
+total Edge insertion : 734253, : 1052396, : 0
+ Level 1 addedge=2480
+ Level 0 addedge=731773
+ : , 990000 
+ localEdge insertion : addedge=734253
+ Edge insertion stage: local=734253, global=613497, cumulative added (truth=613497, tree=734253, total=1347750)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9908, qps=8119.3)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2195.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.173610
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9908
+  QPS: 7670.3
+ totaldistance evaluations: 2319462
+ avgdistance evaluations=2195.00, acer=0.173610
+ range target efq, max2 (recall=0.9540, qps=1.0)
+ range target efq, max2 (recall=0.9553, qps=1.0)
+ range target efq, max2 (recall=0.9519, qps=1.0)
+ range target efq, max2 (recall=0.9501, qps=1.0)
+[e36 round] iter=2 op=add op_time=1122.790 iter_wall=1141.229 cum_wall=2801.416 op_edges=1347750 pruned_cum=268297 truth_add_cum=613497 tree_add_cum=734253
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/snap/iter2.idx
+
+=== 3/8 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 1 uses trail batch 1: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b1.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9908, qps=8121.7)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2195.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.173610
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9908
+  QPS: 7904.2
+ totaldistance evaluations: 2319462
+ avgdistance evaluations=2195.00, efq=1101488539
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -977790021->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 20852209 records -> 20852209 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b1.bin
+edge , : 53.01 
+ edge ( )...
+ : 20852209, : 73487117 ( =0.00%)
+ : 13284938, : 44902341 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->22650855, base 9934668, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->893974, base 325223, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=12716187, dedup =254324, remove=12716187, =9934668
+ Level 1: candidate=568751, dedup =11376, remove=568751, =325223
+ candidateedge: 265700 ( level)
+ Pruning : seed set. 
+ Level 265700: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=254324, adopted==0=254324 ( discarded>0=254324)
+ Level 1: totaledge=11376, adopted==0=11376 ( discarded>0=11376)
+ Pruning stage: removed edges=265700, cumulative removed=533997
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9906, qps=8070.6)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2160.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.176636
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9906
+  QPS: 8072.5
+ totaldistance evaluations: 2284208
+ avgdistance evaluations=2160.00, acer=0.176636
+ range target efq, max3 (recall=0.9500, qps=1.0)
+ range target efq, max3 (recall=0.9517, qps=1.0)
+ range target efq, max3 (recall=0.9512, qps=1.0)
+ range target efq, max3 (recall=0.9493, qps=1.0)
+[e36 round] iter=3 op=prune op_time=70.740 iter_wall=87.191 cum_wall=2888.764 op_edges=265700 pruned_cum=533997 truth_add_cum=613497 tree_add_cum=734253
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/snap/iter3.idx
+
+=== 4/8 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max140 (recall=0.9906, qps=8025.8)
+ Step 2: compute total distance evaluations on query samples with efq=140
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=140
+ total : 1000 ( 1000)
+ avgdistance evaluations: 2160.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.176636
+ Step 4: efq=140 k=20 
+k=20 (efq=140):
+  recall@20: 0.9906
+  QPS: 7910.2
+ totaldistance evaluations: 2284208
+ avgdistance evaluations=2160.00, efq=1089773999
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1079.96 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9733, qps=30324.5)
+global : targetrecall=0.900, efq=20 ( recall=0.9733, qps=30324.5)
+ seed set recall@20: avg=0.9748, =0.0000, =1.0000, target node=34934/990000
+ recallnode global edge: node =34934, addedge=136101
+ node recall (efq=20, k=20):
+ Node 2: Recall@20 0.0000 -> 0.9500 (Δ=0.9500)
+ Node 10: Recall@20 0.7000 -> 0.7500 (Δ=0.0500)
+ Node 63: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 78: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 97: Recall@20 0.0000 -> 0.9500 (Δ=0.9500)
+ Node 113: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 149: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 159: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 172: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 183: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ global : addedge=136101
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =22532632, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 72.62 
+total Edge insertion : 298043, : 1052396, : 0
+ Level 1 addedge=458
+ Level 0 addedge=297585
+ : , 990000 
+ localEdge insertion : addedge=298043
+ Edge insertion stage: local=298043, global=136101, cumulative added (truth=749598, tree=1032296, total=1781894)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9911, qps=9723.8)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1815.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.171159
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9911
+  QPS: 9477.8
+ totaldistance evaluations: 1938951
+ avgdistance evaluations=1815.00, acer=0.171159
+ range target efq, max4 (recall=0.9530, qps=1.0)
+ range target efq, max4 (recall=0.9614, qps=1.0)
+ range target efq, max4 (recall=0.9544, qps=1.0)
+ range target efq, max4 (recall=0.9516, qps=1.0)
+[e36 round] iter=4 op=add op_time=1181.552 iter_wall=1195.618 cum_wall=4084.537 op_edges=434144 pruned_cum=533997 truth_add_cum=749598 tree_add_cum=1032296
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/snap/iter4.idx
+
+=== 5/8 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 2 uses trail batch 2: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b2.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9911, qps=9756.1)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1815.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.171159
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9911
+  QPS: 9319.1
+ totaldistance evaluations: 1938951
+ avgdistance evaluations=1815.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -977790021->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 20859171 records -> 20859171 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b2.bin
+edge , : 53.25 
+ edge ( )...
+ : 20859171, : 73476042 ( =0.00%)
+ : 13116394, : 44398210 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->22830217, base 10272570, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->883056, base 324309, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=12557647, dedup =251153, remove=12557647, =10272570
+ Level 1: candidate=558747, dedup =11175, remove=558747, =324309
+ candidateedge: 262328 ( level)
+ Pruning : seed set. 
+ Level 262328: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=251153, adopted==0=251153 ( discarded>0=251153)
+ Level 1: totaledge=11175, adopted==0=11175 ( discarded>0=11175)
+ Pruning stage: removed edges=262328, cumulative removed=796325
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9909, qps=9580.9)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1787.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.173754
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9909
+  QPS: 9555.2
+ totaldistance evaluations: 1910518
+ avgdistance evaluations=1787.00, acer=0.173754
+ range target efq, max5 (recall=0.9510, qps=1.0)
+ range target efq, max5 (recall=0.9601, qps=1.0)
+ range target efq, max5 (recall=0.9534, qps=1.0)
+ range target efq, max5 (recall=0.9507, qps=1.0)
+[e36 round] iter=5 op=prune op_time=71.268 iter_wall=85.838 cum_wall=4170.540 op_edges=262328 pruned_cum=796325 truth_add_cum=749598 tree_add_cum=1032296
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/snap/iter5.idx
+
+=== 6/8 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9909, qps=9887.0)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1787.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.173754
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9909
+  QPS: 9563.9
+ totaldistance evaluations: 1910518
+ avgdistance evaluations=1787.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1089.57 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9836, qps=29871.1)
+global : targetrecall=0.900, efq=20 ( recall=0.9836, qps=29871.1)
+ seed set recall@20: avg=0.9827, =0.0000, =1.0000, target node=11525/990000
+ recallnode global edge: node =11524, addedge=44643
+ node recall (efq=20, k=20):
+ Node 10: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 385: Recall@20 0.8500 -> 0.8500 (Δ=0.0000)
+ Node 452: Recall@20 0.0500 -> 0.9500 (Δ=0.9000)
+ Node 488: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 536: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 663: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 780: Recall@20 0.7000 -> 0.9000 (Δ=0.2000)
+ Node 854: Recall@20 0.0000 -> 0.9500 (Δ=0.9500)
+ Node 890: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 1009: Recall@20 0.7000 -> 0.7500 (Δ=0.0500)
+ global : addedge=44643
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =22623707, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 72.69 
+total Edge insertion : 144846, : 1052396, : 0
+ Level 1 addedge=322
+ Level 0 addedge=144524
+ : , 990000 
+ localEdge insertion : addedge=144846
+ Edge insertion stage: local=144846, global=44643, cumulative added (truth=794241, tree=1177142, total=1971383)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max80 (recall=0.9902, qps=12455.0)
+ Step 2: compute total distance evaluations on query samples with efq=80
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=80
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1396.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.170616
+ Step 4: efq=80 k=20 
+k=20 (efq=80):
+  recall@20: 0.9902
+  QPS: 11945.2
+ totaldistance evaluations: 1519121
+ avgdistance evaluations=1396.00, acer=0.170616
+ range target efq, max6 (recall=0.9530, qps=1.0)
+ range target efq, max6 (recall=0.9630, qps=1.0)
+ range target efq, max6 (recall=0.9546, qps=1.0)
+ range target efq, max6 (recall=0.9517, qps=1.0)
+[e36 round] iter=6 op=add op_time=1190.778 iter_wall=1204.004 cum_wall=5374.706 op_edges=189489 pruned_cum=796325 truth_add_cum=794241 tree_add_cum=1177142
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/snap/iter6.idx
+
+=== 7/8 ===
+ : Pruning
+[external paths mode] dynamic efq calibration skipped (no query set)
+[e36] prune round 3 uses trail batch 3: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b3.bin
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max80 (recall=0.9902, qps=12474.4)
+ Step 2: compute total distance evaluations on query samples with efq=80
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=80
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1396.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.170616
+ Step 4: efq=80 k=20 
+k=20 (efq=80):
+  recall@20: 0.9902
+  QPS: 11773.8
+ totaldistance evaluations: 1519121
+ avgdistance evaluations=1396.00, efq=2
+ [Recall sample] edge 0->0, base 0, Recall@0: with edge=0.7000, without edge=70.0000
+ edge ...( level: 0~1)
+ 693000 base ( 70.00%)for 
+ [Recall sample] edge 500->500, base 20, Recall@1: with edge=0.0200, without edge=70.0000
+ [Recall sample] edge -977790021->0, base 0, Recall@0: with edge=70.0000, without edge=0.0000
+ Step 1: efq ( recall >= 0.99 efq )
+ minefq=990000 (recall=70.0000, qps=990000.0), [693000, 0]
+ levelrange: 0~1
+[external paths] loaded 20879560 records -> 20879560 distinct edges from /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/aggr_b3.bin
+edge , : 53.13 
+ edge ( )...
+ : 20879560, : 73573456 ( =0.00%)
+ : 12953725, : 43918279 ( =0.00%)
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+Warning: <=0, skip . 
+ [Recall sample] edge 0->22768231, base 10364656, Recall@0: with edge=0.0000, without edge=0.0000
+ [Recall sample] edge 1->872203, base 322053, Recall@0: with edge=0.0000, without edge=0.0000
+ (adopted>0) edge 5% candidateedge...
+ Level 0: candidate=12403575, dedup =248072, remove=12403575, =10364656
+ Level 1: candidate=550150, dedup =11003, remove=550150, =322053
+ candidateedge: 259075 ( level)
+ Pruning : seed set. 
+ Level 259075: totaledge=0, adopted==0=0 ( discarded>0=0)
+ Level 0: totaledge=248072, adopted==0=248072 ( discarded>0=248072)
+ Level 1: totaledge=11003, adopted==0=11003 ( discarded>0=11003)
+ Pruning stage: removed edges=259075, cumulative removed=1055400
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9916, qps=9578.4)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1779.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.175179
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9916
+  QPS: 9456.5
+ totaldistance evaluations: 1901432
+ avgdistance evaluations=1779.00, acer=0.175179
+ range target efq, max7 (recall=0.9490, qps=1.0)
+ range target efq, max7 (recall=0.9621, qps=1.0)
+ range target efq, max7 (recall=0.9536, qps=1.0)
+ range target efq, max7 (recall=0.9508, qps=1.0)
+[e36 round] iter=7 op=prune op_time=71.161 iter_wall=84.800 cum_wall=5459.669 op_edges=259075 pruned_cum=1055400 truth_add_cum=794241 tree_add_cum=1177142
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/snap/iter7.idx
+
+=== 8/8 ===
+ : Edge insertion
+[external paths mode] dynamic efq calibration skipped (no query set)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max110 (recall=0.9916, qps=9830.2)
+ Step 2: compute total distance evaluations on query samples with efq=110
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=110
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1779.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.175179
+ Step 4: efq=110 k=20 
+k=20 (efq=110):
+  recall@20: 0.9916
+  QPS: 9587.2
+ totaldistance evaluations: 1901432
+ avgdistance evaluations=1779.00, efq=2
+ efq=2000 seed set pseudo-GT (k=20, node)...
+ seed setpseudo-GT , 1086.79 
+ efq (k=20, targetrecall=0.9000)...
+ range target efq, max20 (recall=0.9851, qps=30192.9)
+global : targetrecall=0.900, efq=20 ( recall=0.9851, qps=30192.9)
+ seed set recall@20: avg=0.9848, =0.0000, =1.0000, target node=5438/990000
+ recallnode global edge: node =5438, addedge=20897
+ node recall (efq=20, k=20):
+ Node 10: Recall@20 0.7500 -> 0.9500 (Δ=0.2000)
+ Node 167: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 239: Recall@20 0.8500 -> 0.9000 (Δ=0.0500)
+ Node 393: Recall@20 0.7000 -> 0.9000 (Δ=0.2000)
+ Node 463: Recall@20 0.0000 -> 0.9500 (Δ=0.9500)
+ Node 505: Recall@20 0.8500 -> 0.9500 (Δ=0.1000)
+ Node 944: Recall@20 0.7500 -> 0.9000 (Δ=0.1500)
+ Node 1009: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ Node 1089: Recall@20 0.0000 -> 0.9500 (Δ=0.9500)
+ Node 1410: Recall@20 0.8000 -> 0.8500 (Δ=0.0500)
+ global : addedge=20897
+ Edge insertion ( )...
+localEdge insertionlevel : 2 level(0~1). 
+ : 990000, 18 
+ Edge insertion ( )...
+ : totaledge =22541056, node =0 (0.00%)
+ Edge insertion ( )...
+ : ->Edge insertion->remove ( 1052396 node-level )...
+ : totaledge =526198, node =1052396 (50.00%)
+ Edge insertion ( ), total : 72.49 
+total Edge insertion : 94733, : 1052396, : 0
+ Level 1 addedge=334
+ Level 0 addedge=94399
+ : , 990000 
+ localEdge insertion : addedge=94733
+ Edge insertion stage: local=94733, global=20897, cumulative added (truth=815138, tree=1271875, total=2087013)
+ totaldistance evaluations, efq (k=20)...
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 1: efq ( recall >= 0.99 efq )
+ range target efq, max80 (recall=0.9902, qps=12670.0)
+ Step 2: compute total distance evaluations on query samples with efq=80
+ 1000 , 24 , 0 
+ Step 1: efq ( recall >= 0.99 efq )
+ Step 2: compute total distance evaluations on query samples with efq=80
+ total : 1000 ( 1000)
+ avgdistance evaluations: 1385.000000
+  ACER (Approximate Candidate Evaluation Ratio): 0.172390
+ Step 4: efq=80 k=20 
+k=20 (efq=80):
+  recall@20: 0.9902
+  QPS: 12095.5
+ totaldistance evaluations: 1507612
+ avgdistance evaluations=1385.00, acer=0.172390
+ range target efq, max8 (recall=0.9520, qps=1.0)
+ range target efq, max8 (recall=0.9641, qps=1.0)
+ range target efq, max8 (recall=0.9544, qps=1.0)
+ range target efq, max8 (recall=0.9515, qps=1.0)
+[e36 round] iter=8 op=add op_time=1187.665 iter_wall=1201.243 cum_wall=6661.078 op_edges=115630 pruned_cum=1055400 truth_add_cum=815138 tree_add_cum=1271875
+[e36] snapshot saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/snap/iter8.idx
+
+=== Refine ===
+total : removeedge =1055400, truth_add=815138, tree_add=1271875, totaladd=2087013, =7
+[tnsw::refiner::hnsw] refined index saved: /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/ref.idx
+v4 refine: rc=0 5121.46s
+v4 done: arm=split4 build=1508.16s aggr=27.8069s pseudoq=4.4477e-05s refine=5121.46s total=6657.43s events=1638998940
+ User time (seconds): 88160.41; System time (seconds): 323.66; Elapsed (wall clock) time (h:mm:ss or m:ss): 1:51:02; Maximum resident set size (kbytes): 18380600;
+rss_peak_sampled_kB(tree)=1797200537 18381796
+=== [dbpedia1m] tnsw_split4 END rc=0 2026-12-13T23:46:08Z
+db7df6197426ec78a06f6f56dc757c90  /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/tnsw_split4/ref.idx
+########## tnsw_split4 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8512 qps=2763.25 t=0.361893s
+ef=24 recall@10=0.8952 qps=2146.56 t=0.465862s
+ef=32 recall@10=0.9194 qps=1805.91 t=0.553738s
+ef=48 recall@10=0.943 qps=1377.42 t=0.725995s
+ef=64 recall@10=0.9555 qps=1106.5 t=0.903747s
+ef=96 recall@10=0.9678 qps=817.277 t=1.22358s
+ef=128 recall@10=0.9744 qps=656.663 t=1.52285s
+ef=192 recall@10=0.9836 qps=476.62 t=2.09811s
+=== [dbpedia1m] SNAPSHOT evals (1 rep each) 2026-12-13T23:46:21Z
+########## tnsw_main_snap/iter1 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8239 qps=2972.51 t=0.336416s
+ef=24 recall@10=0.8771 qps=2286.09 t=0.437429s
+ef=32 recall@10=0.9023 qps=1930.54 t=0.517991s
+ef=48 recall@10=0.9328 qps=1467.46 t=0.681451s
+ef=64 recall@10=0.9441 qps=1199.58 t=0.833623s
+ef=96 recall@10=0.9596 qps=862.237 t=1.15977s
+ef=128 recall@10=0.9671 qps=708.55 t=1.41133s
+ef=192 recall@10=0.9775 qps=507.48 t=1.97052s
+########## tnsw_main_snap/iter2 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8474 qps=2799.5 t=0.357206s
+ef=24 recall@10=0.8942 qps=2158.71 t=0.463239s
+ef=32 recall@10=0.9177 qps=1817.9 t=0.550085s
+ef=48 recall@10=0.9419 qps=1381.88 t=0.723649s
+ef=64 recall@10=0.9559 qps=1106.63 t=0.903642s
+ef=96 recall@10=0.9666 qps=817.872 t=1.22268s
+ef=128 recall@10=0.9738 qps=655.803 t=1.52485s
+ef=192 recall@10=0.9833 qps=476.022 t=2.10074s
+########## tnsw_main_snap/iter3 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8447 qps=2810.28 t=0.355836s
+ef=24 recall@10=0.8921 qps=2170.77 t=0.460666s
+ef=32 recall@10=0.9156 qps=1824.95 t=0.547961s
+ef=48 recall@10=0.9396 qps=1392.78 t=0.717987s
+ef=64 recall@10=0.9546 qps=1114.37 t=0.897368s
+ef=96 recall@10=0.9655 qps=825.292 t=1.21169s
+ef=128 recall@10=0.9729 qps=661.014 t=1.51283s
+ef=192 recall@10=0.9823 qps=480.983 t=2.07908s
+########## tnsw_main_snap/iter4 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.849 qps=2784.26 t=0.359162s
+ef=24 recall@10=0.8948 qps=2150.84 t=0.464934s
+ef=32 recall@10=0.9182 qps=1806.24 t=0.553637s
+ef=48 recall@10=0.9428 qps=1374.57 t=0.7275s
+ef=64 recall@10=0.9557 qps=1101.93 t=0.907496s
+ef=96 recall@10=0.9672 qps=814.417 t=1.22787s
+ef=128 recall@10=0.9744 qps=653.35 t=1.53057s
+ef=192 recall@10=0.984 qps=474.958 t=2.10545s
+########## pigr_snap/iter1 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8254 qps=2940.01 t=0.340135s
+ef=24 recall@10=0.8788 qps=2268.06 t=0.440905s
+ef=32 recall@10=0.9042 qps=1908.77 t=0.523897s
+ef=48 recall@10=0.9322 qps=1453.08 t=0.688195s
+ef=64 recall@10=0.9436 qps=1186.01 t=0.843161s
+ef=96 recall@10=0.9602 qps=853.617 t=1.17148s
+ef=128 recall@10=0.9673 qps=701.125 t=1.42628s
+ef=192 recall@10=0.9765 qps=503.186 t=1.98734s
+########## pigr_snap/iter2 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8382 qps=2801.87 t=0.356904s
+ef=24 recall@10=0.892 qps=2168.29 t=0.461194s
+ef=32 recall@10=0.9144 qps=1794.89 t=0.557138s
+ef=48 recall@10=0.9409 qps=1390.88 t=0.718968s
+ef=64 recall@10=0.9524 qps=1110.2 t=0.900742s
+ef=96 recall@10=0.9664 qps=818.894 t=1.22116s
+ef=128 recall@10=0.9744 qps=658.002 t=1.51975s
+ef=192 recall@10=0.9824 qps=478.543 t=2.08968s
+########## pigr_snap/iter3 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8334 qps=2857.09 t=0.350007s
+ef=24 recall@10=0.8858 qps=2210.76 t=0.452334s
+ef=32 recall@10=0.909 qps=1849.56 t=0.540669s
+ef=48 recall@10=0.9378 qps=1407.58 t=0.71044s
+ef=64 recall@10=0.9505 qps=1148.98 t=0.87034s
+ef=96 recall@10=0.9647 qps=828.615 t=1.20683s
+ef=128 recall@10=0.973 qps=679.568 t=1.47152s
+ef=192 recall@10=0.981 qps=487.793 t=2.05005s
+########## pigr_snap/iter4 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8418 qps=2785.53 t=0.358998s
+ef=24 recall@10=0.8919 qps=2146.51 t=0.465873s
+ef=32 recall@10=0.914 qps=1788.52 t=0.559122s
+ef=48 recall@10=0.9401 qps=1380.82 t=0.724206s
+ef=64 recall@10=0.9516 qps=1100.71 t=0.908508s
+ef=96 recall@10=0.967 qps=813.353 t=1.22948s
+ef=128 recall@10=0.9749 qps=652.136 t=1.53342s
+ef=192 recall@10=0.9831 qps=471.891 t=2.11913s
+########## pigr_snap/iter5 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.838 qps=2827.67 t=0.353648s
+ef=24 recall@10=0.887 qps=2201.75 t=0.454185s
+ef=32 recall@10=0.9099 qps=1840.09 t=0.543453s
+ef=48 recall@10=0.9366 qps=1399.08 t=0.714757s
+ef=64 recall@10=0.9494 qps=1127.22 t=0.887134s
+ef=96 recall@10=0.9642 qps=831.335 t=1.20288s
+ef=128 recall@10=0.9729 qps=670.019 t=1.49249s
+ef=192 recall@10=0.9811 qps=488.034 t=2.04904s
+########## pigr_snap/iter6 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8424 qps=2771.3 t=0.360842s
+ef=24 recall@10=0.8907 qps=2133.7 t=0.46867s
+ef=32 recall@10=0.9141 qps=1793.64 t=0.557525s
+ef=48 recall@10=0.939 qps=1366.23 t=0.73194s
+ef=64 recall@10=0.9533 qps=1094.42 t=0.913723s
+ef=96 recall@10=0.9673 qps=809.852 t=1.23479s
+ef=128 recall@10=0.9743 qps=649.877 t=1.53875s
+ef=192 recall@10=0.9826 qps=469.487 t=2.12998s
+########## pigr_snap/iter7 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8429 qps=2867.99 t=0.348676s
+ef=24 recall@10=0.8897 qps=2223.6 t=0.44972s
+ef=32 recall@10=0.9101 qps=1865.4 t=0.536077s
+ef=48 recall@10=0.9366 qps=1419.68 t=0.704386s
+ef=64 recall@10=0.9498 qps=1140.13 t=0.877091s
+ef=96 recall@10=0.9635 qps=843.977 t=1.18487s
+ef=128 recall@10=0.9716 qps=678.8 t=1.47319s
+ef=192 recall@10=0.9794 qps=495.116 t=2.01973s
+########## pigr_snap/iter8 rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8447 qps=2866.18 t=0.348897s
+ef=24 recall@10=0.8915 qps=2216.51 t=0.45116s
+ef=32 recall@10=0.9128 qps=1861.91 t=0.537083s
+ef=48 recall@10=0.9398 qps=1417.17 t=0.705631s
+ef=64 recall@10=0.9532 qps=1134.9 t=0.881133s
+ef=96 recall@10=0.9675 qps=839.951 t=1.19055s
+ef=128 recall@10=0.974 qps=673.554 t=1.48466s
+ef=192 recall@10=0.9816 qps=491.327 t=2.03531s
+##### E36 ABL dbpedia1m END 2026-12-13T23:48:45Z

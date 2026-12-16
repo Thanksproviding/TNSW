@@ -1,5 +1,5 @@
 #include <graph/hnsw.hpp>
-#include <pigr/refine_hnsw.hpp>
+#include <tnsw/refine_hnsw.hpp>
 #include <cstdlib>
 #include <filesystem>
 #include <string>
@@ -45,7 +45,7 @@ std::string resolve_output_path(const std::string& path)
 // Minimal entry point: adjust paths + knobs here (keep heavy logic inside the .hpp).
 int main(int /*argc*/, char** /*argv*/)
 {
-    pigr::refiner::hnsw::Config cfg;
+    tnsw::refiner::hnsw::Config cfg;
 
     // === Paths (edit to your local layout) ===
     cfg.base_path  = resolve_input_path("data/sift-128-euclidean.train.fvecs");
@@ -64,7 +64,7 @@ int main(int /*argc*/, char** /*argv*/)
     cfg.param1 = 16;
     cfg.param2 = 96;
     cfg.param3 = 14;
-    cfg.param3 = read_positive_env("PIGR_ITERATIONS", cfg.param3);
+    cfg.param3 = read_positive_env("TNSW_ITERATIONS", cfg.param3);
 
     cfg.efq_prune_init = 500;
     cfg.efq_add_init   = 500;
@@ -86,5 +86,5 @@ int main(int /*argc*/, char** /*argv*/)
 
     cfg.operation_level_scope = 2;
 
-    return pigr::refiner::hnsw::run(cfg);
+    return tnsw::refiner::hnsw::run(cfg);
 }

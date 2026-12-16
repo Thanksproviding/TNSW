@@ -1,0 +1,23 @@
+	Command being timed: "taskset -c 0-17 /mnt/greentoken-data/home/ailab/e36/bin/nsg_online build /mnt/greentoken-data/home/ailab/e36/data/dbpedia1m_base.fvecs /mnt/greentoken-data/home/ailab/e36/out/dbpedia1m/nsg.idx 64 256 18"
+	User time (seconds): 4348.62
+	System time (seconds): 192.19
+	Percent of CPU this job got: 1748%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:19.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6288480
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 7700652
+	Voluntary context switches: 9336798
+	Involuntary context switches: 13476
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 218224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

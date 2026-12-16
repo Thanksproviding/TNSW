@@ -1,0 +1,255 @@
+########## hnsw rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.7843 qps=15728.6 t=0.0635783s
+ef=24 recall@10=0.8485 qps=12444 t=0.08036s
+ef=32 recall@10=0.8853 qps=10145.7 t=0.098564s
+ef=48 recall@10=0.9307 qps=7346.31 t=0.136123s
+ef=64 recall@10=0.9537 qps=5795.93 t=0.172535s
+ef=96 recall@10=0.9749 qps=4091.15 t=0.24443s
+ef=128 recall@10=0.9845 qps=3187.92 t=0.313685s
+ef=192 recall@10=0.9932 qps=2232.52 t=0.447925s
+########## tnsw_main rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8175 qps=14167 t=0.0705865s
+ef=24 recall@10=0.8785 qps=11150.4 t=0.0896828s
+ef=32 recall@10=0.915 qps=9018.78 t=0.11088s
+ef=48 recall@10=0.9518 qps=6527.24 t=0.153204s
+ef=64 recall@10=0.9693 qps=5147.26 t=0.194278s
+ef=96 recall@10=0.9841 qps=3631.23 t=0.275389s
+ef=128 recall@10=0.9897 qps=2830.55 t=0.353288s
+ef=192 recall@10=0.9947 qps=1970.23 t=0.507555s
+########## pigr rep 1
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8111 qps=14708.4 t=0.0679882s
+ef=24 recall@10=0.8763 qps=11556.9 t=0.0865284s
+ef=32 recall@10=0.9102 qps=9279.6 t=0.107763s
+ef=48 recall@10=0.9487 qps=6756.73 t=0.148001s
+ef=64 recall@10=0.9663 qps=5313.25 t=0.188209s
+ef=96 recall@10=0.9821 qps=3762.13 t=0.265807s
+ef=128 recall@10=0.9894 qps=2925.29 t=0.341847s
+ef=192 recall@10=0.9947 qps=2055.5 t=0.4865s
+########## nsg rep 1
+Reading neighbors,num{1000000},R{64},dim{128},Lc{256},enterpoint_node{123742}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.8028 recall@1=0.85 recall@100=0.15987 qps=12458.2 t=0.0802684s
+ef=24 recall@10=0.8661 recall@1=0.896 recall@100=0.24 qps=9588.52 t=0.104291s
+ef=32 recall@10=0.9035 recall@1=0.924 recall@100=0.32 qps=7721.92 t=0.129501s
+ef=48 recall@10=0.9415 recall@1=0.956 recall@100=0.47983 qps=5725.65 t=0.174653s
+ef=64 recall@10=0.9618 recall@1=0.97 recall@100=0.6389 qps=4618.77 t=0.216508s
+ef=96 recall@10=0.9798 recall@1=0.981 recall@100=0.91247 qps=3395.61 t=0.294497s
+ef=128 recall@10=0.9882 recall@1=0.985 recall@100=0.94924 qps=2706.64 t=0.369461s
+ef=192 recall@10=0.9943 recall@1=0.989 recall@100=0.97494 qps=1933.67 t=0.517151s
+########## ivfpq rep 1
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.3291 recall@1=0.3280 recall@100=0.2670 qps=15422.2 t=0.06s
+nprobe=2 recall@10=0.4617 recall@1=0.4390 recall@100=0.4070 qps=10366.4 t=0.10s
+nprobe=4 recall@10=0.5747 recall@1=0.5360 recall@100=0.5435 qps=6623.6 t=0.15s
+nprobe=8 recall@10=0.6532 recall@1=0.5820 recall@100=0.6562 qps=3854.7 t=0.26s
+nprobe=16 recall@10=0.6934 recall@1=0.6060 recall@100=0.7272 qps=2112.9 t=0.47s
+nprobe=32 recall@10=0.7113 recall@1=0.6170 recall@100=0.7617 qps=1107.0 t=0.90s
+nprobe=64 recall@10=0.7172 recall@1=0.6230 recall@100=0.7737 qps=592.0 t=1.69s
+nprobe=128 recall@10=0.7184 recall@1=0.6240 recall@100=0.7762 qps=303.6 t=3.29s
+nprobe=256 recall@10=0.7184 recall@1=0.6240 recall@100=0.7765 qps=157.2 t=6.36s
+########## hnsw rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.7843 qps=15610.7 t=0.0640586s
+ef=24 recall@10=0.8485 qps=12438.8 t=0.0803939s
+ef=32 recall@10=0.8853 qps=10161.1 t=0.0984145s
+ef=48 recall@10=0.9307 qps=7361.22 t=0.135847s
+ef=64 recall@10=0.9537 qps=5803.69 t=0.172304s
+ef=96 recall@10=0.9749 qps=4101.62 t=0.243806s
+ef=128 recall@10=0.9845 qps=3187.88 t=0.313688s
+ef=192 recall@10=0.9932 qps=2235.82 t=0.447264s
+########## tnsw_main rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8175 qps=14196.8 t=0.0704386s
+ef=24 recall@10=0.8785 qps=11081.3 t=0.0902424s
+ef=32 recall@10=0.915 qps=9013.21 t=0.110948s
+ef=48 recall@10=0.9518 qps=6506.4 t=0.153695s
+ef=64 recall@10=0.9693 qps=5131.18 t=0.194887s
+ef=96 recall@10=0.9841 qps=3638.74 t=0.27482s
+ef=128 recall@10=0.9897 qps=2831.8 t=0.353132s
+ef=192 recall@10=0.9947 qps=1970.64 t=0.507451s
+########## pigr rep 2
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8111 qps=14738.4 t=0.0678498s
+ef=24 recall@10=0.8763 qps=11629.8 t=0.085986s
+ef=32 recall@10=0.9102 qps=9403.89 t=0.106339s
+ef=48 recall@10=0.9487 qps=6829.19 t=0.14643s
+ef=64 recall@10=0.9663 qps=5372.29 t=0.186141s
+ef=96 recall@10=0.9821 qps=3804.84 t=0.262823s
+ef=128 recall@10=0.9894 qps=2950.83 t=0.338888s
+ef=192 recall@10=0.9947 qps=2076.14 t=0.481664s
+########## nsg rep 2
+Reading neighbors,num{1000000},R{64},dim{128},Lc{256},enterpoint_node{123742}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.8028 recall@1=0.85 recall@100=0.15987 qps=12337.6 t=0.0810531s
+ef=24 recall@10=0.8661 recall@1=0.896 recall@100=0.24 qps=9519.67 t=0.105046s
+ef=32 recall@10=0.9035 recall@1=0.924 recall@100=0.32 qps=7666.64 t=0.130435s
+ef=48 recall@10=0.9415 recall@1=0.956 recall@100=0.47983 qps=5672.05 t=0.176303s
+ef=64 recall@10=0.9618 recall@1=0.97 recall@100=0.6389 qps=4578.46 t=0.218414s
+ef=96 recall@10=0.9798 recall@1=0.981 recall@100=0.91247 qps=3358.46 t=0.297756s
+ef=128 recall@10=0.9882 recall@1=0.985 recall@100=0.94924 qps=2654.34 t=0.376741s
+ef=192 recall@10=0.9943 recall@1=0.989 recall@100=0.97494 qps=1919.83 t=0.52088s
+########## ivfpq rep 2
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.3291 recall@1=0.3280 recall@100=0.2670 qps=15439.2 t=0.06s
+nprobe=2 recall@10=0.4617 recall@1=0.4390 recall@100=0.4070 qps=10376.3 t=0.10s
+nprobe=4 recall@10=0.5747 recall@1=0.5360 recall@100=0.5435 qps=6632.5 t=0.15s
+nprobe=8 recall@10=0.6532 recall@1=0.5820 recall@100=0.6562 qps=3860.7 t=0.26s
+nprobe=16 recall@10=0.6934 recall@1=0.6060 recall@100=0.7272 qps=2114.5 t=0.47s
+nprobe=32 recall@10=0.7113 recall@1=0.6170 recall@100=0.7617 qps=1107.6 t=0.90s
+nprobe=64 recall@10=0.7172 recall@1=0.6230 recall@100=0.7737 qps=592.5 t=1.69s
+nprobe=128 recall@10=0.7184 recall@1=0.6240 recall@100=0.7762 qps=303.7 t=3.29s
+nprobe=256 recall@10=0.7184 recall@1=0.6240 recall@100=0.7765 qps=157.3 t=6.36s
+########## hnsw rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.7843 qps=15786.6 t=0.0633449s
+ef=24 recall@10=0.8485 qps=12535.8 t=0.0797712s
+ef=32 recall@10=0.8853 qps=10203.6 t=0.0980049s
+ef=48 recall@10=0.9307 qps=7376.29 t=0.13557s
+ef=64 recall@10=0.9537 qps=5829.7 t=0.171535s
+ef=96 recall@10=0.9749 qps=4122.32 t=0.242582s
+ef=128 recall@10=0.9845 qps=3204.33 t=0.312078s
+ef=192 recall@10=0.9932 qps=2245.73 t=0.445289s
+########## tnsw_main rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8175 qps=14487.3 t=0.0690258s
+ef=24 recall@10=0.8785 qps=11364.9 t=0.0879899s
+ef=32 recall@10=0.915 qps=9229.92 t=0.108343s
+ef=48 recall@10=0.9518 qps=6666.78 t=0.149997s
+ef=64 recall@10=0.9693 qps=5272.28 t=0.189671s
+ef=96 recall@10=0.9841 qps=3728.99 t=0.268169s
+ef=128 recall@10=0.9897 qps=2902.7 t=0.344507s
+ef=192 recall@10=0.9947 qps=2039.54 t=0.490308s
+########## pigr rep 3
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8111 qps=14721.7 t=0.0679269s
+ef=24 recall@10=0.8763 qps=11595.4 t=0.086241s
+ef=32 recall@10=0.9102 qps=9348.64 t=0.106967s
+ef=48 recall@10=0.9487 qps=6779.07 t=0.147513s
+ef=64 recall@10=0.9663 qps=5321.82 t=0.187906s
+ef=96 recall@10=0.9821 qps=3770.23 t=0.265236s
+ef=128 recall@10=0.9894 qps=2931.06 t=0.341174s
+ef=192 recall@10=0.9947 qps=2063.15 t=0.484697s
+########## nsg rep 3
+Reading neighbors,num{1000000},R{64},dim{128},Lc{256},enterpoint_node{123742}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.8028 recall@1=0.85 recall@100=0.15987 qps=12505.1 t=0.0799675s
+ef=24 recall@10=0.8661 recall@1=0.896 recall@100=0.24 qps=9656.43 t=0.103558s
+ef=32 recall@10=0.9035 recall@1=0.924 recall@100=0.32 qps=7763.25 t=0.128812s
+ef=48 recall@10=0.9415 recall@1=0.956 recall@100=0.47983 qps=5796.49 t=0.172518s
+ef=64 recall@10=0.9618 recall@1=0.97 recall@100=0.6389 qps=4630.36 t=0.215966s
+ef=96 recall@10=0.9798 recall@1=0.981 recall@100=0.91247 qps=3384.1 t=0.295499s
+ef=128 recall@10=0.9882 recall@1=0.985 recall@100=0.94924 qps=2695.55 t=0.370981s
+ef=192 recall@10=0.9943 recall@1=0.989 recall@100=0.97494 qps=1949.09 t=0.513059s
+########## ivfpq rep 3
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.3291 recall@1=0.3280 recall@100=0.2670 qps=15524.7 t=0.06s
+nprobe=2 recall@10=0.4617 recall@1=0.4390 recall@100=0.4070 qps=10415.6 t=0.10s
+nprobe=4 recall@10=0.5747 recall@1=0.5360 recall@100=0.5435 qps=6659.7 t=0.15s
+nprobe=8 recall@10=0.6532 recall@1=0.5820 recall@100=0.6562 qps=3865.8 t=0.26s
+nprobe=16 recall@10=0.6934 recall@1=0.6060 recall@100=0.7272 qps=2123.7 t=0.47s
+nprobe=32 recall@10=0.7113 recall@1=0.6170 recall@100=0.7617 qps=1113.7 t=0.90s
+nprobe=64 recall@10=0.7172 recall@1=0.6230 recall@100=0.7737 qps=594.2 t=1.68s
+nprobe=128 recall@10=0.7184 recall@1=0.6240 recall@100=0.7762 qps=304.8 t=3.28s
+nprobe=256 recall@10=0.7184 recall@1=0.6240 recall@100=0.7765 qps=157.8 t=6.34s
+########## hnsw rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.7843 qps=15928.8 t=0.0627793s
+ef=24 recall@10=0.8485 qps=12637.4 t=0.0791302s
+ef=32 recall@10=0.8853 qps=10273 t=0.0973422s
+ef=48 recall@10=0.9307 qps=7458.58 t=0.134074s
+ef=64 recall@10=0.9537 qps=5877.76 t=0.170133s
+ef=96 recall@10=0.9749 qps=4162.96 t=0.240214s
+ef=128 recall@10=0.9845 qps=3237.57 t=0.308873s
+ef=192 recall@10=0.9932 qps=2268.86 t=0.440749s
+########## tnsw_main rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8175 qps=14317.8 t=0.0698431s
+ef=24 recall@10=0.8785 qps=11287.8 t=0.0885916s
+ef=32 recall@10=0.915 qps=9142.8 t=0.109376s
+ef=48 recall@10=0.9518 qps=6605.14 t=0.151397s
+ef=64 recall@10=0.9693 qps=5218.89 t=0.191612s
+ef=96 recall@10=0.9841 qps=3686.75 t=0.271242s
+ef=128 recall@10=0.9897 qps=2870.91 t=0.348322s
+ef=192 recall@10=0.9947 qps=2015.33 t=0.496198s
+########## pigr rep 4
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8111 qps=14899 t=0.0671187s
+ef=24 recall@10=0.8763 qps=11728.7 t=0.0852612s
+ef=32 recall@10=0.9102 qps=9450.91 t=0.10581s
+ef=48 recall@10=0.9487 qps=6871.45 t=0.14553s
+ef=64 recall@10=0.9663 qps=5392.25 t=0.185451s
+ef=96 recall@10=0.9821 qps=3826.08 t=0.261364s
+ef=128 recall@10=0.9894 qps=2975.32 t=0.336098s
+ef=192 recall@10=0.9947 qps=2088.25 t=0.47887s
+########## nsg rep 4
+Reading neighbors,num{1000000},R{64},dim{128},Lc{256},enterpoint_node{123742}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.8028 recall@1=0.85 recall@100=0.15987 qps=12533.6 t=0.0797854s
+ef=24 recall@10=0.8661 recall@1=0.896 recall@100=0.24 qps=9705.95 t=0.10303s
+ef=32 recall@10=0.9035 recall@1=0.924 recall@100=0.32 qps=7833.15 t=0.127663s
+ef=48 recall@10=0.9415 recall@1=0.956 recall@100=0.47983 qps=5821.08 t=0.171789s
+ef=64 recall@10=0.9618 recall@1=0.97 recall@100=0.6389 qps=4684.95 t=0.213449s
+ef=96 recall@10=0.9798 recall@1=0.981 recall@100=0.91247 qps=3447.54 t=0.290062s
+ef=128 recall@10=0.9882 recall@1=0.985 recall@100=0.94924 qps=2741.45 t=0.36477s
+ef=192 recall@10=0.9943 recall@1=0.989 recall@100=0.97494 qps=1957.87 t=0.51076s
+########## ivfpq rep 4
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.3291 recall@1=0.3280 recall@100=0.2670 qps=15479.5 t=0.06s
+nprobe=2 recall@10=0.4617 recall@1=0.4390 recall@100=0.4070 qps=10456.3 t=0.10s
+nprobe=4 recall@10=0.5747 recall@1=0.5360 recall@100=0.5435 qps=6654.0 t=0.15s
+nprobe=8 recall@10=0.6532 recall@1=0.5820 recall@100=0.6562 qps=3866.7 t=0.26s
+nprobe=16 recall@10=0.6934 recall@1=0.6060 recall@100=0.7272 qps=2099.1 t=0.48s
+nprobe=32 recall@10=0.7113 recall@1=0.6170 recall@100=0.7617 qps=1103.9 t=0.91s
+nprobe=64 recall@10=0.7172 recall@1=0.6230 recall@100=0.7737 qps=590.1 t=1.69s
+nprobe=128 recall@10=0.7184 recall@1=0.6240 recall@100=0.7762 qps=302.5 t=3.31s
+nprobe=256 recall@10=0.7184 recall@1=0.6240 recall@100=0.7765 qps=156.8 t=6.38s
+########## hnsw rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.7843 qps=15669 t=0.0638204s
+ef=24 recall@10=0.8485 qps=12363.4 t=0.0808841s
+ef=32 recall@10=0.8853 qps=10064.1 t=0.0993633s
+ef=48 recall@10=0.9307 qps=7286.95 t=0.137232s
+ef=64 recall@10=0.9537 qps=5749.93 t=0.173915s
+ef=96 recall@10=0.9749 qps=4076.89 t=0.245285s
+ef=128 recall@10=0.9845 qps=3163.36 t=0.31612s
+ef=192 recall@10=0.9932 qps=2219.26 t=0.450602s
+########## tnsw_main rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8175 qps=14289.7 t=0.0699803s
+ef=24 recall@10=0.8785 qps=11134.8 t=0.0898088s
+ef=32 recall@10=0.915 qps=9015.85 t=0.110916s
+ef=48 recall@10=0.9518 qps=6520.41 t=0.153365s
+ef=64 recall@10=0.9693 qps=5135.6 t=0.194719s
+ef=96 recall@10=0.9841 qps=3633.62 t=0.275208s
+ef=128 recall@10=0.9897 qps=2825.58 t=0.353909s
+ef=192 recall@10=0.9947 qps=1965.43 t=0.508796s
+########## pigr rep 5
+eval: nq=1000 ef_list=16,24,32,48,64,96,128,192
+ef=16 recall@10=0.8111 qps=14847.6 t=0.0673511s
+ef=24 recall@10=0.8763 qps=11645.2 t=0.0858722s
+ef=32 recall@10=0.9102 qps=9399.36 t=0.10639s
+ef=48 recall@10=0.9487 qps=6824.52 t=0.146531s
+ef=64 recall@10=0.9663 qps=5362.5 t=0.18648s
+ef=96 recall@10=0.9821 qps=3793.79 t=0.263589s
+ef=128 recall@10=0.9894 qps=2953.94 t=0.338531s
+ef=192 recall@10=0.9947 qps=2075.37 t=0.481843s
+########## nsg rep 5
+Reading neighbors,num{1000000},R{64},dim{128},Lc{256},enterpoint_node{123742}eval: nq=1000 ef_list=16,24,32,48,64,96,128,192 dgt=100
+ef=16 recall@10=0.8028 recall@1=0.85 recall@100=0.15987 qps=12226.7 t=0.0817884s
+ef=24 recall@10=0.8661 recall@1=0.896 recall@100=0.24 qps=9528.56 t=0.104948s
+ef=32 recall@10=0.9035 recall@1=0.924 recall@100=0.32 qps=7684.16 t=0.130138s
+ef=48 recall@10=0.9415 recall@1=0.956 recall@100=0.47983 qps=5690.69 t=0.175726s
+ef=64 recall@10=0.9618 recall@1=0.97 recall@100=0.6389 qps=4585.92 t=0.218059s
+ef=96 recall@10=0.9798 recall@1=0.981 recall@100=0.91247 qps=3366.49 t=0.297045s
+ef=128 recall@10=0.9882 recall@1=0.985 recall@100=0.94924 qps=2685.97 t=0.372305s
+ef=192 recall@10=0.9943 recall@1=0.989 recall@100=0.97494 qps=1916.1 t=0.521892s
+########## ivfpq rep 5
+eval: nq=1000 nprobe_list=1,2,4,8,16,32,64,128,256 dgt=100
+nprobe=1 recall@10=0.3291 recall@1=0.3280 recall@100=0.2670 qps=15399.6 t=0.06s
+nprobe=2 recall@10=0.4617 recall@1=0.4390 recall@100=0.4070 qps=10269.1 t=0.10s
+nprobe=4 recall@10=0.5747 recall@1=0.5360 recall@100=0.5435 qps=6617.8 t=0.15s
+nprobe=8 recall@10=0.6532 recall@1=0.5820 recall@100=0.6562 qps=3832.5 t=0.26s
+nprobe=16 recall@10=0.6934 recall@1=0.6060 recall@100=0.7272 qps=2105.1 t=0.48s
+nprobe=32 recall@10=0.7113 recall@1=0.6170 recall@100=0.7617 qps=1102.4 t=0.91s
+nprobe=64 recall@10=0.7172 recall@1=0.6230 recall@100=0.7737 qps=589.4 t=1.70s
+nprobe=128 recall@10=0.7184 recall@1=0.6240 recall@100=0.7762 qps=301.9 t=3.31s
+nprobe=256 recall@10=0.7184 recall@1=0.6240 recall@100=0.7765 qps=156.4 t=6.39s

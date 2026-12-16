@@ -495,6 +495,6 @@ namespace anns
 
 };
 
-#ifdef PIGR_ENABLE_REFINER
-#include <pigr/refine_hnsw.hpp>
+#ifdef TNSW_ENABLE_REFINER
+#include <tnsw/refine_hnsw.hpp>
 #endif
